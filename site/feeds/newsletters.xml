@@ -4,8 +4,17 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 61 recent stories across the fashion media directory.</description>
-<lastBuildDate>Thu, 03 Dec 2026 17:19:55 +0000</lastBuildDate>
+<description>Newsletters from 59 recent stories across the fashion media directory.</description>
+<lastBuildDate>Fri, 04 Dec 2026 09:41:53 +0000</lastBuildDate>
+<item>
+<title>The Love List (Jess Graves): Rosie Huntington-Whiteley Is Saving the Saint Laurent for Her Daughter</title>
+<link>https://www.thelovelist.wtf/p/rosie-huntington-whiteley-is-saving</link>
+<guid isPermaLink="true">https://www.thelovelist.wtf/p/rosie-huntington-whiteley-is-saving</guid>
+<pubDate>Thu, 03 Dec 2026 19:16:59 +0000</pubDate>
+<category>Newsletter</category>
+<description>The model behind Mémoire on the leather she refuses to part with and the under-$100 kit she learned from stylists.</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!fMxy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff81bb830-b5cf-43e6-ac07-4bd30490018e_1442x2064.png"/>
+</item>
 <item>
 <title>Blackbird Spyplane (Jonah Weiner &amp; Erin Wylie): Tee crisis</title>
 <link>https://www.blackbirdspyplane.com/p/tee-crisis</link>
@@ -526,33 +535,6 @@
 <category>Newsletter</category>
 <description>Weekly Roundup #150</description>
 <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/8effda1b-f0ab-41bf-a465-9e29f9cabd96_3780x2700.jpeg"/>
-</item>
-<item>
-<title>Discoursted (Louis Pisano): I watched Philipp Plein’s reality show so you don’t have to</title>
-<link>https://louispisano.substack.com/p/i-watched-philipp-pleins-reality</link>
-<guid isPermaLink="true">https://louispisano.substack.com/p/i-watched-philipp-pleins-reality</guid>
-<pubDate>Mon, 23 Nov 2026 17:02:15 +0000</pubDate>
-<category>Newsletter</category>
-<description>This monument to the designer’s ego may just be the most egregious piece of fashion-adjacent media to ever exist.</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!cnKv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0cc005e3-da9c-440b-90de-01ac0fc3e02c_3840x2160.jpeg"/>
-</item>
-<item>
-<title>Unpolished Watches (Tony Traina): In Singapore, Even Immigration Wears a Submariner | Singapore Dispatch</title>
-<link>https://www.unpolishedwatches.com/p/in-singapore-even-immigration-wears</link>
-<guid isPermaLink="true">https://www.unpolishedwatches.com/p/in-singapore-even-immigration-wears</guid>
-<pubDate>Mon, 23 Nov 2026 15:48:09 +0000</pubDate>
-<category>Newsletter</category>
-<description>Three watch fairs, one weekend, and Roger Smith on why George Daniels might’ve embraced CNC.</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!QxML!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F318cdfec-4a92-4c45-a687-1fcecd962d61_6000x4000.jpeg"/>
-</item>
-<item>
-<title>Magasin (Laura Reilly): 548: Deals spreadsheet dress rehearsal</title>
-<link>https://www.magasin.ltd/p/548-deals-spreadsheet-dress-rehearsal</link>
-<guid isPermaLink="true">https://www.magasin.ltd/p/548-deals-spreadsheet-dress-rehearsal</guid>
-<pubDate>Mon, 23 Nov 2026 15:40:28 +0000</pubDate>
-<category>Newsletter</category>
-<description>Paid subs get a three-day early look.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/13b7faf6-f89a-4b46-acbe-73d7cb356a80_1440x1920.jpeg"/>
 </item>
 </channel>
 </rss>
