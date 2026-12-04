@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:41:53+00:00",
+ "updated": "2026-12-04T20:51:08+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -89,12 +89,12 @@
   "Hypebeast": {
    "url": "https://hypebeast.com/fashion/feed",
    "status": "ok",
-   "stories": 19
+   "stories": 18
   },
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 10
+   "stories": 11
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -328,12 +328,12 @@
   },
   "J'adore Fashion": {
    "url": "https://www.jadore-fashion.com/feed/",
-   "status": "HTTPError 502",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "With Love From Kat": {
    "url": "http://withlovefromkat.com/feed/",
-   "status": "not a feed",
+   "status": "TimeoutError",
    "stories": 0
   },
   "Margo & Me": {
@@ -353,8 +353,8 @@
   },
   "Styling You": {
    "url": "https://www.stylingyou.com.au/feed/",
-   "status": "ok",
-   "stories": 8
+   "status": "HTTPError 520",
+   "stories": 0
   },
   "Styled Snapshots": {
    "url": "https://styledsnapshots.com/feed",
@@ -653,8 +653,8 @@
   },
   "Coco Bassey": {
    "url": "https://cocobassey.com/category/fashion/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Style Pantry": {
    "url": "https://stylepantry.com/feed/",
@@ -1053,8 +1053,8 @@
   },
   "Sandra Semburg": {
    "url": "https://www.sandrasemburg.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Fashion Vernissage": {
    "url": "https://fashionvernissage.com/feed/",
@@ -1558,8 +1558,8 @@
   },
   "Drapers": {
    "url": "https://www.drapersonline.com/feed",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "Fibre2Fashion": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTnU6fF5ds7_V3pluh5sZvA",
@@ -1788,7 +1788,7 @@
   },
   "Michelle's Pa(i)ge": {
    "url": "http://www.michellespaige.com/feeds/posts/default?alt=rss",
-   "status": "HTTPError 522",
+   "status": "HTTPError 301",
    "stories": 0
   },
   "The Shira Rose": {
@@ -2258,8 +2258,8 @@
   },
   "Aishwarya Iyengar": {
    "url": "https://aishwaryaiyengar.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Bowties and Bones": {
    "url": "https://bowtiesandbones.com/feed/",
@@ -2683,8 +2683,8 @@
   },
   "StartUp FASHION": {
    "url": "https://startupfashion.com/category/fashion-business-advice-and-tips/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "The Fashion Retailer": {
    "url": "https://fashionretail.blog/feed/",
@@ -2693,8 +2693,8 @@
   },
   "Retail Gazette – Fashion": {
    "url": "https://www.retailgazette.co.uk/blog/category/all/fashion/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "RetailDetail – Fashion": {
    "url": "https://www.retaildetail.eu/category/fashion/feed/",
