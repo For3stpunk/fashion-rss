@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:56:19+00:00",
+ "updated": "2026-12-05T11:57:48+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -89,12 +89,12 @@
   "Hypebeast": {
    "url": "https://hypebeast.com/fashion/feed",
    "status": "ok",
-   "stories": 18
+   "stories": 19
   },
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 11
+   "stories": 10
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -328,8 +328,8 @@
   },
   "J'adore Fashion": {
    "url": "https://www.jadore-fashion.com/feed/",
-   "status": "HTTPError 502",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "With Love From Kat": {
    "url": "http://withlovefromkat.com/feed/",
@@ -353,8 +353,8 @@
   },
   "Styling You": {
    "url": "https://www.stylingyou.com.au/feed/",
-   "status": "HTTPError 520",
-   "stories": 0
+   "status": "ok",
+   "stories": 8
   },
   "Styled Snapshots": {
    "url": "https://styledsnapshots.com/feed",
@@ -813,8 +813,8 @@
   },
   "Love.Style.Mindfulness": {
    "url": "https://www.lovestylemindfulness.co.uk/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Buckets & Spades": {
    "url": "http://www.bucketsandspadesblog.com/feeds/posts/default",
@@ -998,8 +998,8 @@
   },
   "Man For Himself": {
    "url": "https://manforhimself.com/feed/",
-   "status": "ok",
-   "stories": 20
+   "status": "URLError",
+   "stories": 0
   },
   "What Olivia Did": {
    "url": "https://whatoliviadid.com/feed/",
@@ -1153,7 +1153,7 @@
   },
   "Mr. Salt and Pepper": {
    "url": "http://mrsaltandpepper.com/feed",
-   "status": "HTTPError 500",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "FashionUnited": {
@@ -1503,8 +1503,8 @@
   },
   "Real Men Real Style": {
    "url": "https://feeds.feedburner.com/RealMenRealStyle",
-   "status": "not a feed",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "The Modest Man": {
    "url": "https://www.themodestman.com/feed/",
@@ -1588,8 +1588,8 @@
   },
   "aGOODoutfit": {
    "url": "https://agoodoutfit.com/category/news/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 12
   },
   "The Spin Off": {
    "url": "https://www.the-spin-off.com/news/feed/",
@@ -2619,7 +2619,7 @@
   "Mirror – Style": {
    "url": "https://www.mirror.co.uk/3am/style/?service=rss",
    "status": "ok",
-   "stories": 6
+   "stories": 7
   },
   "Does My Bum Look 40 In This?": {
    "url": "http://doesmybumlook40.blogspot.com/feeds/posts/default?alt=rss",
@@ -2668,8 +2668,8 @@
   },
   "Apparel Entrepreneurship": {
    "url": "https://www.apparelentrepreneurship.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "A Shaded View on Fashion": {
    "url": "https://ashadedviewonfashion.com/feed/",
@@ -2743,8 +2743,8 @@
   },
   "Oh So Glam": {
    "url": "http://www.ohsoglam.com/feed/",
-   "status": "HTTPError 504",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Allyson in Wonderland": {
    "url": "https://allysoninwonderland.com/feed/",
@@ -3128,7 +3128,7 @@
   },
   "Offspring": {
    "url": "https://www.offspring.co.uk/blog/feed/",
-   "status": "HTTPError 403",
+   "status": "not a feed",
    "stories": 0
   },
   "Sneaker Bistrony": {
@@ -3158,8 +3158,8 @@
   },
   "Cool Sneakers": {
    "url": "https://www.coolsneakers.dk/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "The Deffest": {
    "url": "https://www.thedeffest.com/blog?format=rss",
@@ -3418,8 +3418,8 @@
   },
   "Style Shouts": {
    "url": "http://www.styleshouts.com/feed",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "MODAfashion": {
    "url": "https://elisabettabertolini.com/feed",
@@ -3463,8 +3463,8 @@
   },
   "Parola di Deirdre!": {
    "url": "https://www.deirdredixit.it/feed",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Simply Mr.T": {
    "url": "http://www.simplymrt.com/feed/",
