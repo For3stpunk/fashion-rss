@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:51:08+00:00",
+ "updated": "2026-12-05T02:56:19+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -328,12 +328,12 @@
   },
   "J'adore Fashion": {
    "url": "https://www.jadore-fashion.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 502",
+   "stories": 0
   },
   "With Love From Kat": {
    "url": "http://withlovefromkat.com/feed/",
-   "status": "TimeoutError",
+   "status": "not a feed",
    "stories": 0
   },
   "Margo & Me": {
@@ -653,8 +653,8 @@
   },
   "Coco Bassey": {
    "url": "https://cocobassey.com/category/fashion/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Style Pantry": {
    "url": "https://stylepantry.com/feed/",
@@ -1053,8 +1053,8 @@
   },
   "Sandra Semburg": {
    "url": "https://www.sandrasemburg.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Fashion Vernissage": {
    "url": "https://fashionvernissage.com/feed/",
@@ -1153,7 +1153,7 @@
   },
   "Mr. Salt and Pepper": {
    "url": "http://mrsaltandpepper.com/feed",
-   "status": "HTTPError 404",
+   "status": "HTTPError 500",
    "stories": 0
   },
   "FashionUnited": {
@@ -1503,8 +1503,8 @@
   },
   "Real Men Real Style": {
    "url": "https://feeds.feedburner.com/RealMenRealStyle",
-   "status": "ok",
-   "stories": 25
+   "status": "not a feed",
+   "stories": 0
   },
   "The Modest Man": {
    "url": "https://www.themodestman.com/feed/",
@@ -1558,8 +1558,8 @@
   },
   "Drapers": {
    "url": "https://www.drapersonline.com/feed",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Fibre2Fashion": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTnU6fF5ds7_V3pluh5sZvA",
@@ -1588,8 +1588,8 @@
   },
   "aGOODoutfit": {
    "url": "https://agoodoutfit.com/category/news/feed/",
-   "status": "ok",
-   "stories": 12
+   "status": "TimeoutError",
+   "stories": 0
   },
   "The Spin Off": {
    "url": "https://www.the-spin-off.com/news/feed/",
@@ -2183,7 +2183,7 @@
   },
   "Style Bee": {
    "url": "https://stylebee.ca/feed/",
-   "status": "HTTPError 404",
+   "status": "URLError",
    "stories": 0
   },
   "Seasons + Salt": {
@@ -2258,8 +2258,8 @@
   },
   "Aishwarya Iyengar": {
    "url": "https://aishwaryaiyengar.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Bowties and Bones": {
    "url": "https://bowtiesandbones.com/feed/",
@@ -2619,7 +2619,7 @@
   "Mirror – Style": {
    "url": "https://www.mirror.co.uk/3am/style/?service=rss",
    "status": "ok",
-   "stories": 9
+   "stories": 6
   },
   "Does My Bum Look 40 In This?": {
    "url": "http://doesmybumlook40.blogspot.com/feeds/posts/default?alt=rss",
@@ -2683,8 +2683,8 @@
   },
   "StartUp FASHION": {
    "url": "https://startupfashion.com/category/fashion-business-advice-and-tips/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Fashion Retailer": {
    "url": "https://fashionretail.blog/feed/",
@@ -3463,8 +3463,8 @@
   },
   "Parola di Deirdre!": {
    "url": "https://www.deirdredixit.it/feed",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Simply Mr.T": {
    "url": "http://www.simplymrt.com/feed/",
