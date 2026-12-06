@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:21:54+00:00",
+ "updated": "2026-12-06T11:54:20+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -94,7 +94,7 @@
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 6
+   "stories": 7
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -988,8 +988,8 @@
   },
   "Whaelse": {
    "url": "https://www.whaelse.com/en/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Fashion and Cookies": {
    "url": "http://www.fashionandcookies.com/feeds/posts/default?alt=rss",
@@ -2143,8 +2143,8 @@
   },
   "Glamourina": {
    "url": "https://glamourina.net/en/c/fashion-blog-2/feed/",
-   "status": "ok",
-   "stories": 5
+   "status": "not a feed",
+   "stories": 0
   },
   "Good Maker Tales": {
    "url": "https://goodmakertales.com/feed/",
@@ -2258,8 +2258,8 @@
   },
   "Aishwarya Iyengar": {
    "url": "https://aishwaryaiyengar.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Bowties and Bones": {
    "url": "https://bowtiesandbones.com/feed/",

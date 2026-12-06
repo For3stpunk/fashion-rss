@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 88 recent stories across the fashion media directory.</description>
-<lastBuildDate>Sun, 06 Dec 2026 02:21:54 +0000</lastBuildDate>
+<description>Newsletters from 87 recent stories across the fashion media directory.</description>
+<lastBuildDate>Sun, 06 Dec 2026 11:54:20 +0000</lastBuildDate>
 <item>
 <title>The Molehill (Viv Chen): my year in green 🍏</title>
 <link>https://www.themolehill.net/p/my-year-in-green</link>
@@ -787,15 +787,6 @@
 <category>Newsletter</category>
 <description>And most of them used to cost more</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!lgLF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fef30576b-6bb9-4c56-8bea-7291f49762da_828x982.png"/>
-</item>
-<item>
-<title>Scratch Pad (Grace Atwood): 16 Great Gifts for Your Sister or Best Friend</title>
-<link>https://graceatwood.substack.com/p/16-great-gifts-for-your-sister-or</link>
-<guid isPermaLink="true">https://graceatwood.substack.com/p/16-great-gifts-for-your-sister-or</guid>
-<pubDate>Wed, 25 Nov 2026 11:04:32 +0000</pubDate>
-<category>Newsletter</category>
-<description>Shopping for these people is like shopping for myself.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/45969343-0717-471c-8108-57afb7f6c4dc_1250x833.png"/>
 </item>
 </channel>
 </rss>
