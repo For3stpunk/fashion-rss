@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:24:30+00:00",
+ "updated": "2026-12-08T18:24:04+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -89,12 +89,12 @@
   "Hypebeast": {
    "url": "https://hypebeast.com/fashion/feed",
    "status": "ok",
-   "stories": 19
+   "stories": 20
   },
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 10
+   "stories": 13
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -243,8 +243,8 @@
   },
   "Nicolette Mason": {
    "url": "https://www.nicolettemason.com/blog?format=rss",
-   "status": "ok",
-   "stories": 20
+   "status": "TimeoutError",
+   "stories": 0
   },
   "The Blonde Misfit": {
    "url": "https://theblondemisfit.com/feed/",
@@ -353,8 +353,8 @@
   },
   "Styling You": {
    "url": "https://www.stylingyou.com.au/feed/",
-   "status": "HTTPError 520",
-   "stories": 0
+   "status": "ok",
+   "stories": 8
   },
   "Styled Snapshots": {
    "url": "https://styledsnapshots.com/feed",
@@ -573,8 +573,8 @@
   },
   "Astro Bandit": {
    "url": "https://www.astrobandit.com/blog?format=RSS",
-   "status": "ok",
-   "stories": 20
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Feral Creature": {
    "url": "http://www.feralcreature.com/feeds/posts/default",
@@ -653,8 +653,8 @@
   },
   "Coco Bassey": {
    "url": "https://cocobassey.com/category/fashion/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Style Pantry": {
    "url": "https://stylepantry.com/feed/",
@@ -713,7 +713,7 @@
   },
   "CeCe Olisa": {
    "url": "https://ceceolisa.com/feed/",
-   "status": "URLError",
+   "status": "HTTPError 403",
    "stories": 0
   },
   "Not Jess Fashion (Jessica Wang)": {
@@ -2143,8 +2143,8 @@
   },
   "Glamourina": {
    "url": "https://glamourina.net/en/c/fashion-blog-2/feed/",
-   "status": "ok",
-   "stories": 5
+   "status": "not a feed",
+   "stories": 0
   },
   "Good Maker Tales": {
    "url": "https://goodmakertales.com/feed/",
@@ -2743,8 +2743,8 @@
   },
   "Oh So Glam": {
    "url": "http://www.ohsoglam.com/feed/",
-   "status": "HTTPError 504",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Allyson in Wonderland": {
    "url": "https://allysoninwonderland.com/feed/",
@@ -2878,8 +2878,8 @@
   },
   "Toronto Sun – Fashion & Beauty": {
    "url": "https://torontosun.com/category/life/fashion-beauty/feed.xml",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 500",
+   "stories": 0
   },
   "Diary of a Toronto Girl": {
    "url": "https://diaryofatorontogirl.com/category/style/feed/",
@@ -3668,8 +3668,8 @@
   },
   "Holy Cows Berlin": {
    "url": "https://holycows-berlin.de/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "schickaa": {
    "url": "https://www.schickaa.com/feed/",
