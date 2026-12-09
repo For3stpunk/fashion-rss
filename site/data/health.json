@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:44:34+00:00",
+ "updated": "2026-12-09T20:57:39+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -94,7 +94,7 @@
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 14
+   "stories": 15
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -583,8 +583,8 @@
   },
   "Lulu L'Amour": {
    "url": "https://lululamour.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "De Lune": {
    "url": "http://www.deluneblog.com/feeds/posts/default",
@@ -653,8 +653,8 @@
   },
   "Coco Bassey": {
    "url": "https://cocobassey.com/category/fashion/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Style Pantry": {
    "url": "https://stylepantry.com/feed/",
@@ -1308,8 +1308,8 @@
   },
   "Street Style Squad": {
    "url": "https://www.streetstylesquad.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "not a feed",
+   "stories": 0
   },
   "Wearabout": {
    "url": "https://wearabout.wordpress.com/feed/",
@@ -1368,8 +1368,8 @@
   },
   "Basement Approved": {
    "url": "https://basementapproved.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "NYC Looks": {
    "url": "https://nyc-looks.com/rss",
@@ -1683,8 +1683,8 @@
   },
   "Scout The City": {
    "url": "https://scoutthecity.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Kelly in the City": {
    "url": "https://kellyinthecity.com/feed/",
@@ -2143,8 +2143,8 @@
   },
   "Glamourina": {
    "url": "https://glamourina.net/en/c/fashion-blog-2/feed/",
-   "status": "not a feed",
-   "stories": 0
+   "status": "ok",
+   "stories": 5
   },
   "Good Maker Tales": {
    "url": "https://goodmakertales.com/feed/",
@@ -2583,8 +2583,8 @@
   },
   "Style Me Curvy": {
    "url": "https://www.stylemecurvy.net/feeds/posts/default?alt=rss",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Bigger Blog": {
    "url": "https://thebiggerblog.com/feed/",
@@ -3208,8 +3208,8 @@
   },
   "WAVE": {
    "url": "https://wave.fr/feed",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Snkrempire": {
    "url": "https://www.snkrempire.com/feed/",
@@ -3363,8 +3363,8 @@
   },
   "The Fashion Coffee": {
    "url": "https://www.thefashioncoffee.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Trend & The City": {
    "url": "https://www.trendandthecity.it/feed/",
