@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 80 recent stories across the fashion media directory.</description>
-<lastBuildDate>Tue, 08 Dec 2026 18:24:05 +0000</lastBuildDate>
+<description>Newsletters from 77 recent stories across the fashion media directory.</description>
+<lastBuildDate>Wed, 09 Dec 2026 05:44:34 +0000</lastBuildDate>
 <item>
 <title>The Molehill (Viv Chen): 50+ secondhand Y2K pieces inspired by ‘the body’</title>
 <link>https://www.themolehill.net/p/50-secondhand-y2k-pieces-inspired</link>
@@ -13,7 +13,7 @@
 <pubDate>Tue, 08 Dec 2026 17:00:49 +0000</pubDate>
 <category>Newsletter</category>
 <description>a detailed costume design breakdown of anya, elise, maddie, and lisbeth.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/64533976-6140-44ad-a444-1a03ec283050_1618x1080.png"/>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!P9rf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F82ee6ed4-ac4a-45f6-a347-1c7d72709d50_672x941.png"/>
 </item>
 <item>
 <title>Magasin (Laura Reilly): 558: “Dries van _____”</title>
@@ -698,32 +698,6 @@
 <category>Newsletter</category>
 <description>i needed to know about zac posen’s cozy plaid poncho...</description>
 <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/1b527d10-1fe3-48a1-856d-781658b33642_1618x1080.png"/>
-</item>
-<item>
-<title>oh mon dieu (Courtney Grow): Clicks of The Week: The Sales</title>
-<link>https://courtneygrow.substack.com/p/clicks-of-the-week-the-sales</link>
-<guid isPermaLink="true">https://courtneygrow.substack.com/p/clicks-of-the-week-the-sales</guid>
-<pubDate>Fri, 27 Nov 2026 16:22:59 +0000</pubDate>
-<category>Newsletter</category>
-<description>Everything we bought this week, collectively</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!T2F3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2cfd28c1-9f6d-4990-a026-f962860eeff5_3213x5712.jpeg"/>
-</item>
-<item>
-<title>Articles of Interest: The Philosophy Club: Elias</title>
-<link>https://articlesofinterest.substack.com/p/the-philosophy-club-elias</link>
-<guid isPermaLink="true">https://articlesofinterest.substack.com/p/the-philosophy-club-elias</guid>
-<pubDate>Fri, 27 Nov 2026 16:15:37 +0000</pubDate>
-<category>Fashion history podcast</category>
-<description>When weird behavior becomes &quot;normal&quot;</description>
-</item>
-<item>
-<title>Magasin (Laura Reilly): 552: BLACK FRIDAY IS ACTUALLY GOOD THIS YEAR</title>
-<link>https://www.magasin.ltd/p/552-black-friday-is-actually-good</link>
-<guid isPermaLink="true">https://www.magasin.ltd/p/552-black-friday-is-actually-good</guid>
-<pubDate>Fri, 27 Nov 2026 14:02:29 +0000</pubDate>
-<category>Newsletter</category>
-<description>The most important day in shopping is here.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/bc5f617e-4ffb-4d89-8241-fa8d270c579c_2256x2816.jpeg"/>
 </item>
 </channel>
 </rss>
