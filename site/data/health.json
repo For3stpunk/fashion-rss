@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:36:38+00:00",
+ "updated": "2026-12-11T05:54:51+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -94,7 +94,7 @@
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 8
+   "stories": 9
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -218,7 +218,7 @@
   },
   "Corporette": {
    "url": "http://feeds.feedblitz.com/corporette",
-   "status": "HTTPError 404",
+   "status": "URLError",
    "stories": 0
   },
   "Capitol Hill Style": {
@@ -333,7 +333,7 @@
   },
   "With Love From Kat": {
    "url": "http://withlovefromkat.com/feed/",
-   "status": "not a feed",
+   "status": "HTTPError 503",
    "stories": 0
   },
   "Margo & Me": {
@@ -353,8 +353,8 @@
   },
   "Styling You": {
    "url": "https://www.stylingyou.com.au/feed/",
-   "status": "HTTPError 520",
-   "stories": 0
+   "status": "ok",
+   "stories": 8
   },
   "Styled Snapshots": {
    "url": "https://styledsnapshots.com/feed",
@@ -813,8 +813,8 @@
   },
   "Love.Style.Mindfulness": {
    "url": "https://www.lovestylemindfulness.co.uk/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Buckets & Spades": {
    "url": "http://www.bucketsandspadesblog.com/feeds/posts/default",
@@ -998,8 +998,8 @@
   },
   "Man For Himself": {
    "url": "https://manforhimself.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 20
   },
   "What Olivia Did": {
    "url": "https://whatoliviadid.com/feed/",
@@ -1273,8 +1273,8 @@
   },
   "The Luxury Chronicle": {
    "url": "https://www.theluxurychronicle.com/category/fashion/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Jing Daily": {
    "url": "https://jingdaily.com/feed/",
@@ -1548,8 +1548,8 @@
   },
   "Tokyo Fashion": {
    "url": "https://tokyofashion.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "TheIndustry.fashion": {
    "url": "https://www.theindustry.fashion/feed/",
@@ -2123,8 +2123,8 @@
   },
   "Project Cece": {
    "url": "https://www.projectcece.com/blog/rss/",
-   "status": "ok",
-   "stories": 25
+   "status": "HTTPError 503",
+   "stories": 0
   },
   "Curiously Conscious": {
    "url": "https://www.curiouslyconscious.com/category/fashion/feed/",
@@ -2143,7 +2143,7 @@
   },
   "Glamourina": {
    "url": "https://glamourina.net/en/c/fashion-blog-2/feed/",
-   "status": "not a feed",
+   "status": "HTTPError 500",
    "stories": 0
   },
   "Good Maker Tales": {
@@ -2668,8 +2668,8 @@
   },
   "Apparel Entrepreneurship": {
    "url": "https://www.apparelentrepreneurship.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "A Shaded View on Fashion": {
    "url": "https://ashadedviewonfashion.com/feed/",
@@ -2743,8 +2743,8 @@
   },
   "Oh So Glam": {
    "url": "http://www.ohsoglam.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Allyson in Wonderland": {
    "url": "https://allysoninwonderland.com/feed/",
@@ -2879,7 +2879,7 @@
   "Toronto Sun – Fashion & Beauty": {
    "url": "https://torontosun.com/category/life/fashion-beauty/feed.xml",
    "status": "ok",
-   "stories": 25
+   "stories": 10
   },
   "Diary of a Toronto Girl": {
    "url": "https://diaryofatorontogirl.com/category/style/feed/",
@@ -3108,8 +3108,8 @@
   },
   "Kicksaddict": {
    "url": "https://kicksaddict.com/rss",
-   "status": "ok",
-   "stories": 20
+   "status": "URLError",
+   "stories": 0
   },
   "Footpatrol Blog": {
    "url": "https://blog.footpatrol.com/feed/",
@@ -3128,7 +3128,7 @@
   },
   "Offspring": {
    "url": "https://www.offspring.co.uk/blog/feed/",
-   "status": "not a feed",
+   "status": "HTTPError 403",
    "stories": 0
   },
   "Sneaker Bistrony": {
@@ -3158,8 +3158,8 @@
   },
   "Cool Sneakers": {
    "url": "https://www.coolsneakers.dk/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Deffest": {
    "url": "https://www.thedeffest.com/blog?format=rss",
@@ -3398,8 +3398,8 @@
   },
   "Fiammisday": {
    "url": "https://fiammisday.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "TheLadyCracy": {
    "url": "https://www.theladycracy.it/feed/",
