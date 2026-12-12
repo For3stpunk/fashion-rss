@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 56 recent stories across the fashion media directory.</description>
-<lastBuildDate>Fri, 11 Dec 2026 23:31:03 +0000</lastBuildDate>
+<description>Newsletters from 54 recent stories across the fashion media directory.</description>
+<lastBuildDate>Sat, 12 Dec 2026 14:49:20 +0000</lastBuildDate>
 <item>
 <title>The Molehill (Viv Chen): this seller might have the best vintage shoe curation on ebay</title>
 <link>https://www.themolehill.net/p/this-seller-might-have-the-best-vintage</link>
@@ -491,24 +491,6 @@
 <category>Newsletter</category>
 <description>What the most serious shoppers in my contacts bought for Black Friday.</description>
 <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/32fc42ec-5c79-4553-b5d2-0635f23b4f22_1080x720.png"/>
-</item>
-<item>
-<title>In The Details (Molly Blutstein): Gift Ideas For Cool People</title>
-<link>https://mollyblutstein.substack.com/p/gift-ideas-for-cool-people</link>
-<guid isPermaLink="true">https://mollyblutstein.substack.com/p/gift-ideas-for-cool-people</guid>
-<pubDate>Tue, 01 Dec 2026 16:19:38 +0000</pubDate>
-<category>Newsletter</category>
-<description>If you need anymore ideas...</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!k1th!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F06e6385a-a3f8-4ab6-b41c-97f0e0faab70_1514x2000.webp"/>
-</item>
-<item>
-<title>Earl Earl (Laurel Pantin): The Things Exercise Can’t Fix</title>
-<link>https://laurelpantin.substack.com/p/the-things-exercise-cant-fix</link>
-<guid isPermaLink="true">https://laurelpantin.substack.com/p/the-things-exercise-cant-fix</guid>
-<pubDate>Tue, 01 Dec 2026 14:01:38 +0000</pubDate>
-<category>Newsletter</category>
-<description>A health kick post about being sober and anxious, and my current workout schedule.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/d8473c7c-9621-4e2b-af09-f633e462991a_1052x498.png"/>
 </item>
 </channel>
 </rss>

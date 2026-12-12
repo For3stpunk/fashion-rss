@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:31:03+00:00",
+ "updated": "2026-12-12T14:49:20+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -53,8 +53,8 @@
   },
   "We Wore What": {
    "url": "https://weworewhat.com/blogs/fashion.atom",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Damsel in Dior": {
    "url": "http://damselindior.com/feed/",
@@ -94,7 +94,7 @@
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 8
+   "stories": 10
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -208,7 +208,7 @@
   },
   "Eco-Age": {
    "url": "https://eco-age.com/feed/",
-   "status": "URLError",
+   "status": "no stories",
    "stories": 0
   },
   "Craving Current": {
@@ -333,8 +333,8 @@
   },
   "With Love From Kat": {
    "url": "http://withlovefromkat.com/feed/",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Margo & Me": {
    "url": "https://margoandme.com/feed/",
@@ -378,8 +378,8 @@
   },
   "GlamCityz": {
    "url": "https://www.glamcityz.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 20
   },
   "Oui Speak Fashion": {
    "url": "https://ouispeakfashion.com/feed/",
@@ -433,8 +433,8 @@
   },
   "The Sweetest Thing": {
    "url": "https://www.thesweetestthingblog.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "not a feed",
+   "stories": 0
   },
   "Carrie Bradshaw Lied": {
    "url": "https://carriebradshawlied.com/feed",
@@ -653,13 +653,13 @@
   },
   "Coco Bassey": {
    "url": "https://cocobassey.com/category/fashion/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Style Pantry": {
    "url": "https://stylepantry.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 20
   },
   "Red Soles and Red Wine": {
    "url": "https://www.redsolesandredwine.com/feed",
@@ -703,7 +703,7 @@
   },
   "Happily Grey": {
    "url": "https://happilygrey.com/feed",
-   "status": "HTTPError 403",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "My White T": {
@@ -868,7 +868,7 @@
   },
   "Loukiya": {
    "url": "https://www.loukiya.com/blog?format=rss",
-   "status": "HTTPError 403",
+   "status": "not a feed",
    "stories": 0
   },
   "A Fashion Fix": {
@@ -1018,8 +1018,8 @@
   },
   "Donna Ida Editorial": {
    "url": "https://www.donnaida.com/blogs/editorial.atom",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Tokyobanhbao": {
    "url": "https://www.tokyobanhbao.com/en/category/fashion/feed/",
@@ -1273,8 +1273,8 @@
   },
   "The Luxury Chronicle": {
    "url": "https://www.theluxurychronicle.com/category/fashion/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Jing Daily": {
    "url": "https://jingdaily.com/feed/",
@@ -1283,8 +1283,8 @@
   },
   "Style Du Monde": {
    "url": "https://styledumonde.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Cocktail Revolution": {
    "url": "https://www.cocktailrevolution.net.au/feed/",
@@ -1328,8 +1328,8 @@
   },
   "CNCPTS Blog": {
    "url": "https://cncpts.com/blogs/news.atom",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "SNOBETTE": {
    "url": "https://snobette.com/feed/",
@@ -1393,7 +1393,7 @@
   },
   "Kith Blog": {
    "url": "https://kith.com/blogs/news.atom",
-   "status": "HTTPError 403",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "Crisp Culture": {
@@ -1548,8 +1548,8 @@
   },
   "Tokyo Fashion": {
    "url": "https://tokyofashion.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "TheIndustry.fashion": {
    "url": "https://www.theindustry.fashion/feed/",
@@ -1698,8 +1698,8 @@
   },
   "Keiko Lynn": {
    "url": "https://keikolynn.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Christie Ferrari": {
    "url": "https://www.christieferrari.com/blog?format=RSS",
@@ -1958,8 +1958,8 @@
   },
   "Stay Classic": {
    "url": "https://stayclassicblog.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 20
   },
   "OnPointFresh": {
    "url": "https://onpointfresh.com/feed/",
@@ -1988,8 +1988,8 @@
   },
   "Articles of Style": {
    "url": "https://articlesofstyle.com/blogs/news.atom",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Gentleman Within": {
    "url": "https://www.gentlemanwithin.com/feed/",
@@ -2028,8 +2028,8 @@
   },
   "TipTopGents": {
    "url": "https://www.tiptopgents.com/feed",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Notoriously Dapper": {
    "url": "http://notoriouslydapper.com/feed/",
@@ -2138,8 +2138,8 @@
   },
   "Econosa": {
    "url": "https://econosa.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "Glamourina": {
    "url": "https://glamourina.net/en/c/fashion-blog-2/feed/",
@@ -2233,7 +2233,7 @@
   },
   "Let's Expresso": {
    "url": "https://www.letsexpresso.com/category/fashion/feed/",
-   "status": "URLError",
+   "status": "no stories",
    "stories": 0
   },
   "Aza Fashions Blog": {
@@ -2253,8 +2253,8 @@
   },
   "Fashion Bombay": {
    "url": "https://www.fashion-bombay.com/feed/?x=1",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Aishwarya Iyengar": {
    "url": "https://aishwaryaiyengar.com/feed/",
@@ -2288,8 +2288,8 @@
   },
   "Magali Vaz": {
    "url": "https://magalic.com/category/fashion/feed",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 9
   },
   "Fashionopolis": {
    "url": "https://www.fashionopolis.in/feeds/posts/default?alt=rss",
@@ -2619,7 +2619,7 @@
   "Mirror – Style": {
    "url": "https://www.mirror.co.uk/3am/style/?service=rss",
    "status": "ok",
-   "stories": 4
+   "stories": 5
   },
   "Does My Bum Look 40 In This?": {
    "url": "http://doesmybumlook40.blogspot.com/feeds/posts/default?alt=rss",
@@ -2743,8 +2743,8 @@
   },
   "Oh So Glam": {
    "url": "http://www.ohsoglam.com/feed/",
-   "status": "HTTPError 504",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Allyson in Wonderland": {
    "url": "https://allysoninwonderland.com/feed/",
@@ -2803,12 +2803,12 @@
   },
   "The Outfit Repeater": {
    "url": "https://theoutfitrepeater.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 4
   },
   "En Brogue": {
    "url": "https://enbrogue.com/feed/",
-   "status": "URLError",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "Allie Wears": {
@@ -3018,8 +3018,8 @@
   },
   "Zeus Vintage": {
    "url": "https://www.zeusvintage.co.uk/blogs/zeus-vintage-blog.atom",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Flashback Summer": {
    "url": "https://www.flashbacksummer.com/feeds/posts/default?alt=rss",
@@ -3033,7 +3033,7 @@
   },
   "Empress Vintage": {
    "url": "https://empressvintage.com/blogs/empress-blog.atom",
-   "status": "HTTPError 403",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "Marilyn's Vintage Fashion Blog": {
@@ -3048,8 +3048,8 @@
   },
   "Vintage & Rags": {
    "url": "https://www.vintage-rags.de/blogs/news.atom",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 16
   },
   "Sneaker Bar Detroit": {
    "url": "http://sneakerbardetroit.com/feed/",
@@ -3118,33 +3118,33 @@
   },
   "Packer Shoes": {
    "url": "https://packershoes.com/blogs/packer-shoes.atom",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Feature Sneaker Boutique": {
    "url": "https://feature.com/blogs/feature-sneaker-boutique.atom",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Offspring": {
    "url": "https://www.offspring.co.uk/blog/feed/",
-   "status": "not a feed",
+   "status": "HTTPError 403",
    "stories": 0
   },
   "Sneaker Bistrony": {
    "url": "https://www.sneakerbistrony.com/feeds/posts/default",
-   "status": "HTTPError 403",
+   "status": "not a feed",
    "stories": 0
   },
   "Kick Game": {
    "url": "https://www.kickgame.co.uk/blogs/sneaker-news.atom",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Asphaltgold": {
    "url": "https://www.asphaltgold.com/en/blogs/allgemein.atom",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Sneakers.fr": {
    "url": "https://www.sneakers.fr/feed/",
@@ -3188,18 +3188,18 @@
   },
   "Sneaker Politics": {
    "url": "https://sneakerpolitics.com/blogs/editorial.atom",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Epitome ATL": {
    "url": "https://epitomeatl.com/blogs/news.atom",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Culture Kings": {
    "url": "https://www.culturekings.com.au/blogs/news.atom",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Sneakermag": {
    "url": "https://blog.sneakermag.de/feeds/posts/default?alt=rss",
@@ -3228,7 +3228,7 @@
   },
   "Drip Drops": {
    "url": "https://www.dripdrops.eu/blogs/drip-drops-blog.atom",
-   "status": "HTTPError 403",
+   "status": "HTTPError 402",
    "stories": 0
   },
   "Sneaker Novas": {
@@ -3543,8 +3543,8 @@
   },
   "Fashionotography": {
    "url": "https://fashionotography.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Frank Doorhof": {
    "url": "https://frankdoorhof.com/web/feed/",
@@ -3568,8 +3568,8 @@
   },
   "Anastasija": {
    "url": "https://www.anastasija.me/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 5
   },
   "The BK Mag": {
    "url": "https://thebkmag.com/tag/photography/feed/",
@@ -3593,8 +3593,8 @@
   },
   "The Fashion Camera": {
    "url": "https://thefashioncamera.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 8
   },
   "Minimal. / Visual.": {
    "url": "https://fashionfav.com/feed/",
@@ -3668,8 +3668,8 @@
   },
   "Holy Cows Berlin": {
    "url": "https://holycows-berlin.de/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "schickaa": {
    "url": "https://www.schickaa.com/feed/",
@@ -3833,7 +3833,7 @@
   },
   "032c": {
    "url": "https://032c.com/feed",
-   "status": "HTTPError 403",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "Document Journal": {
