@@ -4,8 +4,26 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 50 recent stories across the fashion media directory.</description>
-<lastBuildDate>Sun, 13 Dec 2026 06:00:29 +0000</lastBuildDate>
+<description>Newsletters from 51 recent stories across the fashion media directory.</description>
+<lastBuildDate>Sun, 13 Dec 2026 21:35:12 +0000</lastBuildDate>
+<item>
+<title>The Molehill (Viv Chen): how does vogue know about the piedmont avenue grandmas?</title>
+<link>https://www.themolehill.net/p/how-does-vogue-know-about-the-piedmont</link>
+<guid isPermaLink="true">https://www.themolehill.net/p/how-does-vogue-know-about-the-piedmont</guid>
+<pubDate>Sun, 13 Dec 2026 17:54:29 +0000</pubDate>
+<category>Newsletter</category>
+<description>zendaya’s oakland style, the chez panisse of edible gummies, and anne carson’s red boots.</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!6oDf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85c496b5-9900-4fdd-b8f9-6f460e2f4c72_1920x1080.png"/>
+</item>
+<item>
+<title>Blackbird Spyplane (Jonah Weiner &amp; Erin Wylie): The puffers that changed my mind</title>
+<link>https://www.blackbirdspyplane.com/p/the-puffers-that-changed-my-mind</link>
+<guid isPermaLink="true">https://www.blackbirdspyplane.com/p/the-puffers-that-changed-my-mind</guid>
+<pubDate>Sun, 13 Dec 2026 14:01:41 +0000</pubDate>
+<category>Newsletter</category>
+<description>And more wintertime wonders in a Concorde Coat Edit with vintage, new and unisex ideas</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!M8c9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd7e0bdd1-4d4e-47aa-9da9-fba2e5a98eae_1770x1433.png"/>
+</item>
 <item>
 <title>The Molehill (Viv Chen): this seller might have the best vintage shoe curation on ebay</title>
 <link>https://www.themolehill.net/p/this-seller-might-have-the-best-vintage</link>
@@ -446,15 +464,6 @@
 <category>Newsletter</category>
 <description>Five months in, here’s how it’s going.</description>
 <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/72948caf-f402-40a4-88ce-b3a414641840_1250x833.png"/>
-</item>
-<item>
-<title>So Many Thoughts (Elizabeth Holmes): Catherine’s Cancer Reflections</title>
-<link>https://somanythoughts.substack.com/p/catherines-cancer-reflections</link>
-<guid isPermaLink="true">https://somanythoughts.substack.com/p/catherines-cancer-reflections</guid>
-<pubDate>Tue, 01 Dec 2026 23:23:40 +0000</pubDate>
-<category>Newsletter</category>
-<description>What, and how, the Princess of Wales shares in ‘Heal.’</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!IXHo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9376de8e-0491-4588-9d36-0f3f03a5fb1f_8368x5584.jpeg"/>
 </item>
 </channel>
 </rss>
