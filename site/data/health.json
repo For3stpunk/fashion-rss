@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:35:12+00:00",
+ "updated": "2026-12-14T14:03:38+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -94,7 +94,7 @@
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 9
+   "stories": 8
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -353,8 +353,8 @@
   },
   "Styling You": {
    "url": "https://www.stylingyou.com.au/feed/",
-   "status": "ok",
-   "stories": 8
+   "status": "HTTPError 520",
+   "stories": 0
   },
   "Styled Snapshots": {
    "url": "https://styledsnapshots.com/feed",
@@ -1278,7 +1278,7 @@
   },
   "Jing Daily": {
    "url": "https://jingdaily.com/feed/",
-   "status": "HTTPError 402",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "Style Du Monde": {
@@ -1544,7 +1544,7 @@
   "DMARGE": {
    "url": "https://dmarge.com/feed",
    "status": "ok",
-   "stories": 25
+   "stories": 20
   },
   "Tokyo Fashion": {
    "url": "https://tokyofashion.com/feed/",
@@ -1683,8 +1683,8 @@
   },
   "Scout The City": {
    "url": "https://scoutthecity.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Kelly in the City": {
    "url": "https://kellyinthecity.com/feed/",
@@ -2418,8 +2418,8 @@
   },
   "Pretty Big Butterflies": {
    "url": "https://prettybigbutterflies.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Curvaceously Bee": {
    "url": "https://www.curvaceouslybee.com/feed/",
@@ -2619,7 +2619,7 @@
   "Mirror – Style": {
    "url": "https://www.mirror.co.uk/3am/style/?service=rss",
    "status": "ok",
-   "stories": 5
+   "stories": 6
   },
   "Does My Bum Look 40 In This?": {
    "url": "http://doesmybumlook40.blogspot.com/feeds/posts/default?alt=rss",
@@ -3038,8 +3038,8 @@
   },
   "Marilyn's Vintage Fashion Blog": {
    "url": "https://vintagefashionblog.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "The Vintage Traveler": {
    "url": "https://thevintagetraveler.wordpress.com/feed/",
@@ -3363,8 +3363,8 @@
   },
   "The Fashion Coffee": {
    "url": "https://www.thefashioncoffee.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Trend & The City": {
    "url": "https://www.trendandthecity.it/feed/",
@@ -3378,8 +3378,8 @@
   },
   "Coco et La Vie en Rose": {
    "url": "https://cocoetlavieenrose.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "PFG Style": {
    "url": "http://www.pfgstyle.com/feed",
