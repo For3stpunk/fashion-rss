@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:03:38+00:00",
+ "updated": "2026-12-15T12:01:19+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -94,7 +94,7 @@
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 8
+   "stories": 12
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -218,7 +218,7 @@
   },
   "Corporette": {
    "url": "http://feeds.feedblitz.com/corporette",
-   "status": "URLError",
+   "status": "HTTPError 404",
    "stories": 0
   },
   "Capitol Hill Style": {
@@ -653,8 +653,8 @@
   },
   "Coco Bassey": {
    "url": "https://cocobassey.com/category/fashion/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Style Pantry": {
    "url": "https://stylepantry.com/feed/",
@@ -813,8 +813,8 @@
   },
   "Love.Style.Mindfulness": {
    "url": "https://www.lovestylemindfulness.co.uk/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Buckets & Spades": {
    "url": "http://www.bucketsandspadesblog.com/feeds/posts/default",
@@ -998,8 +998,8 @@
   },
   "Man For Himself": {
    "url": "https://manforhimself.com/feed/",
-   "status": "ok",
-   "stories": 20
+   "status": "URLError",
+   "stories": 0
   },
   "What Olivia Did": {
    "url": "https://whatoliviadid.com/feed/",
@@ -1408,8 +1408,8 @@
   },
   "The Curvy Fashionista": {
    "url": "https://thecurvyfashionista.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "not a feed",
+   "stories": 0
   },
   "Autum Love": {
    "url": "https://www.autumlove.com/blog?format=rss",
@@ -1548,8 +1548,8 @@
   },
   "Tokyo Fashion": {
    "url": "https://tokyofashion.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "TheIndustry.fashion": {
    "url": "https://www.theindustry.fashion/feed/",
@@ -1683,8 +1683,8 @@
   },
   "Scout The City": {
    "url": "https://scoutthecity.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Kelly in the City": {
    "url": "https://kellyinthecity.com/feed/",
@@ -1918,8 +1918,8 @@
   },
   "Cliché Magazine": {
    "url": "https://clichemag.com/feed/",
-   "status": "ok",
-   "stories": 12
+   "status": "not a feed",
+   "stories": 0
   },
   "Seventeen": {
    "url": "https://www.seventeen.com/rss/all.xml/",
@@ -2418,8 +2418,8 @@
   },
   "Pretty Big Butterflies": {
    "url": "https://prettybigbutterflies.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Curvaceously Bee": {
    "url": "https://www.curvaceouslybee.com/feed/",
@@ -2668,8 +2668,8 @@
   },
   "Apparel Entrepreneurship": {
    "url": "https://www.apparelentrepreneurship.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "A Shaded View on Fashion": {
    "url": "https://ashadedviewonfashion.com/feed/",
@@ -3038,8 +3038,8 @@
   },
   "Marilyn's Vintage Fashion Blog": {
    "url": "https://vintagefashionblog.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Vintage Traveler": {
    "url": "https://thevintagetraveler.wordpress.com/feed/",
@@ -3158,8 +3158,8 @@
   },
   "Cool Sneakers": {
    "url": "https://www.coolsneakers.dk/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "The Deffest": {
    "url": "https://www.thedeffest.com/blog?format=rss",
@@ -3363,8 +3363,8 @@
   },
   "The Fashion Coffee": {
    "url": "https://www.thefashioncoffee.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Trend & The City": {
    "url": "https://www.trendandthecity.it/feed/",
@@ -3668,8 +3668,8 @@
   },
   "Holy Cows Berlin": {
    "url": "https://holycows-berlin.de/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "schickaa": {
    "url": "https://www.schickaa.com/feed/",
@@ -3799,7 +3799,7 @@
   "Hypebae": {
    "url": "https://hypebae.com/feed",
    "status": "ok",
-   "stories": 19
+   "stories": 20
   },
   "Sneaker News": {
    "url": "https://sneakernews.com/feed/",
