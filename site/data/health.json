@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:01:32+00:00",
+ "updated": "2026-12-17T19:45:55+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -89,12 +89,12 @@
   "Hypebeast": {
    "url": "https://hypebeast.com/fashion/feed",
    "status": "ok",
-   "stories": 19
+   "stories": 18
   },
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 8
+   "stories": 5
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -188,7 +188,7 @@
   },
   "Accidental Icon": {
    "url": "https://www.accidentalicon.com/feed/",
-   "status": "HTTPError 522",
+   "status": "not a feed",
    "stories": 0
   },
   "That's Not My Age": {
@@ -433,8 +433,8 @@
   },
   "The Sweetest Thing": {
    "url": "https://www.thesweetestthingblog.com/feed/",
-   "status": "not a feed",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Carrie Bradshaw Lied": {
    "url": "https://carriebradshawlied.com/feed",
@@ -653,8 +653,8 @@
   },
   "Coco Bassey": {
    "url": "https://cocobassey.com/category/fashion/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Style Pantry": {
    "url": "https://stylepantry.com/feed/",
@@ -718,8 +718,8 @@
   },
   "Not Jess Fashion (Jessica Wang)": {
    "url": "https://www.notjessfashion.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Girl With Curves": {
    "url": "https://girlwithcurves.com/feed",
@@ -1053,13 +1053,13 @@
   },
   "Sandra Semburg": {
    "url": "https://www.sandrasemburg.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Fashion Vernissage": {
    "url": "https://fashionvernissage.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Hoard of Trends": {
    "url": "http://www.hoardoftrends.com/feed/",
@@ -1098,8 +1098,8 @@
   },
   "Andysparkles": {
    "url": "https://andysparkles.de/fashion/feed",
-   "status": "ok",
-   "stories": 7
+   "status": "URLError",
+   "stories": 0
   },
   "My Fashion Life": {
    "url": "https://www.myfashionlife.com/feed/",
@@ -1253,8 +1253,8 @@
   },
   "Luxiders Magazine": {
    "url": "https://luxiders.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Eluxe Magazine": {
    "url": "https://eluxemagazine.com/feed/",
@@ -1548,8 +1548,8 @@
   },
   "Tokyo Fashion": {
    "url": "https://tokyofashion.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "TheIndustry.fashion": {
    "url": "https://www.theindustry.fashion/feed/",
@@ -1558,8 +1558,8 @@
   },
   "Drapers": {
    "url": "https://www.drapersonline.com/feed",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "Fibre2Fashion": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTnU6fF5ds7_V3pluh5sZvA",
@@ -1683,8 +1683,8 @@
   },
   "Scout The City": {
    "url": "https://scoutthecity.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "not a feed",
+   "stories": 0
   },
   "Kelly in the City": {
    "url": "https://kellyinthecity.com/feed/",
@@ -1758,8 +1758,8 @@
   },
   "The View from 5 ft. 2": {
    "url": "https://www.viewfrom5ft2.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "My Style Pill": {
    "url": "http://www.mystylepill.com/feed/",
@@ -1908,8 +1908,8 @@
   },
   "INDIE Magazine": {
    "url": "https://indie-mag.com/feed/",
-   "status": "ok",
-   "stories": 20
+   "status": "URLError",
+   "stories": 0
   },
   "Fashion Journal": {
    "url": "https://fashionjournal.com.au/feed/",
@@ -2423,8 +2423,8 @@
   },
   "Curvaceously Bee": {
    "url": "https://www.curvaceouslybee.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Fashion Schlub": {
    "url": "https://fashionschlub.com/feed/",
@@ -2433,8 +2433,8 @@
   },
   "Wannabe Princess": {
    "url": "https://www.wannabeprincess.co.uk/feed/?alt=rss",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 7
   },
   "Stephanie Yeboah": {
    "url": "http://stephanieyeboah.com/feed",
@@ -2518,8 +2518,8 @@
   },
   "Extra Inches": {
    "url": "http://www.extra-inches.de/en/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Chief of Style": {
    "url": "https://chiefofstyle.com/feed/",
@@ -2543,8 +2543,8 @@
   },
   "Curvily": {
    "url": "https://curvilyfashion.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Natalie in the City": {
    "url": "https://www.natalieinthecity.com/feeds/posts/default",
@@ -2683,7 +2683,7 @@
   },
   "StartUp FASHION": {
    "url": "https://startupfashion.com/category/fashion-business-advice-and-tips/feed/",
-   "status": "TimeoutError",
+   "status": "HTTPError 429",
    "stories": 0
   },
   "The Fashion Retailer": {
@@ -2743,8 +2743,8 @@
   },
   "Oh So Glam": {
    "url": "http://www.ohsoglam.com/feed/",
-   "status": "HTTPError 504",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Allyson in Wonderland": {
    "url": "https://allysoninwonderland.com/feed/",
@@ -2868,8 +2868,8 @@
   },
   "Fashionnights": {
    "url": "https://fashionights.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 520",
+   "stories": 0
   },
   "FORWARD Fashion Toronto": {
    "url": "https://forwardfashiontoronto.com/feed",
@@ -2973,8 +2973,8 @@
   },
   "StrangeBlog": {
    "url": "https://www.strangegirl.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Gracefully Vintage": {
    "url": "http://www.gracefullyvintage.com.au/feeds/posts/default?alt=rss",
@@ -2983,8 +2983,8 @@
   },
   "RetroCat": {
    "url": "https://retrocat.de/category/fashion/feed/?lang=en",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Vintage-Retro": {
    "url": "https://www.vintage-retro.com/feed/",
@@ -3038,8 +3038,8 @@
   },
   "Marilyn's Vintage Fashion Blog": {
    "url": "https://vintagefashionblog.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Vintage Traveler": {
    "url": "https://thevintagetraveler.wordpress.com/feed/",
@@ -3278,8 +3278,8 @@
   },
   "Punky B": {
    "url": "https://www.punky-b.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "not a feed",
+   "stories": 0
   },
   "Dress Like a Parisian": {
    "url": "https://dresslikeaparisian.com/feed/",
@@ -3613,8 +3613,8 @@
   },
   "lovethislook.de": {
    "url": "https://www.lovethislook.de/category/fashion/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Josie Loves": {
    "url": "https://josieloves.de/thema/fashion/feed/",
@@ -3628,8 +3628,8 @@
   },
   "fashionblonde": {
    "url": "https://fashionblonde.de/category/fashion/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Topagemodel": {
    "url": "https://www.topagemodel.de/category/magazine-en/fashion/feed/",
@@ -3643,13 +3643,13 @@
   },
   "Chris Mavu": {
    "url": "http://chrismavu.com/category/fashion/feed/",
-   "status": "ok",
-   "stories": 2
+   "status": "URLError",
+   "stories": 0
   },
   "Véronique Sophie": {
    "url": "https://www.veroniquesophie.com/fashion/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Instylequeen": {
    "url": "https://www.instylequeen.de/?feed=rss2&cat=11/feed",
@@ -3683,8 +3683,8 @@
   },
   "Style Taxi": {
    "url": "https://style-taxi.com/kategorie/fashion/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Glamour Sister": {
    "url": "https://glamoursister.com/feed/",
