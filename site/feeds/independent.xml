@@ -4,8 +4,8 @@
 <title>Fashion RSS: Independent magazines</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/independent.xml" rel="self" type="application/rss+xml"/>
-<description>Independent magazines from 270 recent stories across the fashion media directory.</description>
-<lastBuildDate>Thu, 17 Dec 2026 00:05:17 +0000</lastBuildDate>
+<description>Independent magazines from 267 recent stories across the fashion media directory.</description>
+<lastBuildDate>Thu, 17 Dec 2026 05:51:36 +0000</lastBuildDate>
 <item>
 <title>i-D: Trekking the Swiss Alps With Kim Kardashian, The North Face, and SKIMS</title>
 <link>https://i-d.co/article/skims-northface-kim-kardashian/</link>
@@ -48,6 +48,15 @@
 <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
 <category>Independent magazine</category>
 <description>A KALTBLUT exclusive introducing LA-based pop artist, DJ and performer Saint Ahmad. Creative Direction, Photography, Retouching &amp; Editorial …</description>
+</item>
+<item>
+<title>Wonderland: Forrest Nolan Presses Play</title>
+<link>/2026/12/16/forrest-nolan-presses-play/</link>
+<guid isPermaLink="true">/2026/12/16/forrest-nolan-presses-play/</guid>
+<pubDate>Wed, 16 Dec 2026 17:39:30 +0000</pubDate>
+<category>Independent magazine</category>
+<description>In an era where nonchalance is heralded and performed, Forrest Nolan has created the perfect antidote: Indie Movie Soundtrack. His first record in three years, Nolan opens up to Wonderland about love in your twenties and growing up on indie rom-coms. There’s a distinct visceral f</description>
+<media:thumbnail url="//media.wonderlandmagazine.com/uploads/2026/12/Scan51-1810x1200.jpg"/>
 </item>
 <item>
 <title>i-D: SantaCon, Straight-Up!</title>
@@ -2365,41 +2374,6 @@
 <category>Independent magazine</category>
 <description>Last Updated on December 5, 2026 by Cliche What comes to your mind when you think about a balanced lifestyle? A balanced lifestyle does not mean having every part of your life perfectly organized. The thing about life is that it is quite unpredictable. Some days you are productiv</description>
 <media:thumbnail url="https://clichemag.com/wp-content/uploads/2026/11/girl-sleep-lying-down-dog-pet-owner-asian-asian-woman-young-woman-upside-down-asleep-sleeping-sleeping-woman-female-woman-dreaming-portrait-resting-relax-dream-stockpack-pixabay.jpg"/>
-</item>
-<item>
-<title>Kaltblut: Project Box</title>
-<link>https://www.kaltblut-magazine.com/project-box/</link>
-<guid isPermaLink="true">https://www.kaltblut-magazine.com/project-box/</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
-<category>Independent magazine</category>
-<description>Project Box – A Fashion Photography Workshop by Stoney Darkstone, in association with The Atelier of Muses. All …</description>
-<media:thumbnail url="https://www.kaltblut-magazine.com/wp-content/uploads/2026/12/Project-Box-STONEY-1.jpg"/>
-</item>
-<item>
-<title>Schön! Magazine: the schön! express | a christmas story – day 5</title>
-<link>https://schonmagazine.com/the-schon-express-a-christmas-story-day-5/</link>
-<guid isPermaLink="true">https://schonmagazine.com/the-schon-express-a-christmas-story-day-5/</guid>
-<pubDate>Sat, 05 Dec 2026 09:00:36 +0000</pubDate>
-<category>Independent magazine</category>
-<description>chapter five | silver, porcelain and candlelight By eight o’clock, the dining car of the Schön! Express has become a low-lit, glittering space dressed in old-world hospitality. Crisp linen catches the flicker of the delicate lamps, glassware chimes softly against the rhythm of th</description>
-<media:thumbnail url="https://schonmagazine.com/wp-content/uploads/2026/11/buccellati_xmasstoory_news_4.jpeg"/>
-</item>
-<item>
-<title>10 Magazine: Jonathan Anderson Brings Dior to Dublin</title>
-<link>https://10magazine.com/jonathan-anderson-dior-dublin-fall-2027-show/</link>
-<guid isPermaLink="true">https://10magazine.com/jonathan-anderson-dior-dublin-fall-2027-show/</guid>
-<pubDate>Sat, 05 Dec 2026 08:42:21 +0000</pubDate>
-<category>Independent magazine</category>
-<description>Jonathan Anderson brought Dior home to Ireland. The designer grew up in Londonderry in the North, but for his fall 2027 show, chose Dublin’s Trinity College as his show location. The catwalk stretched through the university’s 18th-century Long Room library, which is quite the roo</description>
-</item>
-<item>
-<title>Schön! Magazine: downward</title>
-<link>https://schonmagazine.com/downward/</link>
-<guid isPermaLink="true">https://schonmagazine.com/downward/</guid>
-<pubDate>Sat, 05 Dec 2026 07:05:44 +0000</pubDate>
-<category>Independent magazine</category>
-<description>Flounce around with Gabriela in this Schön! editorial lensed by photographer Alessia Barontini with creative direction and fashion by Chiara Naretto who styles her in looks by Flavia Cavalcanti Costumes, Dolce &amp; Gabbana and others, with hair by stylist Daniele Cancemi and make up</description>
-<media:thumbnail url="https://schonmagazine.com/wp-content/uploads/2026/12/Schon-Magazine-downward.jpg"/>
 </item>
 </channel>
 </rss>

@@ -5,12 +5,12 @@
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/editions.xml" rel="self" type="application/rss+xml"/>
 <description>Vogue, ELLE, Harper&#x27;s Bazaar, GQ and their editions from 300 recent stories across the fashion media directory.</description>
-<lastBuildDate>Thu, 17 Dec 2026 00:05:17 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 05:51:36 +0000</lastBuildDate>
 <item>
 <title>Vogue: Reem Acra Pre-Fall 2027</title>
 <link>https://www.vogue.com/fashion-shows/pre-fall-2027/reem-acra</link>
 <guid isPermaLink="true">https://www.vogue.com/fashion-shows/pre-fall-2027/reem-acra</guid>
-<pubDate>Thu, 17 Dec 2026 00:01:38 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 05:47:00 +0000</pubDate>
 <category>Major magazine</category>
 <description></description>
 <media:thumbnail url="https://assets.vogue.com/photos/6b225c821a65cf85a1b00257/master/pass/00001-reem-acra-pre-fall-2027-credit-brand.jpg"/>
@@ -19,7 +19,7 @@
 <title>Vogue: Max Mara Pre-Fall 2027</title>
 <link>https://www.vogue.com/fashion-shows/pre-fall-2027/max-mara</link>
 <guid isPermaLink="true">https://www.vogue.com/fashion-shows/pre-fall-2027/max-mara</guid>
-<pubDate>Thu, 17 Dec 2026 00:01:38 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 05:47:00 +0000</pubDate>
 <category>Major magazine</category>
 <description></description>
 <media:thumbnail url="https://assets.vogue.com/photos/6b21543a9759dd7edeb584e9/master/pass/00001-max-mara-pre-fall-2027-credit-brand.jpg"/>
@@ -28,10 +28,406 @@
 <title>Vogue: Ganni Pre-Fall 2027</title>
 <link>https://www.vogue.com/fashion-shows/pre-fall-2027/ganni</link>
 <guid isPermaLink="true">https://www.vogue.com/fashion-shows/pre-fall-2027/ganni</guid>
-<pubDate>Thu, 17 Dec 2026 00:01:38 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 05:47:00 +0000</pubDate>
 <category>Major magazine</category>
 <description></description>
 <media:thumbnail url="https://assets.vogue.com/photos/6b1329778689db3eba71cd94/master/pass/00001-ganni-pre-fall-2027-credit-brand.jpg"/>
+</item>
+<item>
+<title>Vogue Italia: Oroscopo di oggi dei Gemelli: cosa ti riservano le stelle?</title>
+<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-gemelli</link>
+<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-gemelli</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>Oroscopo di oggi 17 dicembre 2026, le previsioni astrologiche per il segno zodiacale dei Gemelli</description>
+<media:thumbnail url="https://compass-media.vogue.it/photos/680d090ccbb6e78678dced2c/master/pass/oroscopo%20oggi%20gemelli.jpg"/>
+</item>
+<item>
+<title>Vogue Italia: Oroscopo di oggi del Toro: cosa ti riservano le stelle?</title>
+<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-toro</link>
+<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-toro</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>Oroscopo di oggi 17 dicembre 2026, le previsioni astrologiche per il segno zodiacale del Toro</description>
+<media:thumbnail url="https://compass-media.vogue.it/photos/680d0717d918c058e5b7d186/master/pass/oroscopo%20oggi%20toro.jpg"/>
+</item>
+<item>
+<title>Vogue Italia: Oroscopo di oggi dell&#x27;Acquario: cosa ti riservano le stelle?</title>
+<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-acquario</link>
+<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-acquario</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>Oroscopo di oggi 17 dicembre 2026, le previsioni astrologiche per il segno zodiacale dell&#x27;Acquario</description>
+<media:thumbnail url="https://compass-media.vogue.it/photos/680d19fdc9c01d216075c8c5/master/pass/oroscopo%20oggi%20acquario.jpg"/>
+</item>
+<item>
+<title>Vogue Italia: Oroscopo di oggi della Bilancia: cosa ti riservano le stelle?</title>
+<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-bilancia</link>
+<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-bilancia</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>Oroscopo di oggi 17 dicembre 2026, le previsioni astrologiche per il segno zodiacale della Bilancia</description>
+<media:thumbnail url="https://compass-media.vogue.it/photos/680d10960aa5446497b1d048/master/pass/oroscopo%20oggi%20bilancia.jpg"/>
+</item>
+<item>
+<title>Vogue Italia: Oroscopo di oggi della Vergine: cosa ti riservano le stelle?</title>
+<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-vergine</link>
+<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-vergine</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>Oroscopo di oggi 17 dicembre 2026, le previsioni astrologiche per il segno zodiacale della Vergine</description>
+<media:thumbnail url="https://compass-media.vogue.it/photos/680d0e8ce8a715e2a30410b3/master/pass/oroscopo%20oggi%20vergine.jpg"/>
+</item>
+<item>
+<title>Vogue Italia: Oroscopo di oggi dei Pesci: cosa ti riservano le stelle?</title>
+<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-pesci</link>
+<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-pesci</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>Oroscopo di oggi 17 dicembre 2026, le previsioni astrologiche per il segno zodiacale dei Pesci</description>
+<media:thumbnail url="https://compass-media.vogue.it/photos/680d1c67c9c01d216075c8c7/master/pass/oroscopo%20oggi%20pesci.jpg"/>
+</item>
+<item>
+<title>Vogue Italia: Oroscopo di oggi del Cancro: cosa ti riservano le stelle?</title>
+<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-cancro</link>
+<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-cancro</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>Oroscopo di oggi 17 dicembre 2026, le previsioni astrologiche per il segno zodiacale del Cancro</description>
+<media:thumbnail url="https://compass-media.vogue.it/photos/680d0aade5bd17a26ad5ebe6/master/pass/oroscopo%20oggi%20cancro.jpg"/>
+</item>
+<item>
+<title>Vogue Italia: Oroscopo di oggi dello Scorpione: cosa ti riservano le stelle?</title>
+<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-scorpione</link>
+<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-scorpione</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>Oroscopo di oggi 17 dicembre 2026, le previsioni astrologiche per il segno zodiacale dello Scorpione</description>
+<media:thumbnail url="https://compass-media.vogue.it/photos/680d123a94a350dec390bee3/master/pass/oroscopo%20oggi%20scorpione.jpg"/>
+</item>
+<item>
+<title>Vogue Italia: Oroscopo di oggi del Leone: cosa ti riservano le stelle?</title>
+<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-leone</link>
+<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-leone</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>Oroscopo di oggi 17 dicembre 2026, le previsioni astrologiche per il segno zodiacale del Leone</description>
+<media:thumbnail url="https://compass-media.vogue.it/photos/680d0cee94a350dec390bee1/master/pass/oroscopo%20oggi%20leone.jpg"/>
+</item>
+<item>
+<title>Vogue Italia: Oroscopo di oggi del Sagittario: cosa ti riservano le stelle?</title>
+<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-sagittario</link>
+<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-sagittario</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>Oroscopo di oggi 17 dicembre 2026, le previsioni astrologiche per il segno zodiacale del Sagittario</description>
+<media:thumbnail url="https://compass-media.vogue.it/photos/680d13ffcbb6e78678dced2e/master/pass/oroscopo%20oggi%20Sagittario.jpg"/>
+</item>
+<item>
+<title>Vogue Italia: Oroscopo di oggi del Capricorno cosa ti riservano le stelle?</title>
+<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-capricorno</link>
+<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-capricorno</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>Oroscopo di oggi 17 dicembre 2026, le previsioni astrologiche per il segno zodiacale del Capricorno</description>
+<media:thumbnail url="https://compass-media.vogue.it/photos/680d1634e4b776b639bade47/master/pass/oroscopo%20oggi%20capricorno.jpg"/>
+</item>
+<item>
+<title>Vogue Italia: Oroscopo di oggi dell&#x27;Ariete: cosa ti riservano le stelle?</title>
+<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-ariete</link>
+<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-ariete</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>Oroscopo di oggi 17 dicembre 2026, le previsioni astrologiche per il segno zodiacale dell&#x27;Ariete</description>
+<media:thumbnail url="https://compass-media.vogue.it/photos/680d056de8a715e2a30410b1/master/pass/oroscopo%20oggi%20ariete.jpg"/>
+</item>
+<item>
+<title>Vogue: The Fashion and Beauty Deals That Defined 2026</title>
+<link>https://www.vogue.com/article/the-fashion-and-beauty-deals-that-defined-2026</link>
+<guid isPermaLink="true">https://www.vogue.com/article/the-fashion-and-beauty-deals-that-defined-2026</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
+<category>Major magazine</category>
+<description>With fewer but bigger-buck deals in 2026, here are the M&amp;A headlines that defined fashion, beauty and retail — and what investors are on the lookout for in the year ahead.</description>
+<media:thumbnail url="https://assets.vogue.com/photos/6b227e267f107b1f27c8d560/master/pass/-story.jpg"/>
+</item>
+<item>
+<title>Vogue: From Maxxing to Fangirling: The 5 Top Consumer Trends of 2026</title>
+<link>https://www.vogue.com/article/from-maxxing-to-fangirling-the-5-top-consumer-trends-of-2026</link>
+<guid isPermaLink="true">https://www.vogue.com/article/from-maxxing-to-fangirling-the-5-top-consumer-trends-of-2026</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
+<category>Major magazine</category>
+<description>It’s been a big year of consumer dichotomies, as audiences grapple with the rise of AI and resist its effects on culture.</description>
+<media:thumbnail url="https://assets.vogue.com/photos/6b22cb05eccccfc051b0cd73/master/pass/-story%20-%202026-12-16T172759.417.jpg"/>
+</item>
+<item>
+<title>Vogue France: 3 podcasts à écouter pour survivre à une réunion de famille</title>
+<link>https://www.vogue.fr/article/podcasts-famille-fetes-noel-bien-etre</link>
+<guid isPermaLink="true">https://www.vogue.fr/article/podcasts-famille-fetes-noel-bien-etre</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>À destination de celles et ceux qui craignent de futures conversations embarrassantes, frustrantes ou tout simplement pénibles, autour de la table de Noël.</description>
+<media:thumbnail url="https://media.vogue.fr/photos/6b1ac6a7ad11207c1a72b25c/master/pass/downloadgram.org_927763798_18655945381037468_3322302182881964901_n.jpg"/>
+</item>
+<item>
+<title>InStyle: Our Editors Own 33 Quince Sweaters Combined—These 9 Cozy-Chic Cotton, Cashmere, and Wool Styles Made Our A-List</title>
+<link>https://www.instyle.com/quince-cashmere-cotton-wool-sweaters-editor-favorites-12386881</link>
+<guid isPermaLink="true">https://www.instyle.com/quince-cashmere-cotton-wool-sweaters-editor-favorites-12386881</guid>
+<pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+<category>Major magazine</category>
+<description>Prices start at $30.</description>
+<media:thumbnail url="https://www.instyle.com/thmb/7huQ31usqxmM34ReVi4Y2Euoigo=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/is-quince-sweaters-tout-5ea94613bc6f4ca5ae4b330391840068.jpg"/>
+</item>
+<item>
+<title>Vogue Taiwan: 風格名人選禮｜可以為精品心動，也能為一顆軟糖雀躍！風格創作者 Julia 的 2026 年末 Gift List，散發天馬行空的粉紅浪漫</title>
+<link>https://www.vogue.com.tw/article/2026giftseason-julia</link>
+<guid isPermaLink="true">https://www.vogue.com.tw/article/2026giftseason-julia</guid>
+<pubDate>Thu, 17 Dec 2026 04:59:37 +0000</pubDate>
+<category>Vogue edition</category>
+<description>比起追逐流行，Julia 更相信自己的第一眼直覺！風格創作者 Julia 公開 2026 年末禮物清單，從精品收藏、旅行好物到童趣小物，一窺她忠於自我、天馬行空的選物哲學，為年末送禮與自我犒賞找尋靈感。</description>
+<media:thumbnail url="https://media.vogue.com.tw/photos/6b20161a93b6f9275478416a/master/pass/pa%F0%9F%90%BCda!%20pa%F0%9F%90%BCda!%20(2).jpg"/>
+</item>
+<item>
+<title>Vogue Taiwan: 不缺錢的亞曼尼，為何賣股給萊雅？</title>
+<link>https://www.vogue.com.tw/article/armani-sells-stake-to-loreal</link>
+<guid isPermaLink="true">https://www.vogue.com.tw/article/armani-sells-stake-to-loreal</guid>
+<pubDate>Thu, 17 Dec 2026 04:57:34 +0000</pubDate>
+<category>Vogue edition</category>
+<description>萊雅入股、LVMH退出：亞曼尼遺囑牽動的精品接班戰</description>
+<media:thumbnail url="https://media.vogue.com.tw/photos/6b23644368141b3c5b4dd14b/master/pass/1391076381"/>
+</item>
+<item>
+<title>Vogue Taiwan: 禮物季VOGUE編輯選品｜時尚編輯Amber推薦：審美是很私人的事，心動也是</title>
+<link>https://www.vogue.com.tw/article/2026-禮物季-vogue-編輯推薦-amber</link>
+<guid isPermaLink="true">https://www.vogue.com.tw/article/2026-禮物季-vogue-編輯推薦-amber</guid>
+<pubDate>Thu, 17 Dec 2026 04:54:11 +0000</pubDate>
+<category>Vogue edition</category>
+<description>回顧2026年，那些讓我念念不忘的服裝、珠寶、配件，還有一本關於藝術與佔有慾的書。</description>
+<media:thumbnail url="https://media.vogue.com.tw/photos/6b235c88f0825ab710ccbd0d/master/pass/Amber_2.jpg"/>
+</item>
+<item>
+<title>Vogue Taiwan: 微醺地圖｜香港自由行夜晚怎麼排？跟著在地調酒師走一趟中環蘇豪：4 間必喝酒吧與私房宵夜美食請收藏</title>
+<link>https://www.vogue.com.tw/article/香港-酒吧-宵夜</link>
+<guid isPermaLink="true">https://www.vogue.com.tw/article/香港-酒吧-宵夜</guid>
+<pubDate>Thu, 17 Dec 2026 04:00:43 +0000</pubDate>
+<category>Vogue edition</category>
+<description>如果你最近正在規劃香港自由行，這篇中環酒吧地圖應該馬上收藏？這次我們跟著香港四季酒店 ARGO 調酒師 Bling Wu 深入中環夜色，實地走訪四間香港酒吧，更挖掘調酒師私藏中環深夜宵夜，帶大家一次掌握內行人的香港夜生活動線。</description>
+<media:thumbnail url="https://media.vogue.com.tw/photos/6b1e04c3fc4b54f44834f033/master/pass/IMG20261202193818.jpg"/>
+</item>
+<item>
+<title>Vogue Taiwan: Alessandro Michele真要離任Valentino？官方親自強硬闢謠：對不實流言的散播感到遺憾</title>
+<link>https://www.vogue.com.tw/article/alessandro-michele-is-not-leaving-valentino</link>
+<guid isPermaLink="true">https://www.vogue.com.tw/article/alessandro-michele-is-not-leaving-valentino</guid>
+<pubDate>Thu, 17 Dec 2026 03:50:28 +0000</pubDate>
+<category>Vogue edition</category>
+<description>Valentino聲明：「集團再次強調對Alessandro Michele的信心與信任，並重申長期支持他領導的Valentino創意方向。」</description>
+<media:thumbnail url="https://media.vogue.com.tw/photos/6b2357762f54e1757a056fe8/master/pass/00081-valentino-spring-2027-ready-to-wear-credit-gorunway.jpeg"/>
+</item>
+<item>
+<title>InStyle: Kate Middleton, 44, Makes Bundling Up Look Chic—I’m Copying Her Winter Outfits With Amazon Styles From $9</title>
+<link>https://www.instyle.com/kate-middleton-outfits-amazon-december-2026-12385328</link>
+<guid isPermaLink="true">https://www.instyle.com/kate-middleton-outfits-amazon-december-2026-12385328</guid>
+<pubDate>Thu, 17 Dec 2026 03:30:00 +0000</pubDate>
+<category>Major magazine</category>
+<description>You can be a princess on a budget.</description>
+<media:thumbnail url="https://www.instyle.com/thmb/hlD5cGj1-kJDS9MnC0Dnf8piS0E=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/is-kate-middleton-44-makes-bundling-up-look-chic-tout-fbf07796561b46e3b7936e8510ba4289.jpg"/>
+</item>
+<item>
+<title>Vogue Taiwan: 香水噴越多，香氣就越持久？香氛專家的回答可能跟你想的不一樣</title>
+<link>https://www.vogue.com.tw/article/噴香水更持久</link>
+<guid isPermaLink="true">https://www.vogue.com.tw/article/噴香水更持久</guid>
+<pubDate>Thu, 17 Dec 2026 03:16:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>香水怎麼噴才持久？不是噴得越多越好，香氛專家揭開6個讓香氣更持久的關鍵</description>
+<media:thumbnail url="https://media.vogue.com.tw/photos/6b23533912570d5afaaf093a/master/pass/GettyImages-2297903836.jpg"/>
+</item>
+<item>
+<title>InStyle: I Asked 6 Chic Fashion Editors Which Aritzia Super Puff Coats Are Actually Worth Buying This Winter</title>
+<link>https://www.instyle.com/editor-tested-aritzia-super-puff-coats-winter-12386583</link>
+<guid isPermaLink="true">https://www.instyle.com/editor-tested-aritzia-super-puff-coats-winter-12386583</guid>
+<pubDate>Thu, 17 Dec 2026 03:00:00 +0000</pubDate>
+<category>Major magazine</category>
+<description>Shop waterproof, windproof, cropped, and long styles.</description>
+<media:thumbnail url="https://www.instyle.com/thmb/xN72uzMvzCdkqZFspqN8Qcdi6Is=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/ins-small-roundup-i-asked-fashion-editors-which-aritzia-superpuff-they-love-most-these-are-the-tk-styles-they-say-you-need-before-winter-tout-45acc557c2f747cdaecd99d2e09636b5.jpg"/>
+</item>
+<item>
+<title>Vogue Japan: 米津玄師が語る、創作の原動力──「どうしてそうなんだろう？」ということを考え続ける</title>
+<link>https://www.vogue.co.jp/article/kenshi-yonezu-tour-ghost-interview</link>
+<guid isPermaLink="true">https://www.vogue.co.jp/article/kenshi-yonezu-tour-ghost-interview</guid>
+<pubDate>Thu, 17 Dec 2026 03:00:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>米津玄師が、11月から開催されている全国アリーナツアー「米津玄師 2026 TOUR / GHOST」に続き、12月末から来年2月にかけて「KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST」でアジア、北米、ヨーロッパの世界11都市を巡る。自身最大規模となるワールドツアーを控える彼に『劇場版 薬屋のひとりごと 亡妃の秘宝』の主題歌として書き下ろした新曲「春が灯り」、ツアーや創作の原動力について語ってもらった。</description>
+<media:thumbnail url="https://media.vogue.co.jp/photos/6b19660ea669069e0aa96d38/master/pass/Keshi_Yonezu_AP_EX_VOGUE1.jpg"/>
+</item>
+<item>
+<title>ELLE UK: Your Daily Horoscope For Every Star Sign On 17th December 2026</title>
+<link>https://www.elle.com/uk/horoscopes/a74722449/17th-december-2026-daily-horoscope/</link>
+<guid isPermaLink="true">https://www.elle.com/uk/horoscopes/a74722449/17th-december-2026-daily-horoscope/</guid>
+<pubDate>Thu, 17 Dec 2026 03:00:00 +0000</pubDate>
+<category>ELLE edition</category>
+<description>What today may have in store for you with regards to career, love, health and relationships</description>
+<media:thumbnail url="https://hips.hearstapps.com/hmg-prod/images/ho7-66ffacf79defc.jpg"/>
+</item>
+<item>
+<title>Vogue Taiwan: Amal Clooney致敬賈桂琳！一襲Gucci訂製套裝與「藥盒帽」晉見教宗良十四世</title>
+<link>https://www.vogue.com.tw/article/amal-clooney-gucci-pillbox-hat-pope-leo-vatican</link>
+<guid isPermaLink="true">https://www.vogue.com.tw/article/amal-clooney-gucci-pillbox-hat-pope-leo-vatican</guid>
+<pubDate>Thu, 17 Dec 2026 02:45:54 +0000</pubDate>
+<category>Vogue edition</category>
+<description>艾瑪·克隆尼（Amal Clooney）與喬治·克隆尼前往梵蒂岡晉見教宗良十四世，一襲由Demna操刀的Gucci黑色訂製裙裝搭配竹節包與藥盒帽，完美致敬前第一夫人賈桂琳·甘迺迪的經典風格，也展現現代外交場合的優雅新定義。</description>
+<media:thumbnail url="https://media.vogue.com.tw/photos/6b234a4a36e5d7367b534289/master/pass/image002.jpg"/>
+</item>
+<item>
+<title>Vogue Japan: ディオールの「ブックトート」に村上春樹『ノルウェイの森』が登場！日本で世界先行発売へ</title>
+<link>https://www.vogue.co.jp/article/2026-12-17-dior</link>
+<guid isPermaLink="true">https://www.vogue.co.jp/article/2026-12-17-dior</guid>
+<pubDate>Thu, 17 Dec 2026 02:35:07 +0000</pubDate>
+<category>Vogue edition</category>
+<description>ディオールのアイコンバッグ「ディオール ブックトート」に、村上春樹の名作「ノルウェイの森」をデザインした新作が登場。ジョナサン・アンダーソンが手がける「ブック カバーズ」コレクションに、日本文学作品が初めて加わる。2027年1月10日（日）より、伊勢丹新宿店で世界に先駆けて発売される。</description>
+<media:thumbnail url="https://media.vogue.co.jp/photos/6b2304a6e9b165a2baec2ee6/master/pass/1BTSH299JBAH10E_E01.png"/>
+</item>
+<item>
+<title>Cosmopolitan: 17 TJ Maxx and Marshalls Gifts You Can Still Get in Time to Save You a Last-Minute Trip to the Store</title>
+<link>https://www.cosmopolitan.com/lifestyle/a74725037/tj-maxx-marshalls-last-minute-gifts/</link>
+<guid isPermaLink="true">https://www.cosmopolitan.com/lifestyle/a74725037/tj-maxx-marshalls-last-minute-gifts/</guid>
+<pubDate>Thu, 17 Dec 2026 01:47:29 +0000</pubDate>
+<category>Major magazine</category>
+<description>The best news for the perpetually unprepared.</description>
+<media:thumbnail url="https://hips.hearstapps.com/hmg-prod/images/7cdf8b7b-d67f-4e0b-a7a9-8ef8ada859ee.jpeg"/>
+</item>
+<item>
+<title>Vogue México y Latinoamérica: Las noticias de moda que llegan en el mes de diciembre 2026</title>
+<link>https://www.vogue.mx/articulo/noticias-de-moda-diciembre-2026</link>
+<guid isPermaLink="true">https://www.vogue.mx/articulo/noticias-de-moda-diciembre-2026</guid>
+<pubDate>Thu, 17 Dec 2026 01:01:24 +0000</pubDate>
+<category>Vogue edition</category>
+<description>Los acontecimientos más importantes de la industria dictan el rumbo de la moda. Estas son las noticias más relevantes del mes.</description>
+<media:thumbnail url="https://media.vogue.mx/photos/6b22dd9efb57e9dc04b10198/master/pass/noticias-de-moda-diciembre-2026.jpg"/>
+</item>
+<item>
+<title>Vogue India: Horoscope Today: December 17, 2026</title>
+<link>https://www.vogue.in/content/horoscope-today-december-17-2026</link>
+<guid isPermaLink="true">https://www.vogue.in/content/horoscope-today-december-17-2026</guid>
+<pubDate>Thu, 17 Dec 2026 00:30:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>See what the stars have in store for your sign</description>
+<media:thumbnail url="https://assets.vogue.in/photos/6936a34b536bb7db1633ae3b/master/pass/16;9_For%20Desktop%20View_Thumbnail%20Creative_Daily%20Horoscope.png"/>
+</item>
+<item>
+<title>Vogue México y Latinoamérica: 3 tés para fortalecer tus defensas y evitar enfermarte en diciembre 2026</title>
+<link>https://www.vogue.mx/articulo/3-tes-para-fortalecer-tus-defensas-y-evitar-enfermarte-en-diciembre-2026</link>
+<guid isPermaLink="true">https://www.vogue.mx/articulo/3-tes-para-fortalecer-tus-defensas-y-evitar-enfermarte-en-diciembre-2026</guid>
+<pubDate>Thu, 17 Dec 2026 00:26:59 +0000</pubDate>
+<category>Vogue edition</category>
+<description>Equinácea, té verde con jengibre, limón y miel, y cúrcuma con pimienta negra: tés para fortalecer tus defensas (y evitar enfermarte) durante el invierno.</description>
+<media:thumbnail url="https://media.vogue.mx/photos/6b232bc5a7d394cb9edb45ac/master/pass/3-tes-para-fortalecer-tus-defensas-y-evitar-enfermarte-en-diciembre-2026.jpg"/>
+</item>
+<item>
+<title>Vogue India: Gemini Horoscope Today: December 17, 2026</title>
+<link>https://www.vogue.in/content/gemini-horoscope-today-december-17-2026</link>
+<guid isPermaLink="true">https://www.vogue.in/content/gemini-horoscope-today-december-17-2026</guid>
+<pubDate>Thu, 17 Dec 2026 00:20:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>See what the stars have in store for your sign</description>
+<media:thumbnail url="https://assets.vogue.in/photos/6912e04cf280aa95e93d0629/master/pass/3-Gemini_16;9.png"/>
+</item>
+<item>
+<title>Vogue India: Cancer Horoscope Today: December 17, 2026</title>
+<link>https://www.vogue.in/content/cancer-horoscope-today-december-17-2026</link>
+<guid isPermaLink="true">https://www.vogue.in/content/cancer-horoscope-today-december-17-2026</guid>
+<pubDate>Thu, 17 Dec 2026 00:20:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>See what the stars have in store for your sign</description>
+<media:thumbnail url="https://assets.vogue.in/photos/6912e04b32f6a7f382599b6a/master/pass/4-Cancer_16;9.png"/>
+</item>
+<item>
+<title>Vogue India: Aries Horoscope Today: December 17, 2026</title>
+<link>https://www.vogue.in/content/aries-horoscope-today-december-17-2026</link>
+<guid isPermaLink="true">https://www.vogue.in/content/aries-horoscope-today-december-17-2026</guid>
+<pubDate>Thu, 17 Dec 2026 00:20:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>See what the stars have in store for your sign</description>
+<media:thumbnail url="https://assets.vogue.in/photos/6912dd65a26e3c01d1b39cf1/master/pass/1-Aries_16;9.png"/>
+</item>
+<item>
+<title>Vogue India: Taurus Horoscope Today: December 17, 2026</title>
+<link>https://www.vogue.in/content/taurus-horoscope-today-december-17-2026</link>
+<guid isPermaLink="true">https://www.vogue.in/content/taurus-horoscope-today-december-17-2026</guid>
+<pubDate>Thu, 17 Dec 2026 00:20:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>See what the stars have in store for your sign</description>
+<media:thumbnail url="https://assets.vogue.in/photos/6912dd65ee2e104d623d6d33/master/pass/2-Taurus_16;9.png"/>
+</item>
+<item>
+<title>Vogue India: Leo Horoscope Today: December 17, 2026</title>
+<link>https://www.vogue.in/content/leo-horoscope-today-december-17-2026</link>
+<guid isPermaLink="true">https://www.vogue.in/content/leo-horoscope-today-december-17-2026</guid>
+<pubDate>Thu, 17 Dec 2026 00:20:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>See what the stars have in store for your sign</description>
+<media:thumbnail url="https://assets.vogue.in/photos/6912e04db6cb334650d382b9/master/pass/6-Leo_16;9.png"/>
+</item>
+<item>
+<title>Vogue India: Virgo Horoscope Today: December 17, 2026</title>
+<link>https://www.vogue.in/content/virgo-horoscope-today-december-17-2026</link>
+<guid isPermaLink="true">https://www.vogue.in/content/virgo-horoscope-today-december-17-2026</guid>
+<pubDate>Thu, 17 Dec 2026 00:20:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>See what the stars have in store for your sign</description>
+<media:thumbnail url="https://assets.vogue.in/photos/6912e04c0eb279a773d39008/master/pass/7-Virgo_16;9.png"/>
+</item>
+<item>
+<title>Vogue India: Libra Horoscope Today: December 17, 2026</title>
+<link>https://www.vogue.in/content/libra-horoscope-today-december-17-2026</link>
+<guid isPermaLink="true">https://www.vogue.in/content/libra-horoscope-today-december-17-2026</guid>
+<pubDate>Thu, 17 Dec 2026 00:20:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>See what the stars have in store for your sign</description>
+<media:thumbnail url="https://assets.vogue.in/photos/6912e04d23f3d66ec7d06816/master/pass/8-Libra_16;9.png"/>
+</item>
+<item>
+<title>Vogue India: Scorpio Horoscope Today: December 17, 2026</title>
+<link>https://www.vogue.in/content/scorpio-horoscope-today-december-17-2026</link>
+<guid isPermaLink="true">https://www.vogue.in/content/scorpio-horoscope-today-december-17-2026</guid>
+<pubDate>Thu, 17 Dec 2026 00:20:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>See what the stars have in store for your sign</description>
+<media:thumbnail url="https://assets.vogue.in/photos/6912e052102d2f4db9b8e92b/master/pass/9-Scorpio_16;9.png"/>
+</item>
+<item>
+<title>Vogue India: Sagittarius Horoscope Today: December 17, 2026</title>
+<link>https://www.vogue.in/content/sagittarius-horoscope-today-december-17-2026</link>
+<guid isPermaLink="true">https://www.vogue.in/content/sagittarius-horoscope-today-december-17-2026</guid>
+<pubDate>Thu, 17 Dec 2026 00:20:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>See what the stars have in store for your sign</description>
+<media:thumbnail url="https://assets.vogue.in/photos/6912e052ee2e104d623d6d35/master/pass/10-Sagittarius_16;9.png"/>
+</item>
+<item>
+<title>Vogue India: Aquarius Horoscope Today: December 17, 2026</title>
+<link>https://www.vogue.in/content/aquarius-horoscope-today-december-17-2026</link>
+<guid isPermaLink="true">https://www.vogue.in/content/aquarius-horoscope-today-december-17-2026</guid>
+<pubDate>Thu, 17 Dec 2026 00:20:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>See what the stars have in store for your sign</description>
+<media:thumbnail url="https://assets.vogue.in/photos/6912e055135022eaa114c0cd/master/pass/13-Aquarius_16;9.png"/>
+</item>
+<item>
+<title>Vogue India: Pisces Horoscope Today: December 17, 2026</title>
+<link>https://www.vogue.in/content/pisces-horoscope-today-december-17-2026</link>
+<guid isPermaLink="true">https://www.vogue.in/content/pisces-horoscope-today-december-17-2026</guid>
+<pubDate>Thu, 17 Dec 2026 00:20:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>See what the stars have in store for your sign</description>
+<media:thumbnail url="https://assets.vogue.in/photos/6912e054f07905602c8158cf/master/pass/14-Pisces_16;9.png"/>
+</item>
+<item>
+<title>Vogue India: Capricorn Horoscope Today: December 17, 2026</title>
+<link>https://www.vogue.in/content/capricorn-horoscope-today-december-17-2026</link>
+<guid isPermaLink="true">https://www.vogue.in/content/capricorn-horoscope-today-december-17-2026</guid>
+<pubDate>Thu, 17 Dec 2026 00:20:00 +0000</pubDate>
+<category>Vogue edition</category>
+<description>See what the stars have in store for your sign</description>
+<media:thumbnail url="https://assets.vogue.in/photos/6912e055a26e3c01d1b39cf3/master/pass/12-Capricorn_16;9.png"/>
 </item>
 <item>
 <title>Cosmopolitan: Does ONDA Pro Actually Work? I Tried It Before My Friend’s Wedding</title>
@@ -2309,402 +2705,6 @@
 <category>Vogue edition</category>
 <description>Dans Le Messie de Dune, l&#x27;empereur Paul Atréides doit faire face à bien des menaces – la plupart venant de l&#x27;intérieur. Mais dans Dune : Troisième partie de Denis Villeneuve, la plus grande des menaces prend vie sous la forme d&#x27;un personnage inattendu.</description>
 <media:thumbnail url="https://media.vogue.fr/photos/6b2145cafcdfce9f9058abfc/master/pass/Dune%203%20de%CC%81tail%20changement%20livre%20film%20Zendaya%20Timothe%CC%81e%20Chalamet.jpeg"/>
-</item>
-<item>
-<title>Vogue Taiwan: VOGUE &amp; GQ 攜手「花藝美學大師」凌宗湧與 FISH BAR 250° 洋食烤魚，邀您歲末共赴 2026 火山秘境森林野宴</title>
-<link>https://www.vogue.com.tw/article/2026gqcnvg-forest-feast</link>
-<guid isPermaLink="true">https://www.vogue.com.tw/article/2026gqcnvg-forest-feast</guid>
-<pubDate>Wed, 16 Dec 2026 07:59:28 +0000</pubDate>
-<category>Vogue edition</category>
-<description>連續兩年迅速完售的 VOGUE &amp; GQ 火山秘境森林野宴，將在今年 12 月 17 日至 19 日再度回到陽明山西恩花園！由花藝美學大師凌宗湧精心設計用餐空間，並親授花藝手作課；餐食由 FISH BAR 250° 洋食烤魚 Leo 黃品翔主廚親自操刀，端出期間限定主廚 Signature Dish，共同呈獻每場限量 24 席的歲末饗宴。</description>
-<media:thumbnail url="https://media.vogue.com.tw/photos/6b090262ffa41734314bb3ba/master/pass/%E9%A6%96%E5%9C%96.JPG"/>
-</item>
-<item>
-<title>Vogue Germany: 11 beste Eyeliner für ältere Frauen – für einen sofortigen Augenlifting-Effekt</title>
-<link>https://www.vogue.de/artikel/eyeliner-aeltere-frauen-experten-tipp</link>
-<guid isPermaLink="true">https://www.vogue.de/artikel/eyeliner-aeltere-frauen-experten-tipp</guid>
-<pubDate>Wed, 16 Dec 2026 07:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>&quot;Eyeliner wird für ältere Frauen und mit zunehmendem Alter immer wichtiger&quot;, sagt Profi-Visagistin Stevi Christine. Das sind Sie die besten Produkte</description>
-<media:thumbnail url="https://media.vogue.de/photos/6b22a15f14850dc47530f2d0/master/pass/Bester%20Eyeliner.jpg"/>
-</item>
-<item>
-<title>Vogue Taiwan: 台灣藝術家操刀愛馬仕高雄漢神店櫥窗，希臘神話「信使 Hermès」躍入港都高雄</title>
-<link>https://www.vogue.com.tw/article/hermes-kaohsiung-art-window-cheng-nung-hsuan</link>
-<guid isPermaLink="true">https://www.vogue.com.tw/article/hermes-kaohsiung-art-window-cheng-nung-hsuan</guid>
-<pubDate>Wed, 16 Dec 2026 07:22:47 +0000</pubDate>
-<category>Vogue edition</category>
-<description>由台灣藝術家鄭農軒為愛馬仕高雄漢神專門店打造的年度藝術家櫥窗，於12月盛大揭幕。櫥窗主題緊扣愛馬仕2026年度主題「心之所航」，巧妙融匯鄭農軒擅長的奇幻文藝風格，重新致敬這座以航海為歷史根基的城市——高雄。該作命名《夢的浮標》，以希臘神話中的「信使 Hermès」為主角，一路跟隨高雄港標誌性的「浮標」指引，穿梭高雄著名地景與愛馬仕巴黎福寶總店等地，串起一段奇幻而綺麗的愛馬仕追夢之旅。</description>
-<media:thumbnail url="https://media.vogue.com.tw/photos/6b2234dc439504aa3f8dc4c6/master/pass/Hermes%20Artist%20Window_HS%20Store_%C2%A9KyleYuPhoto%20(2).jpg"/>
-</item>
-<item>
-<title>Vogue Germany: Amal Clooney trägt den Trendschuh für das Jahr 2027 – diese schwarz-weißen Pumps</title>
-<link>https://www.vogue.de/artikel/amal-clooney-traegt-den-trendschuh-fuer-das-jahr-2027-diese-schwarz-weissen-pumps</link>
-<guid isPermaLink="true">https://www.vogue.de/artikel/amal-clooney-traegt-den-trendschuh-fuer-das-jahr-2027-diese-schwarz-weissen-pumps</guid>
-<pubDate>Wed, 16 Dec 2026 07:22:06 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Chanel, Ferragamo, Lanvin – schwarz-weiße Pumps werden wir im kommenden Jahr rauf und runter tragen. Hier können Sie die Schuhe kaufen.</description>
-<media:thumbnail url="https://media.vogue.de/photos/6b223bcb43332e49c3a9675c/master/pass/2309500932"/>
-</item>
-<item>
-<title>ELLE (US): Pisces Daily Horoscope</title>
-<link>https://www.elle.com/horoscopes/daily/a108/pisces-daily-horoscope/</link>
-<guid isPermaLink="true">https://www.elle.com/horoscopes/daily/a108/pisces-daily-horoscope/</guid>
-<pubDate>Wed, 16 Dec 2026 07:00:03 +0000</pubDate>
-<category>Major magazine</category>
-<description>(February 19 - March 20)</description>
-<media:thumbnail url="https://hips.hearstapps.com/hmg-prod/images/pisces-final-65c5440b949f5.jpg"/>
-</item>
-<item>
-<title>InStyle: I Finally Tried the Viral Scarf Coat I’ve Seen *Everywhere*—Pamela Anderson and Martha Stewart Are on Board, Too</title>
-<link>https://www.instyle.com/pamela-anderson-martha-stewart-quince-wool-scarf-coat-review-12382096</link>
-<guid isPermaLink="true">https://www.instyle.com/pamela-anderson-martha-stewart-quince-wool-scarf-coat-review-12382096</guid>
-<pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
-<category>Major magazine</category>
-<description>Plus, it keeps me warm in cold NYC weather.</description>
-<media:thumbnail url="https://www.instyle.com/thmb/XtSmA9gHfBJd5ddcv8BDPfkU7sg=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/ins-quince-wrap-coat-review-tout-dd231d023dc34bdebcd787b3f5ee11ab.jpg"/>
-</item>
-<item>
-<title>British Vogue: Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming</title>
-<link>https://www.vogue.co.uk/article/fashion-global-warming-2027</link>
-<guid isPermaLink="true">https://www.vogue.co.uk/article/fashion-global-warming-2027</guid>
-<pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>The scorching summers of recent years have brought global warming into focus, forcing designers to get creative. With the mercury set to soar ever higher in 2027, fashion is rising to the challenge, discovers Maya Singer.</description>
-<media:thumbnail url="https://media.vogue.co.uk/photos/6b1fd41079064abac7718772/master/pass/WEB-MYAKE_Heat_HI_f_P_LANGER.jpg"/>
-</item>
-<item>
-<title>Vogue Italia: Smalto color caffè: a chi sta bene, tonalità e migliori smalti da provare</title>
-<link>https://www.vogue.it/article/smalto-color-caffe-unghie-coffee-nails-tendenza-inverno-2027</link>
-<guid isPermaLink="true">https://www.vogue.it/article/smalto-color-caffe-unghie-coffee-nails-tendenza-inverno-2027</guid>
-<pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Dall&#x27;espresso al cappuccino, passando per il mocha e il caramello: come scegliere lo smalto color caffè in base all&#x27;incarnato, alla forma delle unghie e al finish.</description>
-<media:thumbnail url="https://compass-media.vogue.it/photos/6b12c8f05576bf340f5f965c/master/pass/smalto%20color%20caffe%CC%80.jpg"/>
-</item>
-<item>
-<title>ELLE UK: The Ukrainian Manicure Is The Clean, Polished Way To Add Shine And Strength To Brittle Nails: How To Try It</title>
-<link>https://www.elle.com/uk/beauty/nails/a74674603/ukrainian-manicure/</link>
-<guid isPermaLink="true">https://www.elle.com/uk/beauty/nails/a74674603/ukrainian-manicure/</guid>
-<pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
-<category>ELLE edition</category>
-<description>It&#x27;s underpinned by gentle precision and a long-lasting finish.</description>
-<media:thumbnail url="https://hips.hearstapps.com/hmg-prod/images/f0802fb5-eafb-4d4f-b54d-c97f0f9ca8bd.jpg"/>
-</item>
-<item>
-<title>British GQ: Are straight men dating trans women? I went on Hinge to find out</title>
-<link>https://www.gq-magazine.co.uk/article/are-straight-men-dating-trans-women-i-went-on-hinge-to-find-out</link>
-<guid isPermaLink="true">https://www.gq-magazine.co.uk/article/are-straight-men-dating-trans-women-i-went-on-hinge-to-find-out</guid>
-<pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
-<category>GQ edition</category>
-<description>Earlier this year, I matched with 385 men on the dating app that&#x27;s “meant to be deleted,” disclosing to each of them that I&#x27;m a transgender woman. Their replies, ranging from vulgar to sweet, turned my experiment into an exercise in self-reflection</description>
-<media:thumbnail url="https://media.gq-magazine.co.uk/photos/6b21747f2ab142ffaa6765c0/master/pass/transwoman-dating-3.jpg"/>
-</item>
-<item>
-<title>InStyle: A Stylist Told Me to Replace My Boring Lounge Sets With These Cozy-Chic Winter Pieces Starting at Just $24</title>
-<link>https://www.instyle.com/stylist-approved-elevated-winter-loungewear-12364955</link>
-<guid isPermaLink="true">https://www.instyle.com/stylist-approved-elevated-winter-loungewear-12364955</guid>
-<pubDate>Wed, 16 Dec 2026 06:30:00 +0000</pubDate>
-<category>Major magazine</category>
-<description>Picks for every budget.</description>
-<media:thumbnail url="https://www.instyle.com/thmb/1SfQk-aKz998utjG4vtnM6iMe2Q=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/loungewear-lead-bf6be3b6dde34e4dbceec23f38902992.jpg"/>
-</item>
-<item>
-<title>Vogue France: &quot;Damson Lips&quot; : voici la teinte de rouge à lèvres intense que les gens de la mode adoptent cet hiver</title>
-<link>https://www.vogue.fr/article/damson-lips-teinte-rouge-a-levres-hiver</link>
-<guid isPermaLink="true">https://www.vogue.fr/article/damson-lips-teinte-rouge-a-levres-hiver</guid>
-<pubDate>Wed, 16 Dec 2026 06:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Exit le nude cette année.</description>
-<media:thumbnail url="https://media.vogue.fr/photos/6b2070b78a15c38a707649b8/master/pass/HAPPY%20BIRTHDAY%20UNICORN!!!!!%20%F0%9F%A4%8D%20@haileybieber.jpg"/>
-</item>
-<item>
-<title>British Vogue: I Just Watched ‘The Family Stone’ For The First Time. Here Are My Thoughts</title>
-<link>https://www.vogue.co.uk/article/the-family-stone-2005-review</link>
-<guid isPermaLink="true">https://www.vogue.co.uk/article/the-family-stone-2005-review</guid>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>‘The Family Stone’ – which turns 21 today – hasn’t aged badly. In fact, it might have made even more sense had it been released today.</description>
-<media:thumbnail url="https://media.vogue.co.uk/photos/6b0d499aa06c50f59841fe35/master/pass/K3NXJR.jpg"/>
-</item>
-<item>
-<title>Vogue France: Gingembre : zoom sur ce superaliment bon pour la ligne et pour la digestion</title>
-<link>https://www.vogue.fr/article/gingembre-superaliment</link>
-<guid isPermaLink="true">https://www.vogue.fr/article/gingembre-superaliment</guid>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Aide digestive et allié anti-inflammatoire, le gingembre est excellent pour contrer les rhumes de saison ou pour remédier aux excès après les fêtes.</description>
-<media:thumbnail url="https://media.vogue.fr/photos/656f0848eea82cac43db06e3/master/pass/zezero%20proprieta%CC%80.jpg"/>
-</item>
-<item>
-<title>Vogue France: Noël en famille ? 5 techniques d&#x27;une coach pour désamorcer une dispute avant qu&#x27;elle n&#x27;éclate</title>
-<link>https://www.vogue.fr/article/techniques-coach-pour-desamorcer-dispute</link>
-<guid isPermaLink="true">https://www.vogue.fr/article/techniques-coach-pour-desamorcer-dispute</guid>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Pour traverser le réveillon sans esclandre, la life coach Fleur Leventhal dévoile ses 5 techniques qui marchent à tous les coups lorsque la tension monte.</description>
-<media:thumbnail url="https://media.vogue.fr/photos/60897a4b7aefaa72707aaf63/master/pass/ediecampbellbyalasdairmclellan.jpg"/>
-</item>
-<item>
-<title>Vogue Italia: Scarpe eleganti con tacco basso per Natale e Capodanno: i modelli chic e comodi</title>
-<link>https://www.vogue.it/article/scarpe-eleganti-tacco-basso-natale-capodanno-2026-2027</link>
-<guid isPermaLink="true">https://www.vogue.it/article/scarpe-eleganti-tacco-basso-natale-capodanno-2026-2027</guid>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Dalle décolleté con kitten heel ai mocassini maschili, passando per ballerine, Mary Jane e friulane di velluto: le scarpe eleganti con tacco basso o senza tacco da indossare durante le feste, con i consigli per abbinarle</description>
-<media:thumbnail url="https://compass-media.vogue.it/photos/6b216fb59abdc88a2e9e2b89/master/pass/scarpe%20basse%20eleganti%20feste%20natale%20capodanno%20MFW_SS26_STREETSTYLE_DAY4_PHILOH%20copia.jpg"/>
-</item>
-<item>
-<title>Vogue Italia: Carlos Nazario: il libro Silver Lining. «Abbiamo bisogno di documentare un altro modo di pensare»</title>
-<link>https://www.vogue.it/article/carlos-nazario-libro-silver-lining</link>
-<guid isPermaLink="true">https://www.vogue.it/article/carlos-nazario-libro-silver-lining</guid>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Il nuovo libro dello stylist, editor e consulente creativo riunisce una costellazione di voci e sguardi provenienti dal mondo dell’arte, della fotografia e della cultura contemporanea, come Solange Knowles, Arthur Jafa e Paloma Elsesser. Per rappresentare modi diversi di essere</description>
-<media:thumbnail url="https://compass-media.vogue.it/photos/6b2007d0f37e96c0f26f182b/master/pass/TYLER_MITCHELL_9.jpg"/>
-</item>
-<item>
-<title>Vogue Germany: Koffer-Test: Das sind die besten Modelle für 2027 laut VOGUE</title>
-<link>https://www.vogue.de/artikel/koffer-test</link>
-<guid isPermaLink="true">https://www.vogue.de/artikel/koffer-test</guid>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Ob Skihütte, Wintersonne oder Weihnachtstrip: Mit dem richtigen Koffer beginnt der Urlaub schon am Gepäckband. Unsere Favoriten finden Sie hier – perfekt zum Nachshoppen.</description>
-<media:thumbnail url="https://media.vogue.de/photos/6b19325fa42572f2f763debd/master/pass/Koffer%20Test%20GettyImages-1247535372.jpg"/>
-</item>
-<item>
-<title>Vogue: Rachel Comey Pre-Fall 2027</title>
-<link>https://www.vogue.com/fashion-shows/pre-fall-2027/rachel-comey</link>
-<guid isPermaLink="true">https://www.vogue.com/fashion-shows/pre-fall-2027/rachel-comey</guid>
-<pubDate>Wed, 16 Dec 2026 05:54:48 +0000</pubDate>
-<category>Major magazine</category>
-<description></description>
-<media:thumbnail url="https://assets.vogue.com/photos/6b21889d27a09a6dac7768a7/master/pass/00001-rachel-comey-pre-fall-2027-credit-brand.jpg"/>
-</item>
-<item>
-<title>Vogue Italia: Oroscopo di oggi dei Gemelli: cosa ti riservano le stelle?</title>
-<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-gemelli</link>
-<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-gemelli</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Oroscopo di oggi 16 dicembre 2026, le previsioni astrologiche per il segno zodiacale dei Gemelli</description>
-<media:thumbnail url="https://compass-media.vogue.it/photos/680d090ccbb6e78678dced2c/master/pass/oroscopo%20oggi%20gemelli.jpg"/>
-</item>
-<item>
-<title>Vogue Italia: Oroscopo di oggi del Toro: cosa ti riservano le stelle?</title>
-<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-toro</link>
-<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-toro</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Oroscopo di oggi 16 dicembre 2026, le previsioni astrologiche per il segno zodiacale del Toro</description>
-<media:thumbnail url="https://compass-media.vogue.it/photos/680d0717d918c058e5b7d186/master/pass/oroscopo%20oggi%20toro.jpg"/>
-</item>
-<item>
-<title>Vogue Italia: Oroscopo di oggi dell&#x27;Acquario: cosa ti riservano le stelle?</title>
-<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-acquario</link>
-<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-acquario</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Oroscopo di oggi 16 dicembre 2026, le previsioni astrologiche per il segno zodiacale dell&#x27;Acquario</description>
-<media:thumbnail url="https://compass-media.vogue.it/photos/680d19fdc9c01d216075c8c5/master/pass/oroscopo%20oggi%20acquario.jpg"/>
-</item>
-<item>
-<title>Vogue Italia: Oroscopo di oggi della Bilancia: cosa ti riservano le stelle?</title>
-<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-bilancia</link>
-<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-bilancia</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Oroscopo di oggi 16 dicembre 2026, le previsioni astrologiche per il segno zodiacale della Bilancia</description>
-<media:thumbnail url="https://compass-media.vogue.it/photos/680d10960aa5446497b1d048/master/pass/oroscopo%20oggi%20bilancia.jpg"/>
-</item>
-<item>
-<title>Vogue Italia: Oroscopo di oggi della Vergine: cosa ti riservano le stelle?</title>
-<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-vergine</link>
-<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-vergine</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Oroscopo di oggi 16 dicembre 2026, le previsioni astrologiche per il segno zodiacale della Vergine</description>
-<media:thumbnail url="https://compass-media.vogue.it/photos/680d0e8ce8a715e2a30410b3/master/pass/oroscopo%20oggi%20vergine.jpg"/>
-</item>
-<item>
-<title>Vogue Italia: Oroscopo di oggi dei Pesci: cosa ti riservano le stelle?</title>
-<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-pesci</link>
-<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-pesci</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Oroscopo di oggi 16 dicembre 2026, le previsioni astrologiche per il segno zodiacale dei Pesci</description>
-<media:thumbnail url="https://compass-media.vogue.it/photos/680d1c67c9c01d216075c8c7/master/pass/oroscopo%20oggi%20pesci.jpg"/>
-</item>
-<item>
-<title>Vogue Italia: Oroscopo di oggi del Cancro: cosa ti riservano le stelle?</title>
-<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-cancro</link>
-<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-cancro</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Oroscopo di oggi 16 dicembre 2026, le previsioni astrologiche per il segno zodiacale del Cancro</description>
-<media:thumbnail url="https://compass-media.vogue.it/photos/680d0aade5bd17a26ad5ebe6/master/pass/oroscopo%20oggi%20cancro.jpg"/>
-</item>
-<item>
-<title>Vogue Italia: Oroscopo di oggi dello Scorpione: cosa ti riservano le stelle?</title>
-<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-scorpione</link>
-<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-scorpione</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Oroscopo di oggi 16 dicembre 2026, le previsioni astrologiche per il segno zodiacale dello Scorpione</description>
-<media:thumbnail url="https://compass-media.vogue.it/photos/680d123a94a350dec390bee3/master/pass/oroscopo%20oggi%20scorpione.jpg"/>
-</item>
-<item>
-<title>Vogue Italia: Oroscopo di oggi del Leone: cosa ti riservano le stelle?</title>
-<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-leone</link>
-<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-leone</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Oroscopo di oggi 16 dicembre 2026, le previsioni astrologiche per il segno zodiacale del Leone</description>
-<media:thumbnail url="https://compass-media.vogue.it/photos/680d0cee94a350dec390bee1/master/pass/oroscopo%20oggi%20leone.jpg"/>
-</item>
-<item>
-<title>Vogue Italia: Oroscopo di oggi del Sagittario: cosa ti riservano le stelle?</title>
-<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-sagittario</link>
-<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-sagittario</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Oroscopo di oggi 16 dicembre 2026, le previsioni astrologiche per il segno zodiacale del Sagittario</description>
-<media:thumbnail url="https://compass-media.vogue.it/photos/680d13ffcbb6e78678dced2e/master/pass/oroscopo%20oggi%20Sagittario.jpg"/>
-</item>
-<item>
-<title>Vogue Italia: Oroscopo di oggi del Capricorno cosa ti riservano le stelle?</title>
-<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-capricorno</link>
-<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-capricorno</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Oroscopo di oggi 16 dicembre 2026, le previsioni astrologiche per il segno zodiacale del Capricorno</description>
-<media:thumbnail url="https://compass-media.vogue.it/photos/680d1634e4b776b639bade47/master/pass/oroscopo%20oggi%20capricorno.jpg"/>
-</item>
-<item>
-<title>Vogue Italia: Oroscopo di oggi dell&#x27;Ariete: cosa ti riservano le stelle?</title>
-<link>https://www.vogue.it/oroscopo/article/oroscopo-oggi-ariete</link>
-<guid isPermaLink="true">https://www.vogue.it/oroscopo/article/oroscopo-oggi-ariete</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>Oroscopo di oggi 16 dicembre 2026, le previsioni astrologiche per il segno zodiacale dell&#x27;Ariete</description>
-<media:thumbnail url="https://compass-media.vogue.it/photos/680d056de8a715e2a30410b1/master/pass/oroscopo%20oggi%20ariete.jpg"/>
-</item>
-<item>
-<title>Vogue: Fashion’s Biggest Business Lessons of 2026</title>
-<link>https://www.vogue.com/article/fashions-biggest-business-lessons-of-2026</link>
-<guid isPermaLink="true">https://www.vogue.com/article/fashions-biggest-business-lessons-of-2026</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
-<category>Major magazine</category>
-<description>Fifteen of fashion’s buzziest and busiest new talents break down their biggest business lessons from 2026.</description>
-<media:thumbnail url="https://assets.vogue.com/photos/6b2180596af4e39c4ce971a9/master/pass/-story.jpg"/>
-</item>
-<item>
-<title>Vogue: Will This Be the Winter We Don’t Need a Coat?</title>
-<link>https://www.vogue.com/article/will-this-be-the-winter-we-dont-need-a-coat</link>
-<guid isPermaLink="true">https://www.vogue.com/article/will-this-be-the-winter-we-dont-need-a-coat</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
-<category>Major magazine</category>
-<description>This year’s super El Niño is causing weird weather all over the world, including an abnormally warm winter in parts of the US. It’s another sign that brands need to rethink seasons in the era of climate change.</description>
-<media:thumbnail url="https://assets.vogue.com/photos/6b218f4f8cbc963cdb2df8ea/master/pass/-story%20-%202026-12-15T190350.113.jpg"/>
-</item>
-<item>
-<title>Vogue Japan: アンジェリーナ・ジョリーがムンバイで魅せた、インドの伝統美が詰まった装い</title>
-<link>https://www.vogue.co.jp/article/angelina-jolie-time-100-gala-indian-fashion</link>
-<guid isPermaLink="true">https://www.vogue.co.jp/article/angelina-jolie-time-100-gala-indian-fashion</guid>
-<pubDate>Wed, 16 Dec 2026 04:19:51 +0000</pubDate>
-<category>Vogue edition</category>
-<description>約20年ぶりにインドを訪問したアンジェリーナ・ジョリー。12月12日(現地時間)、ムンバイで開かれた「TIME100 Next India Gala」では、ドレスからジュエリー、シューズまで現地のデザイナーが手がけたピースをまとい、インドが誇るクラフツマンシップを称えた。</description>
-<media:thumbnail url="https://media.vogue.co.jp/photos/6b21d56735d8c24b0b6f30ee/master/pass/GettyImages-2309524718-1.jpg"/>
-</item>
-<item>
-<title>InStyle: Hailey Bieber Is Proof Gap Belongs in Every Cool Girl’s Closet—I Can’t Resist These 15 Winter Deals From $8</title>
-<link>https://www.instyle.com/hailey-bieber-gap-sale-winter-fashion-editor-picks-2026-12383145</link>
-<guid isPermaLink="true">https://www.instyle.com/hailey-bieber-gap-sale-winter-fashion-editor-picks-2026-12383145</guid>
-<pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
-<category>Major magazine</category>
-<description>Including “extremely comfortable” flats for $15.</description>
-<media:thumbnail url="https://www.instyle.com/thmb/sQO029sZuQaMM3WnBzhpFA0qiPI=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/ins-gap-tout-05b33f4011bb4bbe9cad150e291eae94.jpg"/>
-</item>
-<item>
-<title>Vogue Taiwan: Lululemon為什麼值得買？歐美、台灣、日韓女生都愛的Lululemon「必敗經典款」一次看！</title>
-<link>https://www.vogue.com.tw/article/fashion-lululemon-top-selling</link>
-<guid isPermaLink="true">https://www.vogue.com.tw/article/fashion-lululemon-top-selling</guid>
-<pubDate>Wed, 16 Dec 2026 03:41:20 +0000</pubDate>
-<category>Vogue edition</category>
-<description>源自加拿大的 Lululemon，不僅以其高品質的運動服裝和獨特的設計風格聞名，更以其推崇的健康生活理念，深受全球運動愛好者和時尚達人的喜愛。</description>
-<media:thumbnail url="https://media.vogue.com.tw/photos/6b2207de5f5029eeb4aa11f5/master/pass/LW1EP6S_0001_3.jpg"/>
-</item>
-<item>
-<title>InStyle: The Coolest Winter 2027 Sneaker Trends Include Polarizing Mary Janes and a “Dated” Pair That’s So Back</title>
-<link>https://www.instyle.com/cool-winter-sneaker-trends-12382818</link>
-<guid isPermaLink="true">https://www.instyle.com/cool-winter-sneaker-trends-12382818</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
-<category>Major magazine</category>
-<description>FYI, I found a 50-percent-off Miu Miu style.</description>
-<media:thumbnail url="https://www.instyle.com/thmb/ROcyVabm0iXPsuOm8K5OXMCeN6A=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/121526-winter-shoe-trends-lead-7551e1e0fcfc4ad0a3d6bb5538e3d8a4.jpg"/>
-</item>
-<item>
-<title>Vogue Japan: ついにフィナーレ！ 『エミリー、パリへ行く』最終シーズンの個性あふれるプレスツアールック</title>
-<link>https://www.vogue.co.jp/gallery/emily-in-paris-red-carpet-looks</link>
-<guid isPermaLink="true">https://www.vogue.co.jp/gallery/emily-in-paris-red-carpet-looks</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>劇中のファッションも大きな見どころの『エミリー、パリへ行く』。12月24日よりNetflixで独占配信されるシーズン6のプレミアでは、シリーズのフィナーレを飾るにふさわしいルックが各国の会場を彩った。</description>
-<media:thumbnail url="https://media.vogue.co.jp/photos/6b21bf93d471e9b4fe09f5dc/master/pass/GettyImages-2308909797.jpg"/>
-</item>
-<item>
-<title>ELLE UK: Your Daily Horoscope For Every Star Sign On 16th December 2026</title>
-<link>https://www.elle.com/uk/horoscopes/a74709226/16th-december-2026-daily-horoscope/</link>
-<guid isPermaLink="true">https://www.elle.com/uk/horoscopes/a74709226/16th-december-2026-daily-horoscope/</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
-<category>ELLE edition</category>
-<description>What today may have in store for you with regards to career, love, health and relationships</description>
-<media:thumbnail url="https://hips.hearstapps.com/hmg-prod/images/horoscopes2-min-65e1dc00ea552.jpg"/>
-</item>
-<item>
-<title>Vogue Taiwan: 來嚐《臺灣漫遊錄》文學甜點！誠品線上開賣，復古昭和甜點滋味重現！</title>
-<link>https://www.vogue.com.tw/article/來嚐臺灣漫遊錄文學甜點誠品線上開賣復古昭和甜點滋味重現</link>
-<guid isPermaLink="true">https://www.vogue.com.tw/article/來嚐臺灣漫遊錄文學甜點誠品線上開賣復古昭和甜點滋味重現</guid>
-<pubDate>Wed, 16 Dec 2026 02:59:21 +0000</pubDate>
-<category>Vogue edition</category>
-<description>誠品生活新店TGI FRIDAYS推「椰誕鬼精靈」限定特調，金色三麥耶誕限定烤雞全餐贈6吋蛋糕。耶誕跨年揪友一起看！誠品電影院獨家企劃《愛是您．愛是我》《東京教父》等逾10場必看經典</description>
-<media:thumbnail url="https://media.vogue.com.tw/photos/6b20f790d9039f8a6b9bc406/master/pass/5.%E8%AA%A0%E5%93%81%E7%94%9F%E6%B4%BB%E6%96%B0%E5%BA%97%EF%BD%9CTGI%20FRIDAYS%EF%BD%9C%E8%80%B6%E8%AA%95%E6%96%B0%E5%B9%B4%E9%9B%99%E4%BA%BA%E5%88%86%E4%BA%AB%E9%A4%90%EF%BD%9C%E5%84%AA%E6%83%A0%E5%83%B92,199%E5%85%83%E3%80%82.jpg"/>
-</item>
-<item>
-<title>Vogue Taiwan: V生命靈數｜2027上半年【感情運勢】分析&amp;生命流年數招桃花指南</title>
-<link>https://www.vogue.com.tw/article/v生命靈數-2027上半年-感情運勢</link>
-<guid isPermaLink="true">https://www.vogue.com.tw/article/v生命靈數-2027上半年-感情運勢</guid>
-<pubDate>Wed, 16 Dec 2026 02:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>2027 年上半年的情感課題，不只是找到一個願意陪伴自己的人，更是學習如何在一段關係中，既能安心地愛，也能自在地做自己。這週的「V生命靈數」將與大家分享生命流年數 1–9 號的 2027 年上半年情感運勢排行榜，解析不同流年數的情感機會、潛在風險與關係經營建議，幫助大家掌握這股溫柔而深刻的能量。</description>
-<media:thumbnail url="https://media.vogue.com.tw/photos/6b200e5f19bc1ac850ed1dd6/master/pass/%E7%94%9F%E5%91%BD%E9%9D%88%E6%95%B8_%E5%8D%8A%E5%B9%B4%E9%81%8B%EF%BC%91%EF%BC%9A%EF%BC%91_%E6%84%9F%E6%83%85.jpg"/>
-</item>
-<item>
-<title>Vogue Taiwan: 滑雪季｜年會費 2,500 萬日圓、14 天搶光 40 席！亞洲首座私人滑雪俱樂部「THE CLUB TOGARI」12/18開放</title>
-<link>https://www.vogue.com.tw/article/滑雪-the-club-togari</link>
-<guid isPermaLink="true">https://www.vogue.com.tw/article/滑雪-the-club-togari</guid>
-<pubDate>Wed, 16 Dec 2026 02:30:00 +0000</pubDate>
-<category>Vogue edition</category>
-<description>距離東京僅約兩小時北陸新幹線車程的日本長野縣飯山市，今年冬季迎來亞洲滑雪史上最具指標性的轉折。由日本 GT3 賽車手兼企業家濱口弘領軍、展開七年復興計劃的「戶狩溫泉滑雪場」，正式推出亞洲首座完全會員制私人滑雪度假村「THE CLUB TOGARI」。</description>
-<media:thumbnail url="https://media.vogue.com.tw/photos/6b2137f2c0838a8f500a29f0/master/pass/sub7.jpg"/>
-</item>
-<item>
-<title>Vogue: Festive...ish! Holiday Nails for People Who Hate Holiday Nails</title>
-<link>https://www.vogue.com/article/subtle-holiday-nails</link>
-<guid isPermaLink="true">https://www.vogue.com/article/subtle-holiday-nails</guid>
-<pubDate>Wed, 16 Dec 2026 02:18:06 +0000</pubDate>
-<category>Major magazine</category>
-<description>No candy canes, fir trees, or miniature reindeer were involved in the making of these Christmas-time manicures.</description>
-<media:thumbnail url="https://assets.vogue.com/photos/6972962263bbc196a886d06d/master/pass/Tory%20Burch%20bks%20F24%20046.jpg"/>
-</item>
-<item>
-<title>InStyle: Lily Collins Gave Basic Black Loafers the Chicest French Girl Twist—and Her Exact Pair Is Under $200</title>
-<link>https://www.instyle.com/lily-collins-velvet-loafers-winter-2026-12383243</link>
-<guid isPermaLink="true">https://www.instyle.com/lily-collins-velvet-loafers-winter-2026-12383243</guid>
-<pubDate>Wed, 16 Dec 2026 02:00:00 +0000</pubDate>
-<category>Major magazine</category>
-<description>Her style is from an Oprah-worn brand.</description>
-<media:thumbnail url="https://www.instyle.com/thmb/NTZSKhLHjsU66-dWnTD-LmdibBo=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/ins-lily-collins-velvet-loafer-tout-84226adfbeab48b4be43da424e6a7d98.jpg"/>
 </item>
 </channel>
 </rss>

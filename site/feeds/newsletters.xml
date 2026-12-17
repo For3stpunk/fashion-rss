@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 96 recent stories across the fashion media directory.</description>
-<lastBuildDate>Thu, 17 Dec 2026 00:05:17 +0000</lastBuildDate>
+<description>Newsletters from 95 recent stories across the fashion media directory.</description>
+<lastBuildDate>Thu, 17 Dec 2026 05:51:36 +0000</lastBuildDate>
 <item>
 <title>Earl Earl (Laurel Pantin): Health Kick: The Two Month Update</title>
 <link>https://laurelpantin.substack.com/p/health-kick-the-two-month-update</link>
@@ -859,15 +859,6 @@
 <category>Newsletter</category>
 <description>12/05/26</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!5LfP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb426c237-ba26-4c39-8c12-031974f32eba_948x1352.png"/>
-</item>
-<item>
-<title>Scratch Pad (Grace Atwood): The Saturday Group Text, #171</title>
-<link>https://graceatwood.substack.com/p/the-saturday-group-text-171</link>
-<guid isPermaLink="true">https://graceatwood.substack.com/p/the-saturday-group-text-171</guid>
-<pubDate>Sat, 05 Dec 2026 11:02:00 +0000</pubDate>
-<category>Newsletter</category>
-<description>A sneaky sale at Sephora, the cutest cozy fleece, an at-home massage gadget, the TV show I changed my mind about, and more.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/9e9b7956-c2a7-45b7-833f-acfad4f7537e_1250x833.png"/>
 </item>
 </channel>
 </rss>
