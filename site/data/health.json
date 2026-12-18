@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:34:45+00:00",
+ "updated": "2026-12-18T09:35:24+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -94,7 +94,7 @@
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 5
+   "stories": 4
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -353,8 +353,8 @@
   },
   "Styling You": {
    "url": "https://www.stylingyou.com.au/feed/",
-   "status": "ok",
-   "stories": 8
+   "status": "HTTPError 520",
+   "stories": 0
   },
   "Styled Snapshots": {
    "url": "https://styledsnapshots.com/feed",
@@ -653,8 +653,8 @@
   },
   "Coco Bassey": {
    "url": "https://cocobassey.com/category/fashion/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Style Pantry": {
    "url": "https://stylepantry.com/feed/",
@@ -2423,8 +2423,8 @@
   },
   "Curvaceously Bee": {
    "url": "https://www.curvaceouslybee.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Fashion Schlub": {
    "url": "https://fashionschlub.com/feed/",
@@ -2573,7 +2573,7 @@
   },
   "My Curves And Curls": {
    "url": "https://mycurvesandcurls.com/feed",
-   "status": "URLError",
+   "status": "not a feed",
    "stories": 0
   },
   "Beauticurve": {
@@ -2633,8 +2633,8 @@
   },
   "The Frugality": {
    "url": "https://the-frugality.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 500",
+   "stories": 0
   },
   "Notes From A Stylist": {
    "url": "https://www.notesfromastylist.com/category/fashion-2/feed/",
@@ -2683,8 +2683,8 @@
   },
   "StartUp FASHION": {
    "url": "https://startupfashion.com/category/fashion-business-advice-and-tips/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "The Fashion Retailer": {
    "url": "https://fashionretail.blog/feed/",
@@ -2693,8 +2693,8 @@
   },
   "Retail Gazette – Fashion": {
    "url": "https://www.retailgazette.co.uk/blog/category/all/fashion/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "RetailDetail – Fashion": {
    "url": "https://www.retaildetail.eu/category/fashion/feed/",
@@ -2879,7 +2879,7 @@
   "Toronto Sun – Fashion & Beauty": {
    "url": "https://torontosun.com/category/life/fashion-beauty/feed.xml",
    "status": "ok",
-   "stories": 25
+   "stories": 10
   },
   "Diary of a Toronto Girl": {
    "url": "https://diaryofatorontogirl.com/category/style/feed/",
@@ -3248,8 +3248,8 @@
   },
   "Shoegazing": {
    "url": "https://shoegazing.com/tag/sneakers/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Benjamin Yong": {
    "url": "https://benjaminyong.ca/category/lifestyle/fashion/sneakers/feed/",
