@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 79 recent stories across the fashion media directory.</description>
-<lastBuildDate>Fri, 18 Dec 2026 09:35:24 +0000</lastBuildDate>
+<description>Newsletters from 77 recent stories across the fashion media directory.</description>
+<lastBuildDate>Fri, 18 Dec 2026 17:43:46 +0000</lastBuildDate>
 <item>
 <title>Blackbird Spyplane (Jonah Weiner &amp; Erin Wylie): Eternal outfit enhancement</title>
 <link>https://www.blackbirdspyplane.com/p/eternal-outfit-enhancement</link>
@@ -697,24 +697,6 @@
 <category>Newsletter</category>
 <description>For warm days in New York and cold days in Charleston</description>
 <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/a1193088-ec29-4d08-b561-7ca8e4fc1a7c_1250x833.png"/>
-</item>
-<item>
-<title>Unpolished Watches (Tony Traina): Neo-vintage doesn’t mean rare</title>
-<link>https://www.unpolishedwatches.com/p/neo-vintage-isnt-rare</link>
-<guid isPermaLink="true">https://www.unpolishedwatches.com/p/neo-vintage-isnt-rare</guid>
-<pubDate>Mon, 07 Dec 2026 22:07:22 +0000</pubDate>
-<category>Newsletter</category>
-<description>Did watchmaking really die in 1985? Plus: 90s Patek Calatravas and my favorite Lange.</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!5StH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2447df9-d7bf-47e6-b7f7-d547a6b31ec8_2048x2048.jpeg"/>
-</item>
-<item>
-<title>The Love List (Jess Graves): Come Over for Christmas</title>
-<link>https://www.thelovelist.wtf/p/come-over-for-christmas</link>
-<guid isPermaLink="true">https://www.thelovelist.wtf/p/come-over-for-christmas</guid>
-<pubDate>Mon, 07 Dec 2026 16:49:24 +0000</pubDate>
-<category>Newsletter</category>
-<description>Seven gifts I’d wrap from ABASK, a few questions for Astier de Villatte, and a closer look at what’s living in my Christmas tree.</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!p8oN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37ac4935-064d-463b-ade6-96b4018c3e25_1080x1620.jpeg"/>
 </item>
 </channel>
 </rss>

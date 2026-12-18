@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:35:24+00:00",
+ "updated": "2026-12-18T17:43:46+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -94,7 +94,7 @@
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 4
+   "stories": 6
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -583,8 +583,8 @@
   },
   "Lulu L'Amour": {
    "url": "https://lululamour.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "De Lune": {
    "url": "http://www.deluneblog.com/feeds/posts/default",
@@ -1153,7 +1153,7 @@
   },
   "Mr. Salt and Pepper": {
    "url": "http://mrsaltandpepper.com/feed",
-   "status": "not a feed",
+   "status": "HTTPError 503",
    "stories": 0
   },
   "FashionUnited": {
@@ -1548,8 +1548,8 @@
   },
   "Tokyo Fashion": {
    "url": "https://tokyofashion.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "TheIndustry.fashion": {
    "url": "https://www.theindustry.fashion/feed/",
@@ -2378,8 +2378,8 @@
   },
   "The Pink Millennial": {
    "url": "https://thepinkmillennial.ca/feed/",
-   "status": "ok",
-   "stories": 6
+   "status": "HTTPError 503",
+   "stories": 0
   },
   "Krystin Tysire": {
    "url": "https://krystintysire.com/feed",
@@ -2683,8 +2683,8 @@
   },
   "StartUp FASHION": {
    "url": "https://startupfashion.com/category/fashion-business-advice-and-tips/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Fashion Retailer": {
    "url": "https://fashionretail.blog/feed/",
@@ -3248,8 +3248,8 @@
   },
   "Shoegazing": {
    "url": "https://shoegazing.com/tag/sneakers/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Benjamin Yong": {
    "url": "https://benjaminyong.ca/category/lifestyle/fashion/sneakers/feed/",
