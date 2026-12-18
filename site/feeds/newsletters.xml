@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 84 recent stories across the fashion media directory.</description>
-<lastBuildDate>Thu, 17 Dec 2026 19:45:56 +0000</lastBuildDate>
+<description>Newsletters from 82 recent stories across the fashion media directory.</description>
+<lastBuildDate>Fri, 18 Dec 2026 00:34:45 +0000</lastBuildDate>
 <item>
 <title>Blackbird Spyplane (Jonah Weiner &amp; Erin Wylie): Eternal outfit enhancement</title>
 <link>https://www.blackbirdspyplane.com/p/eternal-outfit-enhancement</link>
@@ -742,24 +742,6 @@
 <category>Newsletter</category>
 <description>12/07/26</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!nkPc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7bda51cf-3ef8-40d1-af3c-c391ab86701d_1040x1330.png"/>
-</item>
-<item>
-<title>Scratch Pad (Grace Atwood): How I Survive Busy Season</title>
-<link>https://graceatwood.substack.com/p/how-i-survive-busy-season</link>
-<guid isPermaLink="true">https://graceatwood.substack.com/p/how-i-survive-busy-season</guid>
-<pubDate>Mon, 07 Dec 2026 11:02:14 +0000</pubDate>
-<category>Newsletter</category>
-<description>Little things I do to lighten the load</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/3ad22c93-281f-4c25-92e4-85478782095b_1250x833.png"/>
-</item>
-<item>
-<title>Smooth Brain (Ali Whittle): Cool Girls in Real Life: Paris #2</title>
-<link>https://smoothbrainthoughts.substack.com/p/cool-girls-in-real-life-paris-2</link>
-<guid isPermaLink="true">https://smoothbrainthoughts.substack.com/p/cool-girls-in-real-life-paris-2</guid>
-<pubDate>Mon, 07 Dec 2026 08:59:28 +0000</pubDate>
-<category>Newsletter</category>
-<description>How the girls dress in a heatwave - 94 summer streetstyle looks from Paris</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!dY33!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5976c012-4a7b-4da4-9878-50761d25e64a_2405x3207.jpeg"/>
 </item>
 </channel>
 </rss>
