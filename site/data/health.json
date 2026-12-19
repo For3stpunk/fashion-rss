@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:11:00+00:00",
+ "updated": "2026-12-19T12:03:50+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -68,8 +68,8 @@
   },
   "Julia Berolzheimer": {
    "url": "https://juliaberolzheimer.com/feed/",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 9
   },
   "Who What Wear": {
    "url": "https://www.whowhatwear.com/feeds.xml",
@@ -148,7 +148,7 @@
   },
   "One Dapper Street": {
    "url": "http://onedapperstreet.com/feed/",
-   "status": "TimeoutError",
+   "status": "HTTPError 403",
    "stories": 0
   },
   "Men's LifeStyle Blog": {
@@ -813,8 +813,8 @@
   },
   "Love.Style.Mindfulness": {
    "url": "https://www.lovestylemindfulness.co.uk/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Buckets & Spades": {
    "url": "http://www.bucketsandspadesblog.com/feeds/posts/default",
@@ -998,8 +998,8 @@
   },
   "Man For Himself": {
    "url": "https://manforhimself.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 20
   },
   "What Olivia Did": {
    "url": "https://whatoliviadid.com/feed/",
@@ -1548,8 +1548,8 @@
   },
   "Tokyo Fashion": {
    "url": "https://tokyofashion.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "TheIndustry.fashion": {
    "url": "https://www.theindustry.fashion/feed/",
@@ -1563,8 +1563,8 @@
   },
   "Fibre2Fashion": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTnU6fF5ds7_V3pluh5sZvA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "FashionNetwork": {
    "url": "https://in.fashionnetwork.com/rss/feed/in,20.xml",
@@ -2003,8 +2003,8 @@
   },
   "Pinoy Guy Guide": {
    "url": "https://www.pinoyguyguide.com/feed",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Mr Koachman": {
    "url": "https://www.mrkoachman.com/feed/",
@@ -2033,8 +2033,8 @@
   },
   "Notoriously Dapper": {
    "url": "http://notoriouslydapper.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 1
   },
   "Off the Cuff": {
    "url": "https://offthecuffdc.com/feed",
@@ -2523,8 +2523,8 @@
   },
   "Chief of Style": {
    "url": "https://chiefofstyle.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Trendy Curves by Bella Styles": {
    "url": "https://bellastyles.com/feed/?x=1",
@@ -2668,8 +2668,8 @@
   },
   "Apparel Entrepreneurship": {
    "url": "https://www.apparelentrepreneurship.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "A Shaded View on Fashion": {
    "url": "https://ashadedviewonfashion.com/feed/",
@@ -2693,8 +2693,8 @@
   },
   "Retail Gazette – Fashion": {
    "url": "https://www.retailgazette.co.uk/blog/category/all/fashion/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 403",
+   "stories": 0
   },
   "RetailDetail – Fashion": {
    "url": "https://www.retaildetail.eu/category/fashion/feed/",
@@ -2743,8 +2743,8 @@
   },
   "Oh So Glam": {
    "url": "http://www.ohsoglam.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 504",
+   "stories": 0
   },
   "Allyson in Wonderland": {
    "url": "https://allysoninwonderland.com/feed/",
@@ -2888,8 +2888,8 @@
   },
   "FAJO Magazine": {
    "url": "https://www.fajomagazine.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Fashion Takes Action": {
    "url": "https://www.fashiontakesaction.com/feed/",
@@ -3128,7 +3128,7 @@
   },
   "Offspring": {
    "url": "https://www.offspring.co.uk/blog/feed/",
-   "status": "not a feed",
+   "status": "HTTPError 403",
    "stories": 0
   },
   "Sneaker Bistrony": {
@@ -3158,8 +3158,8 @@
   },
   "Cool Sneakers": {
    "url": "https://www.coolsneakers.dk/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "The Deffest": {
    "url": "https://www.thedeffest.com/blog?format=rss",
@@ -3348,8 +3348,8 @@
   },
   "Onto My Wardrobe": {
    "url": "https://www.ontomywardrobe.com/feed/",
-   "status": "URLError",
-   "stories": 0
+   "status": "ok",
+   "stories": 12
   },
   "Lanieri Blog": {
    "url": "https://blog.lanieri.com/en/feed/",
@@ -3468,8 +3468,8 @@
   },
   "Simply Mr.T": {
    "url": "http://www.simplymrt.com/feed/",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "My Wish Style": {
    "url": "https://www.mywishstyle.com/feed/",
@@ -3883,23 +3883,23 @@
   },
   "Chriselle Lim": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZpNX5RWFt1lx_pYMVq8-9g",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Emma Hill": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYUE4U_lp7YPIB0iXxnTjbw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Kelsey Simone": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSeeUM-1TJjWfxFQfbyg6eA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Lizzy Hadfield": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8eoluQHXahnNr4ayXUBALA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Kritika Khurana": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCozheH90vpNCOU15VgUgvog",
@@ -3918,13 +3918,13 @@
   },
   "Loey Lane": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC39eHhTEqiBlqRbmIIYjm-g",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Patricia Bright": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0KiGuCTrehqzSQ7ikjxSQw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Haute Le Mode": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCoEj4uRzynPXEEegNqMnJVw",
@@ -3943,8 +3943,8 @@
   },
   "Lydia Elise Millen": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCoSjnRDZSFVp88NXE7MenLQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Fiorella Zelaya": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDdo_bniooSpJgwl5z6WCwg",
@@ -3953,8 +3953,8 @@
   },
   "Victoria": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyxZB7SqkRFqij18X1rDYHQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Freddy My Love": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFKHiDLbWZQYh9mHJKh55ig",
@@ -4008,8 +4008,8 @@
   },
   "Naomi Boyer": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB2s_3NV_CPs_HBeR04x9oQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "BlueprintDIY": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChrbwYMM4UKLvDDIPvS1-CQ",
@@ -4033,8 +4033,8 @@
   },
   "Sophie Shohet": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCVKEfCwVZO60HhdhcN56HA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Ashley Brooke": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrB-gI1aOqz4PQJN7HA_usg",
@@ -4073,8 +4073,8 @@
   },
   "Neens": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6HiEwhJSkYCbTPtAJFKhLA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Threads Obsessed": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGNPyrcUGdphh-G1MCjP44g",
@@ -4088,8 +4088,8 @@
   },
   "Colleen G Lea – FSBTV": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1ztfF0-cd4VX27ItjMoGEg",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Jenny Bourn": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC56Olvxf2FznHWOHIcfxq_g",
@@ -4098,13 +4098,13 @@
   },
   "KristynAlexis": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxV7g86R_SHYr7WLC2I3YCw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Crystal Chanel": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCs2846Z7HrjSj-uzztNKyyw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Diana Chamomile": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyJgOhR-qDhUIPcLeSMpALw",
@@ -4118,13 +4118,13 @@
   },
   "Amy Valentine": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChD2E4R_ZGwklA8pO3k9BzA",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Zoella": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWRV5AVOlKJR1Flvgt310Cw",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "coolirpa": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCO2Limntj_rPuxT46kz36YA",
@@ -4138,8 +4138,8 @@
   },
   "Mel Joy": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyu0uT5v2WiorqspxVKcUEQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "The Line Up": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChyrYUBkDtaWw1E897ipHTg",
@@ -4193,8 +4193,8 @@
   },
   "Lua P": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdWdrpR_tHH4ZAMMgKNyswQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Ovoke": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwPCHL7Py751gRdWeTopMdQ",
@@ -4203,8 +4203,8 @@
   },
   "Song Of Style": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5SMcFSj_5ur-4iK9CginyQ",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 2
   },
   "mademoiselle": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNlMC7CGD2Vr3v771yNRkDQ",
@@ -4218,8 +4218,8 @@
   },
   "Iam CHOUQUETTE": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtSrC-oYsAG5S-twZO6725A",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 15
   },
   "Sarah Tyau": {
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsQGqok4bthNfsT2aY3DeVA",
