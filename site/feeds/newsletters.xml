@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 82 recent stories across the fashion media directory.</description>
-<lastBuildDate>Sat, 19 Dec 2026 17:04:00 +0000</lastBuildDate>
+<description>Newsletters from 81 recent stories across the fashion media directory.</description>
+<lastBuildDate>Sat, 19 Dec 2026 21:17:34 +0000</lastBuildDate>
 <item>
 <title>Magasin (Laura Reilly): 563: The Tumblr teen to fashion person pipeline</title>
 <link>https://www.magasin.ltd/p/563-the-tumblr-teen-to-fashion-person</link>
@@ -733,15 +733,6 @@
 <category>Newsletter</category>
 <description>a detailed costume design breakdown of anya, elise, maddie, and lisbeth.</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!lE4s!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F868a00e9-089d-4b44-ac10-d5465847fc62_1080x1350.png"/>
-</item>
-<item>
-<title>Magasin (Laura Reilly): 558: “Dries van _____”</title>
-<link>https://www.magasin.ltd/p/558-dries-van-_____</link>
-<guid isPermaLink="true">https://www.magasin.ltd/p/558-dries-van-_____</guid>
-<pubDate>Tue, 08 Dec 2026 16:25:28 +0000</pubDate>
-<category>Newsletter</category>
-<description>The Magasin Crossword</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!iyoT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F19056123-c788-4f48-9685-e741d068bb3f_1200x3919.png"/>
 </item>
 </channel>
 </rss>
