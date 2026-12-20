@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:13:44+00:00",
+ "updated": "2026-12-20T17:21:29+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -94,7 +94,7 @@
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 9
+   "stories": 8
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -353,8 +353,8 @@
   },
   "Styling You": {
    "url": "https://www.stylingyou.com.au/feed/",
-   "status": "ok",
-   "stories": 8
+   "status": "HTTPError 520",
+   "stories": 0
   },
   "Styled Snapshots": {
    "url": "https://styledsnapshots.com/feed",
@@ -543,8 +543,8 @@
   },
   "NYC Pretty": {
    "url": "https://www.nycpretty.com/feed/",
-   "status": "HTTPError 504",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Crystalin Marie": {
    "url": "https://crystalinmarie.com/feed/",
@@ -1153,7 +1153,7 @@
   },
   "Mr. Salt and Pepper": {
    "url": "http://mrsaltandpepper.com/feed",
-   "status": "HTTPError 503",
+   "status": "not a feed",
    "stories": 0
   },
   "FashionUnited": {
@@ -2003,8 +2003,8 @@
   },
   "Pinoy Guy Guide": {
    "url": "https://www.pinoyguyguide.com/feed",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Mr Koachman": {
    "url": "https://www.mrkoachman.com/feed/",
@@ -3423,8 +3423,8 @@
   },
   "MODAfashion": {
    "url": "https://elisabettabertolini.com/feed",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 415",
+   "stories": 0
   },
   "Angelichic": {
    "url": "https://www.angelichic.com/feed/",
