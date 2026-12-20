@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:21:29+00:00",
+ "updated": "2026-12-20T21:36:32+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -94,7 +94,7 @@
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 8
+   "stories": 9
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -353,8 +353,8 @@
   },
   "Styling You": {
    "url": "https://www.stylingyou.com.au/feed/",
-   "status": "HTTPError 520",
-   "stories": 0
+   "status": "ok",
+   "stories": 8
   },
   "Styled Snapshots": {
    "url": "https://styledsnapshots.com/feed",
@@ -423,8 +423,8 @@
   },
   "KatWalkSF": {
    "url": "https://katwalksf.com/feed/",
-   "status": "ok",
-   "stories": 5
+   "status": "URLError",
+   "stories": 0
   },
   "Southern Curls & Pearls": {
    "url": "https://www.southerncurlsandpearls.com/feed/",
@@ -913,7 +913,7 @@
   },
   "Sachini": {
    "url": "https://www.sachini.co.uk/feed",
-   "status": "HTTPError 429",
+   "status": "HTTPError 402",
    "stories": 0
   },
   "Sophie Milner": {
@@ -1548,8 +1548,8 @@
   },
   "Tokyo Fashion": {
    "url": "https://tokyofashion.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "TheIndustry.fashion": {
    "url": "https://www.theindustry.fashion/feed/",
@@ -2003,8 +2003,8 @@
   },
   "Pinoy Guy Guide": {
    "url": "https://www.pinoyguyguide.com/feed",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Mr Koachman": {
    "url": "https://www.mrkoachman.com/feed/",
@@ -2378,8 +2378,8 @@
   },
   "The Pink Millennial": {
    "url": "https://thepinkmillennial.ca/feed/",
-   "status": "HTTPError 503",
-   "stories": 0
+   "status": "ok",
+   "stories": 6
   },
   "Krystin Tysire": {
    "url": "https://krystintysire.com/feed",
@@ -2683,8 +2683,8 @@
   },
   "StartUp FASHION": {
    "url": "https://startupfashion.com/category/fashion-business-advice-and-tips/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "The Fashion Retailer": {
    "url": "https://fashionretail.blog/feed/",
@@ -3423,8 +3423,8 @@
   },
   "MODAfashion": {
    "url": "https://elisabettabertolini.com/feed",
-   "status": "HTTPError 415",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Angelichic": {
    "url": "https://www.angelichic.com/feed/",
@@ -3438,8 +3438,8 @@
   },
   "Venus at Her Mirror": {
    "url": "http://www.venusathermirror.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 500",
+   "stories": 0
   },
   "Italian Fashion Bloggers": {
    "url": "https://italianfashionbloggers.com/feed/",
@@ -3668,8 +3668,8 @@
   },
   "Holy Cows Berlin": {
    "url": "https://holycows-berlin.de/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "schickaa": {
    "url": "https://www.schickaa.com/feed/",

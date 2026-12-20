@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 85 recent stories across the fashion media directory.</description>
-<lastBuildDate>Sun, 20 Dec 2026 17:21:29 +0000</lastBuildDate>
+<description>Newsletters from 84 recent stories across the fashion media directory.</description>
+<lastBuildDate>Sun, 20 Dec 2026 21:36:32 +0000</lastBuildDate>
 <item>
 <title>Magasin (Laura Reilly): 563: The Tumblr teen to fashion person pipeline</title>
 <link>https://www.magasin.ltd/p/563-the-tumblr-teen-to-fashion-person</link>
@@ -760,15 +760,6 @@
 <category>Newsletter</category>
 <description>I actually had to force myself to stop looking for them</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!djUC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefe447d7-9ef1-4602-a4d4-d94070ff873a_876x1340.png"/>
-</item>
-<item>
-<title>So Many Thoughts (Elizabeth Holmes): So Many Thoughts on Princess Diana’s Revenge Dress</title>
-<link>https://somanythoughts.substack.com/p/so-many-thoughts-on-princess-dianas</link>
-<guid isPermaLink="true">https://somanythoughts.substack.com/p/so-many-thoughts-on-princess-dianas</guid>
-<pubDate>Wed, 09 Dec 2026 02:36:37 +0000</pubDate>
-<category>Newsletter</category>
-<description>Where this iconic piece of royal fashion has been, where it is headed, and how it still resonates three decades later.</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!pLaK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff419ee52-1b40-46df-bb17-a3517773e5ce_1536x2048.jpeg"/>
 </item>
 </channel>
 </rss>
