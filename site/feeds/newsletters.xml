@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 92 recent stories across the fashion media directory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 05:40:11 +0000</lastBuildDate>
+<description>Newsletters from 89 recent stories across the fashion media directory.</description>
+<lastBuildDate>Mon, 21 Dec 2026 15:16:42 +0000</lastBuildDate>
 <item>
 <title>Presentable (Victor Kernes): Holiday Break</title>
 <link>https://presentable.substack.com/p/holiday-break</link>
@@ -805,33 +805,6 @@
 <category>Newsletter</category>
 <description>Gift guide I of IV.</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!7La2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F321af787-1dd9-470f-81fb-e9b07b4924e2_4500x5625.jpeg"/>
-</item>
-<item>
-<title>The French Woman (Garance Doré): 21 Totally Random Things I Love</title>
-<link>https://garancedore.substack.com/p/21-totally-random-things-i-love</link>
-<guid isPermaLink="true">https://garancedore.substack.com/p/21-totally-random-things-i-love</guid>
-<pubDate>Wed, 09 Dec 2026 15:27:13 +0000</pubDate>
-<category>Newsletter</category>
-<description>Here are 21 things I’ve seen, loved, owned, seen, or dreamt of.</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!fd3p!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc4155693-3879-4d30-a3ad-341afca1b3c1_1080x1440.png"/>
-</item>
-<item>
-<title>The Love List (Jess Graves): His Son Gave Him a Toy Car for Luck. He Made It a Necklace.</title>
-<link>https://www.thelovelist.wtf/p/his-son-gave-him-a-toy-car-for-luck</link>
-<guid isPermaLink="true">https://www.thelovelist.wtf/p/his-son-gave-him-a-toy-car-for-luck</guid>
-<pubDate>Wed, 09 Dec 2026 14:05:32 +0000</pubDate>
-<category>Newsletter</category>
-<description>Benjamin Seidler spent fifteen years designing jewelry for Chloé and Gabriela Hearst. His own debut is a family album.</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!nR6h!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5122c19f-42c9-4d95-aee7-8d598dd81dc0_3750x5000.jpeg"/>
-</item>
-<item>
-<title>Girls of a Certain Age (Kim France): An embarrassment of handbags</title>
-<link>https://kimfrance.substack.com/p/an-embarrassment-of-handbags</link>
-<guid isPermaLink="true">https://kimfrance.substack.com/p/an-embarrassment-of-handbags</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:56 +0000</pubDate>
-<category>Newsletter</category>
-<description>I actually had to force myself to stop looking for them</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!djUC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefe447d7-9ef1-4602-a4d4-d94070ff873a_876x1340.png"/>
 </item>
 </channel>
 </rss>
