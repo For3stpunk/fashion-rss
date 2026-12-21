@@ -4,8 +4,26 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 89 recent stories across the fashion media directory.</description>
-<lastBuildDate>Mon, 21 Dec 2026 15:16:42 +0000</lastBuildDate>
+<description>Newsletters from 88 recent stories across the fashion media directory.</description>
+<lastBuildDate>Mon, 21 Dec 2026 22:40:24 +0000</lastBuildDate>
+<item>
+<title>oh mon dieu (Courtney Grow): Clicks of The Week: Hi from Mexico</title>
+<link>https://courtneygrow.substack.com/p/clicks-of-the-week-hi-from-mexico</link>
+<guid isPermaLink="true">https://courtneygrow.substack.com/p/clicks-of-the-week-hi-from-mexico</guid>
+<pubDate>Mon, 21 Dec 2026 18:54:20 +0000</pubDate>
+<category>Newsletter</category>
+<description>The best in every climate from the week</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!f4bE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3dcdaecd-760e-4954-84fd-7a4d7937f819_555x1003.jpeg"/>
+</item>
+<item>
+<title>Girls of a Certain Age (Kim France): Things I bought, things I want</title>
+<link>https://kimfrance.substack.com/p/things-i-bought-things-i-want-928</link>
+<guid isPermaLink="true">https://kimfrance.substack.com/p/things-i-bought-things-i-want-928</guid>
+<pubDate>Mon, 21 Dec 2026 12:02:13 +0000</pubDate>
+<category>Newsletter</category>
+<description>12/21/26</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!VyZa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa80a6f32-8a0b-47dd-99f4-a2606d14537b_816x1320.png"/>
+</item>
 <item>
 <title>Presentable (Victor Kernes): Holiday Break</title>
 <link>https://presentable.substack.com/p/holiday-break</link>
@@ -21,7 +39,7 @@
 <guid isPermaLink="true">https://annanewton.substack.com/p/maybe-its-time-to-do-a-wardrobe-workout</guid>
 <pubDate>Sun, 20 Dec 2026 18:02:51 +0000</pubDate>
 <category>Newsletter</category>
-<description>Because I wore the same thing all week, let’s play!</description>
+<description>Watch now (51 mins) | Because I wore the same thing all week, let’s play!</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!kfx2!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd1e6eed3-9ae4-40fa-9928-47d13824f1f0_5712x4284.jpeg"/>
 </item>
 <item>
@@ -778,33 +796,6 @@
 <category>Newsletter</category>
 <description>A good week of outfits, if I do say so myself.</description>
 <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/37d068fd-3d68-4515-b026-0ab2c74d0481_1250x833.png"/>
-</item>
-<item>
-<title>Gumshoe (Harling Ross Anton): 17 products that made my life better this year</title>
-<link>https://gumshoe.substack.com/p/17-products-that-made-my-life-better</link>
-<guid isPermaLink="true">https://gumshoe.substack.com/p/17-products-that-made-my-life-better</guid>
-<pubDate>Wed, 09 Dec 2026 19:46:57 +0000</pubDate>
-<category>Newsletter</category>
-<description>With input from the best gift-giver I know, who shares her own list as well</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/e50931b0-fecb-43ed-85c7-c88a9632e853_4000x2250.jpeg"/>
-</item>
-<item>
-<title>JAKE WOOLF (Jake Woolf): The Best Holiday Sweater Is Not A “Holiday Sweater”</title>
-<link>https://jakewoolf.substack.com/p/the-best-holiday-sweater-is-not-a</link>
-<guid isPermaLink="true">https://jakewoolf.substack.com/p/the-best-holiday-sweater-is-not-a</guid>
-<pubDate>Wed, 09 Dec 2026 16:46:59 +0000</pubDate>
-<category>Newsletter</category>
-<description>Ditch the “ugly Christmas sweater” in favor of a time-honored classic.</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!-xkj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa71f35bc-dd29-4b8d-9f36-06c56bc72ec1_3000x2000.jpeg"/>
-</item>
-<item>
-<title>Magasin (Laura Reilly): 559: A Magasin holiday catalogue</title>
-<link>https://www.magasin.ltd/p/559-a-magasin-holiday-catalogue</link>
-<guid isPermaLink="true">https://www.magasin.ltd/p/559-a-magasin-holiday-catalogue</guid>
-<pubDate>Wed, 09 Dec 2026 16:43:06 +0000</pubDate>
-<category>Newsletter</category>
-<description>Gift guide I of IV.</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!7La2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F321af787-1dd9-470f-81fb-e9b07b4924e2_4500x5625.jpeg"/>
 </item>
 </channel>
 </rss>
