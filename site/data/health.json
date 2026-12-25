@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:20:32+00:00",
+ "updated": "2026-12-25T10:29:49+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -353,8 +353,8 @@
   },
   "Styling You": {
    "url": "https://www.stylingyou.com.au/feed/",
-   "status": "HTTPError 520",
-   "stories": 0
+   "status": "ok",
+   "stories": 8
   },
   "Styled Snapshots": {
    "url": "https://styledsnapshots.com/feed",
@@ -653,8 +653,8 @@
   },
   "Coco Bassey": {
    "url": "https://cocobassey.com/category/fashion/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 25
   },
   "Style Pantry": {
    "url": "https://stylepantry.com/feed/",
@@ -813,8 +813,8 @@
   },
   "Love.Style.Mindfulness": {
    "url": "https://www.lovestylemindfulness.co.uk/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Buckets & Spades": {
    "url": "http://www.bucketsandspadesblog.com/feeds/posts/default",
@@ -988,8 +988,8 @@
   },
   "Whaelse": {
    "url": "https://www.whaelse.com/en/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Fashion and Cookies": {
    "url": "http://www.fashionandcookies.com/feeds/posts/default?alt=rss",
@@ -998,8 +998,8 @@
   },
   "Man For Himself": {
    "url": "https://manforhimself.com/feed/",
-   "status": "ok",
-   "stories": 20
+   "status": "URLError",
+   "stories": 0
   },
   "What Olivia Did": {
    "url": "https://whatoliviadid.com/feed/",
@@ -1698,8 +1698,8 @@
   },
   "Keiko Lynn": {
    "url": "https://keikolynn.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Christie Ferrari": {
    "url": "https://www.christieferrari.com/blog?format=RSS",
@@ -1908,8 +1908,8 @@
   },
   "INDIE Magazine": {
    "url": "https://indie-mag.com/feed/",
-   "status": "ok",
-   "stories": 20
+   "status": "URLError",
+   "stories": 0
   },
   "Fashion Journal": {
    "url": "https://fashionjournal.com.au/feed/",
@@ -2668,8 +2668,8 @@
   },
   "Apparel Entrepreneurship": {
    "url": "https://www.apparelentrepreneurship.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "A Shaded View on Fashion": {
    "url": "https://ashadedviewonfashion.com/feed/",
@@ -3158,8 +3158,8 @@
   },
   "Cool Sneakers": {
    "url": "https://www.coolsneakers.dk/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "The Deffest": {
    "url": "https://www.thedeffest.com/blog?format=rss",
@@ -3668,8 +3668,8 @@
   },
   "Holy Cows Berlin": {
    "url": "https://holycows-berlin.de/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "schickaa": {
    "url": "https://www.schickaa.com/feed/",
