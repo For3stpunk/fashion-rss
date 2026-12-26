@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:44:02+00:00",
+ "updated": "2026-12-26T01:11:17+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -988,8 +988,8 @@
   },
   "Whaelse": {
    "url": "https://www.whaelse.com/en/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Fashion and Cookies": {
    "url": "http://www.fashionandcookies.com/feeds/posts/default?alt=rss",
@@ -1548,8 +1548,8 @@
   },
   "Tokyo Fashion": {
    "url": "https://tokyofashion.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "TheIndustry.fashion": {
    "url": "https://www.theindustry.fashion/feed/",
@@ -2003,8 +2003,8 @@
   },
   "Pinoy Guy Guide": {
    "url": "https://www.pinoyguyguide.com/feed",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Mr Koachman": {
    "url": "https://www.mrkoachman.com/feed/",

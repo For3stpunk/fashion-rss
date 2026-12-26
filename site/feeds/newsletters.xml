@@ -5,7 +5,16 @@
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
 <description>Newsletters from 74 recent stories across the fashion media directory.</description>
-<lastBuildDate>Fri, 25 Dec 2026 18:44:02 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:11:17 +0000</lastBuildDate>
+<item>
+<title>Magasin (Laura Reilly): 566: This Toteme private sale is a gift</title>
+<link>https://www.magasin.ltd/p/566-this-toteme-private-sale-is-a</link>
+<guid isPermaLink="true">https://www.magasin.ltd/p/566-this-toteme-private-sale-is-a</guid>
+<pubDate>Fri, 25 Dec 2026 20:21:59 +0000</pubDate>
+<category>Newsletter</category>
+<description>Merry Xmas. Plus a Jamie Haller sale advent calendar, a newfangled Margaux bag, and a few new womenswear labels popping off.</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!8Hni!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc86cb11c-0142-46ef-9668-af3847c705b0_3072x4096.png"/>
+</item>
 <item>
 <title>JAKE WOOLF (Jake Woolf): The 13 Best Shoes I Wore In 2026</title>
 <link>https://jakewoolf.substack.com/p/the-13-best-shoes-i-wore-in-2026</link>
@@ -661,15 +670,6 @@
 <category>Newsletter</category>
 <description>A little diary!</description>
 <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/0940ebf7-7697-46c0-b631-6dc3f203f873_1250x833.png"/>
-</item>
-<item>
-<title>Presentable (Victor Kernes): The Print Edition Party At Tailors’ Keep, Next Patina Studies Pop-Up Details, New Menswear Brands In New York &amp; Paris, and more</title>
-<link>https://presentable.substack.com/p/weekly-roundup-153</link>
-<guid isPermaLink="true">https://presentable.substack.com/p/weekly-roundup-153</guid>
-<pubDate>Mon, 14 Dec 2026 04:59:34 +0000</pubDate>
-<category>Newsletter</category>
-<description>Weekly Roundup #153</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/664841e4-148d-419a-9582-ca59f59dffc2_3780x2700.jpeg"/>
 </item>
 </channel>
 </rss>
