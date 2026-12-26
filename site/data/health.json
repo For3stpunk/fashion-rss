@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:11:17+00:00",
+ "updated": "2026-12-26T09:57:12+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -143,8 +143,8 @@
   },
   "The Unstitchd": {
    "url": "https://www.theunstitchd.com/feed/",
-   "status": "ok",
-   "stories": 25
+   "status": "TimeoutError",
+   "stories": 0
   },
   "One Dapper Street": {
    "url": "http://onedapperstreet.com/feed/",
@@ -268,8 +268,8 @@
   },
   "The Budget Babe": {
    "url": "https://www.thebudgetbabe.com/feeds/index.rss2",
-   "status": "ok",
-   "stories": 15
+   "status": "HTTPError 500",
+   "stories": 0
   },
   "Kendi Everyday": {
    "url": "https://www.kendieveryday.com/feed",
@@ -353,8 +353,8 @@
   },
   "Styling You": {
    "url": "https://www.stylingyou.com.au/feed/",
-   "status": "ok",
-   "stories": 8
+   "status": "HTTPError 520",
+   "stories": 0
   },
   "Styled Snapshots": {
    "url": "https://styledsnapshots.com/feed",
@@ -583,8 +583,8 @@
   },
   "Lulu L'Amour": {
    "url": "https://lululamour.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "De Lune": {
    "url": "http://www.deluneblog.com/feeds/posts/default",
@@ -988,8 +988,8 @@
   },
   "Whaelse": {
    "url": "https://www.whaelse.com/en/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Fashion and Cookies": {
    "url": "http://www.fashionandcookies.com/feeds/posts/default?alt=rss",
@@ -1338,8 +1338,8 @@
   },
   "Centre Street Style": {
    "url": "https://www.centrestreetstyle.com/feed/",
-   "status": "ok",
-   "stories": 5
+   "status": "TimeoutError",
+   "stories": 0
   },
   "JSTREETSTYLE": {
    "url": "https://jstreetstyle.blogspot.com/feeds/posts/default",
@@ -1443,8 +1443,8 @@
   },
   "Mrs Casual": {
    "url": "https://mrscasual.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Coco's Tea Party": {
    "url": "https://feeds.feedburner.com/cocosteaparty/QyUa",
@@ -1483,8 +1483,8 @@
   },
   "Denim Is the New Black": {
    "url": "https://denimisthenewblack.com/feed/",
-   "status": "ok",
-   "stories": 12
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Gary Pepper Girl": {
    "url": "http://garypeppergirl.com/feed",
@@ -1588,8 +1588,8 @@
   },
   "aGOODoutfit": {
    "url": "https://agoodoutfit.com/category/news/feed/",
-   "status": "ok",
-   "stories": 12
+   "status": "TimeoutError",
+   "stories": 0
   },
   "The Spin Off": {
    "url": "https://www.the-spin-off.com/news/feed/",
@@ -1998,18 +1998,18 @@
   },
   "The DC Fashion Fool": {
    "url": "https://www.dcfashionfool.com/feed/",
-   "status": "ok",
-   "stories": 10
-  },
-  "Pinoy Guy Guide": {
-   "url": "https://www.pinoyguyguide.com/feed",
    "status": "TimeoutError",
    "stories": 0
   },
+  "Pinoy Guy Guide": {
+   "url": "https://www.pinoyguyguide.com/feed",
+   "status": "ok",
+   "stories": 25
+  },
   "Mr Koachman": {
    "url": "https://www.mrkoachman.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Oh Anthonio": {
    "url": "https://ohanthonio.com/feed/",
@@ -2383,8 +2383,8 @@
   },
   "Krystin Tysire": {
    "url": "https://krystintysire.com/feed",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "The Brunette Salad": {
    "url": "http://thebrunettesalad.com/feed/",
@@ -2428,8 +2428,8 @@
   },
   "Fashion Schlub": {
    "url": "https://fashionschlub.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Wannabe Princess": {
    "url": "https://www.wannabeprincess.co.uk/feed/?alt=rss",
@@ -2493,8 +2493,8 @@
   },
   "Style Plus Curves": {
    "url": "https://stylepluscurves.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "From Head To Curve": {
    "url": "https://fromheadtocurve.com/feed/",
@@ -2583,8 +2583,8 @@
   },
   "Style Me Curvy": {
    "url": "https://www.stylemecurvy.net/feeds/posts/default?alt=rss",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "The Bigger Blog": {
    "url": "https://thebiggerblog.com/feed/",
@@ -2619,7 +2619,7 @@
   "Mirror – Style": {
    "url": "https://www.mirror.co.uk/3am/style/?service=rss",
    "status": "ok",
-   "stories": 2
+   "stories": 3
   },
   "Does My Bum Look 40 In This?": {
    "url": "http://doesmybumlook40.blogspot.com/feeds/posts/default?alt=rss",
@@ -2743,8 +2743,8 @@
   },
   "Oh So Glam": {
    "url": "http://www.ohsoglam.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 504",
+   "stories": 0
   },
   "Allyson in Wonderland": {
    "url": "https://allysoninwonderland.com/feed/",
@@ -2843,8 +2843,8 @@
   },
   "Sarah's Real Life": {
    "url": "https://sarahsreallife.com/feed/",
-   "status": "ok",
-   "stories": 5
+   "status": "TimeoutError",
+   "stories": 0
   },
   "The Directrice": {
    "url": "https://thedirectrice.com/feed/",
@@ -3363,8 +3363,8 @@
   },
   "The Fashion Coffee": {
    "url": "https://www.thefashioncoffee.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 503",
+   "stories": 0
   },
   "Trend & The City": {
    "url": "https://www.trendandthecity.it/feed/",
@@ -3528,13 +3528,13 @@
   },
   "Fashion Editorials": {
    "url": "https://www.fashioneditorials.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "IRK Magazine": {
    "url": "https://www.irkmagazine.com/categories/fashion/feed/",
-   "status": "ok",
-   "stories": 9
+   "status": "TimeoutError",
+   "stories": 0
   },
   "The Independent Photographer": {
    "url": "https://independent-photo.com/feed/",
@@ -3598,7 +3598,7 @@
   },
   "Minimal. / Visual.": {
    "url": "https://fashionfav.com/feed/",
-   "status": "not a feed",
+   "status": "TimeoutError",
    "stories": 0
   },
   "Julies Dresscode": {

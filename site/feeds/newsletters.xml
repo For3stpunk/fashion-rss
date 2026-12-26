@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 74 recent stories across the fashion media directory.</description>
-<lastBuildDate>Sat, 26 Dec 2026 01:11:17 +0000</lastBuildDate>
+<description>Newsletters from 73 recent stories across the fashion media directory.</description>
+<lastBuildDate>Sat, 26 Dec 2026 09:57:12 +0000</lastBuildDate>
 <item>
 <title>Magasin (Laura Reilly): 566: This Toteme private sale is a gift</title>
 <link>https://www.magasin.ltd/p/566-this-toteme-private-sale-is-a</link>
@@ -661,15 +661,6 @@
 <category>Newsletter</category>
 <description>12/14/26</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!GQFV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F050f214e-5afb-4053-9abc-a7e42b148c33_718x960.png"/>
-</item>
-<item>
-<title>Scratch Pad (Grace Atwood): Three Nights in New York</title>
-<link>https://graceatwood.substack.com/p/three-nights-in-new-york</link>
-<guid isPermaLink="true">https://graceatwood.substack.com/p/three-nights-in-new-york</guid>
-<pubDate>Mon, 14 Dec 2026 11:03:04 +0000</pubDate>
-<category>Newsletter</category>
-<description>A little diary!</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/0940ebf7-7697-46c0-b631-6dc3f203f873_1250x833.png"/>
 </item>
 </channel>
 </rss>
