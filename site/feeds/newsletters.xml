@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 73 recent stories across the fashion media directory.</description>
-<lastBuildDate>Sat, 26 Dec 2026 09:57:12 +0000</lastBuildDate>
+<description>Newsletters from 71 recent stories across the fashion media directory.</description>
+<lastBuildDate>Sat, 26 Dec 2026 17:40:47 +0000</lastBuildDate>
 <item>
 <title>Magasin (Laura Reilly): 566: This Toteme private sale is a gift</title>
 <link>https://www.magasin.ltd/p/566-this-toteme-private-sale-is-a</link>
@@ -643,24 +643,6 @@
 <category>Newsletter</category>
 <description>Good gifts with very little lead time.</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!CkP5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faaabfb3e-2d6d-4707-acdc-f1a69b971349_1320x2346.jpeg"/>
-</item>
-<item>
-<title>JAKE WOOLF (Jake Woolf): The Best Down Puffer Coats To Buy Right Now</title>
-<link>https://jakewoolf.substack.com/p/the-best-down-puffer-coats-to-buy</link>
-<guid isPermaLink="true">https://jakewoolf.substack.com/p/the-best-down-puffer-coats-to-buy</guid>
-<pubDate>Mon, 14 Dec 2026 13:02:27 +0000</pubDate>
-<category>Newsletter</category>
-<description>I put over 10 black down coats to the test to determine which I think is the most worthy of your money.</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!Ll5Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4639474-e749-47d0-b655-9a0b78d7c314_4048x2698.png"/>
-</item>
-<item>
-<title>Girls of a Certain Age (Kim France): Things I bought, things I want</title>
-<link>https://kimfrance.substack.com/p/things-i-bought-things-i-want-1b8</link>
-<guid isPermaLink="true">https://kimfrance.substack.com/p/things-i-bought-things-i-want-1b8</guid>
-<pubDate>Mon, 14 Dec 2026 12:02:31 +0000</pubDate>
-<category>Newsletter</category>
-<description>12/14/26</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!GQFV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F050f214e-5afb-4053-9abc-a7e42b148c33_718x960.png"/>
 </item>
 </channel>
 </rss>
