@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 71 recent stories across the fashion media directory.</description>
-<lastBuildDate>Sun, 27 Dec 2026 05:43:38 +0000</lastBuildDate>
+<description>Newsletters from 69 recent stories across the fashion media directory.</description>
+<lastBuildDate>Sun, 27 Dec 2026 13:14:58 +0000</lastBuildDate>
 <item>
 <title>Magasin (Laura Reilly): 566: This Toteme private sale is a gift</title>
 <link>https://www.magasin.ltd/p/566-this-toteme-private-sale-is-a</link>
@@ -625,24 +625,6 @@
 <category>Newsletter</category>
 <description>a volte basta poco</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!7WL8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c286992-5d8d-40b6-b177-682379a247ac_1622x970.png"/>
-</item>
-<item>
-<title>Unpolished Watches (Tony Traina): 26 Watches That Defined 2026</title>
-<link>https://www.unpolishedwatches.com/p/26-watches-that-defined-2026</link>
-<guid isPermaLink="true">https://www.unpolishedwatches.com/p/26-watches-that-defined-2026</guid>
-<pubDate>Mon, 14 Dec 2026 19:36:19 +0000</pubDate>
-<category>Newsletter</category>
-<description>New, vintage, and everything in between—a totally subjective and probably incomplete look at some of the best and worst watches of the year.</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!E5L4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f6fdb7d-014d-4ff6-b254-1c702d7685b9_2200x1440.png"/>
-</item>
-<item>
-<title>oh mon dieu (Courtney Grow): Last-Minute Gifts and Stocking Stuffers</title>
-<link>https://courtneygrow.substack.com/p/last-minute-gifts-and-stocking-stuffers</link>
-<guid isPermaLink="true">https://courtneygrow.substack.com/p/last-minute-gifts-and-stocking-stuffers</guid>
-<pubDate>Mon, 14 Dec 2026 18:50:27 +0000</pubDate>
-<category>Newsletter</category>
-<description>Good gifts with very little lead time.</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!CkP5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faaabfb3e-2d6d-4707-acdc-f1a69b971349_1320x2346.jpeg"/>
 </item>
 </channel>
 </rss>
