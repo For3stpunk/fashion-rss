@@ -4,8 +4,26 @@
 <title>Fashion RSS: Independent magazines</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/independent.xml" rel="self" type="application/rss+xml"/>
-<description>Independent magazines from 182 recent stories across the fashion media directory.</description>
-<lastBuildDate>Sun, 27 Dec 2026 13:14:58 +0000</lastBuildDate>
+<description>Independent magazines from 184 recent stories across the fashion media directory.</description>
+<lastBuildDate>Sun, 27 Dec 2026 19:46:06 +0000</lastBuildDate>
+<item>
+<title>Kaltblut: Fruit as an Object</title>
+<link>https://www.kaltblut-magazine.com/fruit-as-an-object/</link>
+<guid isPermaLink="true">https://www.kaltblut-magazine.com/fruit-as-an-object/</guid>
+<pubDate>Sun, 27 Dec 2026 18:00:00 +0000</pubDate>
+<category>Independent magazine</category>
+<description>A KALTBLUT exclusive. Photography by Hiroshi Fukumoto. The model is Alisa. Art direction and styling by Kento Sano. …</description>
+<media:thumbnail url="https://www.kaltblut-magazine.com/wp-content/uploads/2026/12/2026.09.13_test0909.jpg"/>
+</item>
+<item>
+<title>i-D: The Body Tea</title>
+<link>https://i-d.co/article/the-body-netflix-interview/</link>
+<guid isPermaLink="true">https://i-d.co/article/the-body-netflix-interview/</guid>
+<pubDate>Sun, 27 Dec 2026 14:00:00 +0000</pubDate>
+<category>Independent magazine</category>
+<description>In Netflix&#x27;s breakout series, sapphic storylines and the mass hysteria of life as a teenage girl take centre stage, embracing the highs and lows of coming of age with grace.</description>
+<media:thumbnail url="https://media.i-d.co/cdn-cgi/image/format=auto,quality=85/wp-content/uploads/2026/12/Frame-190.jpg"/>
+</item>
 <item>
 <title>Kaltblut: Max</title>
 <link>https://www.kaltblut-magazine.com/max/</link>
