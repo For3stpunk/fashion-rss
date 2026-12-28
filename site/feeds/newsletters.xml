@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 80 recent stories across the fashion media directory.</description>
-<lastBuildDate>Mon, 28 Dec 2026 01:06:09 +0000</lastBuildDate>
+<description>Newsletters from 78 recent stories across the fashion media directory.</description>
+<lastBuildDate>Mon, 28 Dec 2026 11:27:52 +0000</lastBuildDate>
 <item>
 <title>Brain Matter (Gabriella Karefa-Johnson): Frank Ocean and Other Reasons to Live</title>
 <link>https://brainmatterbygkj.substack.com/p/frank-ocean-and-other-reasons-to</link>
@@ -706,24 +706,6 @@
 <category>Newsletter</category>
 <description>Personal Spyplane wisdom and epiphanies</description>
 <media:thumbnail url="https://substackcdn.com/image/fetch/$s_!1_lm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F99235bac-383c-408e-bc0f-4d512c175202_1965x2524.png"/>
-</item>
-<item>
-<title>Scratch Pad (Grace Atwood): 10 of My Favorite Last-Minute Gift Ideas</title>
-<link>https://graceatwood.substack.com/p/10-of-my-favorite-last-minute-gift</link>
-<guid isPermaLink="true">https://graceatwood.substack.com/p/10-of-my-favorite-last-minute-gift</guid>
-<pubDate>Tue, 15 Dec 2026 11:02:26 +0000</pubDate>
-<category>Newsletter</category>
-<description>Chic, luxurious, and most importantly: thoughtful.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/041d25cd-7ea4-45d1-aa54-7dedf737e016_1250x833.png"/>
-</item>
-<item>
-<title>General Mix (Rockandfiocc): Vi creo un capsule wardrobe invernale con 15 pezzi</title>
-<link>https://rockandfiocc.substack.com/p/vi-creo-un-capsule-wardrobe-invernale</link>
-<guid isPermaLink="true">https://rockandfiocc.substack.com/p/vi-creo-un-capsule-wardrobe-invernale</guid>
-<pubDate>Tue, 15 Dec 2026 07:02:06 +0000</pubDate>
-<category>Newsletter</category>
-<description>a volte basta poco</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!7WL8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c286992-5d8d-40b6-b177-682379a247ac_1622x970.png"/>
 </item>
 </channel>
 </rss>
