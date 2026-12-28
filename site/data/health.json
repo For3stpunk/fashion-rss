@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:27:52+00:00",
+ "updated": "2026-12-28T22:27:24+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -94,7 +94,7 @@
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 7
+   "stories": 9
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -253,8 +253,8 @@
   },
   "Wardrobe Oxygen": {
    "url": "https://www.wardrobeoxygen.com/fashion-advice/feed/",
-   "status": "ok",
-   "stories": 5
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Extra Petite": {
    "url": "https://www.extrapetite.com/feed",
@@ -853,8 +853,8 @@
   },
   "Joli House": {
    "url": "https://www.jolihouse.com/category/fashion/feed/",
-   "status": "ok",
-   "stories": 7
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Coco Mama Style": {
    "url": "https://cocomamastyle.com/feed/",
@@ -978,8 +978,8 @@
   },
   "Masha Sedgwick": {
    "url": "https://www.masha-sedgwick.com/feed/",
-   "status": "ok",
-   "stories": 9
+   "status": "HTTPError 503",
+   "stories": 0
   },
   "Angelica Blick": {
    "url": "https://angelicablick.se/feed/",
@@ -1548,8 +1548,8 @@
   },
   "Tokyo Fashion": {
    "url": "https://tokyofashion.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "TheIndustry.fashion": {
    "url": "https://www.theindustry.fashion/feed/",
@@ -2619,7 +2619,7 @@
   "Mirror – Style": {
    "url": "https://www.mirror.co.uk/3am/style/?service=rss",
    "status": "ok",
-   "stories": 5
+   "stories": 6
   },
   "Does My Bum Look 40 In This?": {
    "url": "http://doesmybumlook40.blogspot.com/feeds/posts/default?alt=rss",
@@ -2743,8 +2743,8 @@
   },
   "Oh So Glam": {
    "url": "http://www.ohsoglam.com/feed/",
-   "status": "HTTPError 504",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Allyson in Wonderland": {
    "url": "https://allysoninwonderland.com/feed/",
@@ -2878,8 +2878,8 @@
   },
   "Toronto Sun – Fashion & Beauty": {
    "url": "https://torontosun.com/category/life/fashion-beauty/feed.xml",
-   "status": "HTTPError 403",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Diary of a Toronto Girl": {
    "url": "https://diaryofatorontogirl.com/category/style/feed/",
