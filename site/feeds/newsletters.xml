@@ -4,8 +4,26 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 73 recent stories across the fashion media directory.</description>
-<lastBuildDate>Tue, 29 Dec 2026 07:04:37 +0000</lastBuildDate>
+<description>Newsletters from 72 recent stories across the fashion media directory.</description>
+<lastBuildDate>Tue, 29 Dec 2026 17:15:50 +0000</lastBuildDate>
+<item>
+<title>The Molehill (Viv Chen): the best vintage i bought in 2026</title>
+<link>https://www.themolehill.net/p/the-best-vintage-i-bought-in-2026</link>
+<guid isPermaLink="true">https://www.themolehill.net/p/the-best-vintage-i-bought-in-2026</guid>
+<pubDate>Tue, 29 Dec 2026 16:57:52 +0000</pubDate>
+<category>Newsletter</category>
+<description>most worn, most coveted, &amp; the IG resale pages where i found my rarest pieces.</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!ZUQQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04a7db29-6629-4776-89c2-29f9836f0d1c_1280x1080.png"/>
+</item>
+<item>
+<title>Blackbird Spyplane (Jonah Weiner &amp; Erin Wylie): The year in style</title>
+<link>https://www.blackbirdspyplane.com/p/the-year-in-style</link>
+<guid isPermaLink="true">https://www.blackbirdspyplane.com/p/the-year-in-style</guid>
+<pubDate>Tue, 29 Dec 2026 12:02:27 +0000</pubDate>
+<category>Newsletter</category>
+<description>Swag excellence… and sauceless folly</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!iEmw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0f0e96b-7f6b-4489-9f20-3f69f5919ba8_1980x2944.png"/>
+</item>
 <item>
 <title>Magasin (Laura Reilly): Everything I “had done,” and what worked</title>
 <link>https://www.magasin.ltd/p/everything-i-had-done-and-what-worked</link>
@@ -634,33 +652,6 @@
 <category>Newsletter</category>
 <description>December blog</description>
 <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/2062330d-ce15-4a60-bdf7-65b6ba48006c_3750x2700.png"/>
-</item>
-<item>
-<title>Scratch Pad (Grace Atwood): 5 Looks I Want to Wear Right This Minute</title>
-<link>https://graceatwood.substack.com/p/5-looks-i-want-to-wear-right-this</link>
-<guid isPermaLink="true">https://graceatwood.substack.com/p/5-looks-i-want-to-wear-right-this</guid>
-<pubDate>Wed, 16 Dec 2026 11:02:21 +0000</pubDate>
-<category>Newsletter</category>
-<description>...and they all involve my Jennifer Behr collab</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/17430be0-f5f6-41f4-acfb-2959323d44ed_1250x833.png"/>
-</item>
-<item>
-<title>The Wardrobe Edit (Anna Newton): A Year of Getting Dressed: Let’s Talk About It...</title>
-<link>https://annanewton.substack.com/p/a-year-of-getting-dressed-lets-talk</link>
-<guid isPermaLink="true">https://annanewton.substack.com/p/a-year-of-getting-dressed-lets-talk</guid>
-<pubDate>Wed, 16 Dec 2026 11:00:37 +0000</pubDate>
-<category>Newsletter</category>
-<description>The outfits that defined my year, my most worn pieces and the lessons I’m taking into 2027.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/be592d16-676e-4284-8983-33ee1b4d7fa1_4255x3013.png"/>
-</item>
-<item>
-<title>The Allison Bornstein Newsletter (Allison Bornstein): FUSSY vs FANCY</title>
-<link>https://allisonbornstein.substack.com/p/fussy-vs-fancy</link>
-<guid isPermaLink="true">https://allisonbornstein.substack.com/p/fussy-vs-fancy</guid>
-<pubDate>Wed, 16 Dec 2026 01:23:50 +0000</pubDate>
-<category>Newsletter</category>
-<description>Looking rich has nothing to do with money.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/c20a5495-e35d-435f-b83a-2fee881731c1_1206x879.jpeg"/>
 </item>
 </channel>
 </rss>
