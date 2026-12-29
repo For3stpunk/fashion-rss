@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 74 recent stories across the fashion media directory.</description>
-<lastBuildDate>Mon, 28 Dec 2026 22:27:24 +0000</lastBuildDate>
+<description>Newsletters from 73 recent stories across the fashion media directory.</description>
+<lastBuildDate>Tue, 29 Dec 2026 07:04:37 +0000</lastBuildDate>
 <item>
 <title>Magasin (Laura Reilly): Everything I “had done,” and what worked</title>
 <link>https://www.magasin.ltd/p/everything-i-had-done-and-what-worked</link>
@@ -661,15 +661,6 @@
 <category>Newsletter</category>
 <description>Looking rich has nothing to do with money.</description>
 <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/c20a5495-e35d-435f-b83a-2fee881731c1_1206x879.jpeg"/>
-</item>
-<item>
-<title>Big Salad (Joanna Goddard): 12 Things I’ve Learned About Aging</title>
-<link>https://joannagoddard.substack.com/p/12-things-ive-learned-about-aging</link>
-<guid isPermaLink="true">https://joannagoddard.substack.com/p/12-things-ive-learned-about-aging</guid>
-<pubDate>Tue, 15 Dec 2026 21:42:42 +0000</pubDate>
-<category>Newsletter</category>
-<description>From panic attacks to skincare.</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!wQdL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3672fd42-267b-41d8-bfa3-0f9f39976336_1500x1000.png"/>
 </item>
 </channel>
 </rss>
