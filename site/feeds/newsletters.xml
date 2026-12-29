@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 72 recent stories across the fashion media directory.</description>
-<lastBuildDate>Tue, 29 Dec 2026 17:15:50 +0000</lastBuildDate>
+<description>Newsletters from 69 recent stories across the fashion media directory.</description>
+<lastBuildDate>Tue, 29 Dec 2026 23:37:27 +0000</lastBuildDate>
 <item>
 <title>The Molehill (Viv Chen): the best vintage i bought in 2026</title>
 <link>https://www.themolehill.net/p/the-best-vintage-i-bought-in-2026</link>
@@ -625,33 +625,6 @@
 <category>Newsletter</category>
 <description>Molly Rosen on writing for Nylon in 2003, free (bad) beauty products, and models eating forbidden bacon.</description>
 <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/b8fb85d3-23a3-43af-bf51-4fe20ed1914f_960x660.png"/>
-</item>
-<item>
-<title>Trade Offs (Julia &amp; Thomas Berolzheimer): December Ask Us Anything</title>
-<link>https://makingtradeoffs.substack.com/p/december-ask-us-anything</link>
-<guid isPermaLink="true">https://makingtradeoffs.substack.com/p/december-ask-us-anything</guid>
-<pubDate>Wed, 16 Dec 2026 14:00:46 +0000</pubDate>
-<category>Newsletter</category>
-<description>New hires, the tragic fate of our famous pink couch, the girls’ Christmas gifts, and the absurdity of luxury prices.</description>
-<media:thumbnail url="https://substack-video.s3.amazonaws.com/video_upload/post/229378505/030f3f76-8380-4a2d-be0b-e61b72c6cc2b/transcoded-00764.png"/>
-</item>
-<item>
-<title>Girls of a Certain Age (Kim France): My December beauty picks</title>
-<link>https://kimfrance.substack.com/p/my-december-beauty-picks</link>
-<guid isPermaLink="true">https://kimfrance.substack.com/p/my-december-beauty-picks</guid>
-<pubDate>Wed, 16 Dec 2026 12:02:19 +0000</pubDate>
-<category>Newsletter</category>
-<description>Expect more gift boxes than usual</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!K4p2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feb35e065-46cb-4cb6-8ec3-6d976ab95ec7_1102x840.png"/>
-</item>
-<item>
-<title>Gumshoe (Harling Ross Anton): What I’ve been wearing and doing to feel festive this month</title>
-<link>https://gumshoe.substack.com/p/what-ive-been-wearing-and-doing-to</link>
-<guid isPermaLink="true">https://gumshoe.substack.com/p/what-ive-been-wearing-and-doing-to</guid>
-<pubDate>Wed, 16 Dec 2026 11:30:56 +0000</pubDate>
-<category>Newsletter</category>
-<description>December blog</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/2062330d-ce15-4a60-bdf7-65b6ba48006c_3750x2700.png"/>
 </item>
 </channel>
 </rss>

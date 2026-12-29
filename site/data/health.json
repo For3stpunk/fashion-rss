@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:15:50+00:00",
+ "updated": "2026-12-29T23:37:27+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -94,7 +94,7 @@
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 8
+   "stories": 7
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -328,8 +328,8 @@
   },
   "J'adore Fashion": {
    "url": "https://www.jadore-fashion.com/feed/",
-   "status": "HTTPError 502",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "With Love From Kat": {
    "url": "http://withlovefromkat.com/feed/",
@@ -353,8 +353,8 @@
   },
   "Styling You": {
    "url": "https://www.stylingyou.com.au/feed/",
-   "status": "ok",
-   "stories": 8
+   "status": "HTTPError 520",
+   "stories": 0
   },
   "Styled Snapshots": {
    "url": "https://styledsnapshots.com/feed",
@@ -583,8 +583,8 @@
   },
   "Lulu L'Amour": {
    "url": "https://lululamour.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "De Lune": {
    "url": "http://www.deluneblog.com/feeds/posts/default",
@@ -963,8 +963,8 @@
   },
   "My Showroom": {
    "url": "http://www.myshowroomblog.es/feed/",
-   "status": "HTTPError 429",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Jestem Kasia": {
    "url": "https://www.jestemkasia.com/feeds/posts/default",
@@ -1053,8 +1053,8 @@
   },
   "Sandra Semburg": {
    "url": "https://www.sandrasemburg.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Fashion Vernissage": {
    "url": "https://fashionvernissage.com/feed/",
@@ -2143,8 +2143,8 @@
   },
   "Glamourina": {
    "url": "https://glamourina.net/en/c/fashion-blog-2/feed/",
-   "status": "not a feed",
-   "stories": 0
+   "status": "ok",
+   "stories": 5
   },
   "Good Maker Tales": {
    "url": "https://goodmakertales.com/feed/",
@@ -2258,8 +2258,8 @@
   },
   "Aishwarya Iyengar": {
    "url": "https://aishwaryaiyengar.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "URLError",
+   "stories": 0
   },
   "Bowties and Bones": {
    "url": "https://bowtiesandbones.com/feed/",
@@ -2433,8 +2433,8 @@
   },
   "Wannabe Princess": {
    "url": "https://www.wannabeprincess.co.uk/feed/?alt=rss",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 7
   },
   "Stephanie Yeboah": {
    "url": "http://stephanieyeboah.com/feed",
