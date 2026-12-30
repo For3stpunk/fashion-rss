@@ -4,8 +4,17 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 68 recent stories across the fashion media directory.</description>
-<lastBuildDate>Wed, 30 Dec 2026 06:22:56 +0000</lastBuildDate>
+<description>Newsletters from 66 recent stories across the fashion media directory.</description>
+<lastBuildDate>Wed, 30 Dec 2026 17:00:15 +0000</lastBuildDate>
+<item>
+<title>Blackbird Spyplane (Jonah Weiner &amp; Erin Wylie): The year in culture</title>
+<link>https://www.blackbirdspyplane.com/p/the-year-in-culture</link>
+<guid isPermaLink="true">https://www.blackbirdspyplane.com/p/the-year-in-culture</guid>
+<pubDate>Wed, 30 Dec 2026 12:02:26 +0000</pubDate>
+<category>Newsletter</category>
+<description>New masterpieces, old slappers ... and some stinkers</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!eKmk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff31bb80c-c590-4ec4-9acb-4137337bb633_1980x2947.png"/>
+</item>
 <item>
 <title>The Molehill (Viv Chen): the best vintage i bought in 2026</title>
 <link>https://www.themolehill.net/p/the-best-vintage-i-bought-in-2026</link>
@@ -589,33 +598,6 @@
 <category>Newsletter</category>
 <description>A recording from Garance Doré&#x27;s live video</description>
 <media:thumbnail url="https://substack-video.s3.amazonaws.com/video_upload/post/226754346/0aa63afe-c6b7-43ea-8ae0-3248b766dd4f/transcoded-1797499654.png"/>
-</item>
-<item>
-<title>Earl Earl (Laurel Pantin): Your Friend Laurel: Looking at the future of retail with Lisa Aiken and Patrick Emanuel</title>
-<link>https://laurelpantin.substack.com/p/your-friend-laurel-looking-at-the</link>
-<guid isPermaLink="true">https://laurelpantin.substack.com/p/your-friend-laurel-looking-at-the</guid>
-<pubDate>Thu, 17 Dec 2026 00:21:18 +0000</pubDate>
-<category>Newsletter</category>
-<description>A recording from Laurel Pantin&#x27;s live video</description>
-<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!uIk7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b1b07c4-8ed8-4712-bc31-88336d4859f8_1067x1067.png"/>
-</item>
-<item>
-<title>Earl Earl (Laurel Pantin): Health Kick: The Two Month Update</title>
-<link>https://laurelpantin.substack.com/p/health-kick-the-two-month-update</link>
-<guid isPermaLink="true">https://laurelpantin.substack.com/p/health-kick-the-two-month-update</guid>
-<pubDate>Wed, 16 Dec 2026 19:50:47 +0000</pubDate>
-<category>Newsletter</category>
-<description>What I’ve noticed in my body, sleep, skin, and mood since starting my health kick.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/f4355dcb-85d2-494d-9aab-20d139136aa7_1122x694.png"/>
-</item>
-<item>
-<title>The Molehill (Viv Chen): california winter comforts</title>
-<link>https://www.themolehill.net/p/california-winter-comforts</link>
-<guid isPermaLink="true">https://www.themolehill.net/p/california-winter-comforts</guid>
-<pubDate>Wed, 16 Dec 2026 17:29:56 +0000</pubDate>
-<category>Newsletter</category>
-<description>Sometimes the universe will send you a sign when it’s time to pack it up for the year and stop trying for things that you have to try hard for.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/4015a42c-b153-44e3-ab25-965df71df6f4_5712x4284.jpeg"/>
 </item>
 </channel>
 </rss>
