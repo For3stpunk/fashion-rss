@@ -4,8 +4,26 @@
 <title>Fashion RSS: Independent magazines</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/independent.xml" rel="self" type="application/rss+xml"/>
-<description>Independent magazines from 178 recent stories across the fashion media directory.</description>
-<lastBuildDate>Wed, 30 Dec 2026 17:00:15 +0000</lastBuildDate>
+<description>Independent magazines from 177 recent stories across the fashion media directory.</description>
+<lastBuildDate>Wed, 30 Dec 2026 23:38:28 +0000</lastBuildDate>
+<item>
+<title>i-D: The Year in Clubbing</title>
+<link>https://i-d.co/article/best-clubs-2026/</link>
+<guid isPermaLink="true">https://i-d.co/article/best-clubs-2026/</guid>
+<pubDate>Wed, 30 Dec 2026 19:23:26 +0000</pubDate>
+<category>Independent magazine</category>
+<description>The founders and patrons of the world’s most interesting club nights recount their favorite memories of 2026.</description>
+<media:thumbnail url="https://media.i-d.co/cdn-cgi/image/format=auto,quality=85/wp-content/uploads/2026/12/CLUBRECAP-16.jpg"/>
+</item>
+<item>
+<title>PAPER: If You Like It, Get It, Girl!</title>
+<link>https://www.papermag.com/if-you-like-it-get-it-girl</link>
+<guid isPermaLink="true">https://www.papermag.com/if-you-like-it-get-it-girl</guid>
+<pubDate>Wed, 30 Dec 2026 17:01:15 +0000</pubDate>
+<category>Independent magazine</category>
+<description>It is an inalienable fact of life that being surrounded by lovely things makes one feel lovely about oneself. Whether for a spell of longevity or just a fleeting moment, there is something magnetic in the magnificence of the sublime. Babies raise their curled-up fists to graze th</description>
+<media:thumbnail url="https://www.papermag.com/media-library/image.jpg?id=69043721&amp;width=980"/>
+</item>
 <item>
 <title>Kaltblut: 0.0002 Seconds</title>
 <link>https://www.kaltblut-magazine.com/0-0002-seconds/</link>
@@ -1561,33 +1579,6 @@
 <category>Independent magazine</category>
 <description>Forty years ago, David Lynch tore through American cinema with the darkly enigmatic Blue Velvet. After unearthing photographs he shot on set, make-up artist Jeff Goodwin remembers working with the late director and creating the film’s defining looks</description>
 <media:thumbnail url="https://images-prod.anothermag.com/2115/173-675-2115-1410/azure/another-prod/480/0/480897.jpg"/>
-</item>
-<item>
-<title>Schön! Magazine: the schön! express | a christmas story – day 17</title>
-<link>https://schonmagazine.com/the-schon-express-a-christmas-story-day-17/</link>
-<guid isPermaLink="true">https://schonmagazine.com/the-schon-express-a-christmas-story-day-17/</guid>
-<pubDate>Thu, 17 Dec 2026 09:00:07 +0000</pubDate>
-<category>Independent magazine</category>
-<description>chapter seventeen | generational entanglements After just a couple of hours on the Schön! Express, the corridor outside Kelly and Sey’s compartment looks like the aftermath of a backstage stylist’s rail. Tissue paper, open garment bags and ring-light tripods spill halfway across </description>
-<media:thumbnail url="https://schonmagazine.com/wp-content/uploads/2026/12/adidashuni_xmasstory_5.jpeg"/>
-</item>
-<item>
-<title>Schön! Magazine: unfiltered</title>
-<link>https://schonmagazine.com/unfiltered-2/</link>
-<guid isPermaLink="true">https://schonmagazine.com/unfiltered-2/</guid>
-<pubDate>Thu, 17 Dec 2026 07:05:58 +0000</pubDate>
-<category>Independent magazine</category>
-<description>Feel unfiltered with Lina in this Schön! editorial photographed by Annika Yanura with fashion by Klaas Hammer who styles her in looks by The Kooples, Sportmax, Milk of Lime and others, with hair by stylist Lara Willmsen and make up by artist Sydney Raab. photography. Annika Yanur</description>
-<media:thumbnail url="https://schonmagazine.com/wp-content/uploads/2026/12/Schon-Magazine-unfiltered.jpg"/>
-</item>
-<item>
-<title>Schön! Magazine: unfiltered | lina</title>
-<link>https://schonmagazine.com/unfiltered-lina/</link>
-<guid isPermaLink="true">https://schonmagazine.com/unfiltered-lina/</guid>
-<pubDate>Thu, 17 Dec 2026 07:05:58 +0000</pubDate>
-<category>Independent magazine</category>
-<description>Almost a decade into her music career, with five albums and countless sold-out shows behind her, Lina is still chasing the same feeling that first drew her to music: the rush of performing, the thrill of creating something from scratch and the connection that happens when music m</description>
-<media:thumbnail url="https://schonmagazine.com/wp-content/uploads/2026/12/Schon-Magazine-unfiltered.jpg"/>
 </item>
 </channel>
 </rss>

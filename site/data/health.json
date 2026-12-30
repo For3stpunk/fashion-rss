@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:00:14+00:00",
+ "updated": "2026-12-30T23:38:27+00:00",
  "feeds": {
   "Vogue": {
    "url": "https://www.vogue.com/feed/rss",
@@ -94,7 +94,7 @@
   "Highsnobiety": {
    "url": "https://www.highsnobiety.com/feeds/rss",
    "status": "ok",
-   "stories": 8
+   "stories": 4
   },
   "Editorialist": {
    "url": "https://editorialist.com/feed/",
@@ -1503,8 +1503,8 @@
   },
   "Real Men Real Style": {
    "url": "https://feeds.feedburner.com/RealMenRealStyle",
-   "status": "ok",
-   "stories": 25
+   "status": "not a feed",
+   "stories": 0
   },
   "The Modest Man": {
    "url": "https://www.themodestman.com/feed/",
@@ -1548,8 +1548,8 @@
   },
   "Tokyo Fashion": {
    "url": "https://tokyofashion.com/feed/",
-   "status": "TimeoutError",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "TheIndustry.fashion": {
    "url": "https://www.theindustry.fashion/feed/",
@@ -2498,8 +2498,8 @@
   },
   "From Head To Curve": {
    "url": "https://fromheadtocurve.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "HTTPError 404",
+   "stories": 0
   },
   "Fat Girl Flow": {
    "url": "https://fatgirlflow.com/feed/",
@@ -2543,8 +2543,8 @@
   },
   "Curvily": {
    "url": "https://curvilyfashion.com/feed/",
-   "status": "ok",
-   "stories": 10
+   "status": "TimeoutError",
+   "stories": 0
   },
   "Natalie in the City": {
    "url": "https://www.natalieinthecity.com/feeds/posts/default",
@@ -2743,8 +2743,8 @@
   },
   "Oh So Glam": {
    "url": "http://www.ohsoglam.com/feed/",
-   "status": "HTTPError 504",
-   "stories": 0
+   "status": "ok",
+   "stories": 10
   },
   "Allyson in Wonderland": {
    "url": "https://allysoninwonderland.com/feed/",

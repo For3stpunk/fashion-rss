@@ -4,8 +4,26 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 66 recent stories across the fashion media directory.</description>
-<lastBuildDate>Wed, 30 Dec 2026 17:00:15 +0000</lastBuildDate>
+<description>Newsletters from 67 recent stories across the fashion media directory.</description>
+<lastBuildDate>Wed, 30 Dec 2026 23:38:28 +0000</lastBuildDate>
+<item>
+<title>Magasin (Laura Reilly): 567: The [Jil Sanders] that got away</title>
+<link>https://www.magasin.ltd/p/567-the-jil-sanders-that-got-away</link>
+<guid isPermaLink="true">https://www.magasin.ltd/p/567-the-jil-sanders-that-got-away</guid>
+<pubDate>Wed, 30 Dec 2026 21:46:07 +0000</pubDate>
+<category>Newsletter</category>
+<description>Plus alllllll the boxing day sales: Tory! MNZ! Alex Mill! Lemaire! Repetto!</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!sidF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0eb3d104-0ada-45c9-9d5b-1b65659af291_2400x3200.png"/>
+</item>
+<item>
+<title>The Love List (Jess Graves): So You Love a Trash Can</title>
+<link>https://www.thelovelist.wtf/p/so-you-love-a-trash-can</link>
+<guid isPermaLink="true">https://www.thelovelist.wtf/p/so-you-love-a-trash-can</guid>
+<pubDate>Wed, 30 Dec 2026 21:02:18 +0000</pubDate>
+<category>Newsletter</category>
+<description>And 19 other things you bought in December.</description>
+<media:thumbnail url="https://substackcdn.com/image/fetch/$s_!pgQG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff9fb102b-320d-470c-80c6-71998a73a25c_1477x1124.jpeg"/>
+</item>
 <item>
 <title>Blackbird Spyplane (Jonah Weiner &amp; Erin Wylie): The year in culture</title>
 <link>https://www.blackbirdspyplane.com/p/the-year-in-culture</link>
@@ -589,15 +607,6 @@
 <category>Newsletter</category>
 <description>A busy week in my happy place.</description>
 <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/78705399-f4e0-4698-8e53-a6c8bd6c18ef_1250x833.png"/>
-</item>
-<item>
-<title>The French Woman (Garance Doré): Live / chat My Beautifully Unplanned Life</title>
-<link>https://garancedore.substack.com/p/live-chat-my-beautifully-unplanned</link>
-<guid isPermaLink="true">https://garancedore.substack.com/p/live-chat-my-beautifully-unplanned</guid>
-<pubDate>Thu, 17 Dec 2026 09:28:19 +0000</pubDate>
-<category>Newsletter</category>
-<description>A recording from Garance Doré&#x27;s live video</description>
-<media:thumbnail url="https://substack-video.s3.amazonaws.com/video_upload/post/226754346/0aa63afe-c6b7-43ea-8ae0-3248b766dd4f/transcoded-1797499654.png"/>
 </item>
 </channel>
 </rss>
