@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 76 recent stories across the fashion media directory.</description>
-<lastBuildDate>Fri, 01 Jan 2027 06:52:50 +0000</lastBuildDate>
+<description>Newsletters from 75 recent stories across the fashion media directory.</description>
+<lastBuildDate>Fri, 01 Jan 2027 17:23:57 +0000</lastBuildDate>
 <item>
 <title>The Love List (Jess Graves): The Most Expensive Year</title>
 <link>https://www.thelovelist.wtf/p/the-most-expensive-year</link>
@@ -679,15 +679,6 @@
 <category>Newsletter</category>
 <description>(Most of them aren’t things at all.)</description>
 <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/9e96ef1e-9534-472e-a6a9-548beb7aa662_1250x833.png"/>
-</item>
-<item>
-<title>The Wardrobe Edit (Anna Newton): The Style Edit: 21 Last-Minute Gift Ideas Under £50 &amp; My Cookie Box Recipe List</title>
-<link>https://annanewton.substack.com/p/the-style-edit-21-last-minute-gift</link>
-<guid isPermaLink="true">https://annanewton.substack.com/p/the-style-edit-21-last-minute-gift</guid>
-<pubDate>Fri, 18 Dec 2026 07:01:17 +0000</pubDate>
-<category>Newsletter</category>
-<description>By day I bake, by evenings I scroll.</description>
-<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/4e73a953-5fc1-4aa7-b03a-292fb59d7fed_3973x2645.png"/>
 </item>
 </channel>
 </rss>
