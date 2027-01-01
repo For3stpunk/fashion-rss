@@ -4,8 +4,8 @@
 <title>Fashion RSS: Newsletters</title>
 <link>https://For3stpunk.github.io/fashion-rss</link>
 <atom:link href="https://For3stpunk.github.io/fashion-rss/feeds/newsletters.xml" rel="self" type="application/rss+xml"/>
-<description>Newsletters from 75 recent stories across the fashion media directory.</description>
-<lastBuildDate>Thu, 31 Dec 2026 23:36:38 +0000</lastBuildDate>
+<description>Newsletters from 76 recent stories across the fashion media directory.</description>
+<lastBuildDate>Fri, 01 Jan 2027 06:52:50 +0000</lastBuildDate>
 <item>
 <title>The Love List (Jess Graves): The Most Expensive Year</title>
 <link>https://www.thelovelist.wtf/p/the-most-expensive-year</link>
@@ -14,6 +14,15 @@
 <category>Newsletter</category>
 <description>14 resolutions from a year that wasn’t supposed to be like this.</description>
 <media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/8902b5bc-c34a-470b-b933-cf3b3ad24df4_886x526.png"/>
+</item>
+<item>
+<title>The Allison Bornstein Newsletter (Allison Bornstein): My Influencer Oath for 2027</title>
+<link>https://allisonbornstein.substack.com/p/my-influencer-oath-for-2027</link>
+<guid isPermaLink="true">https://allisonbornstein.substack.com/p/my-influencer-oath-for-2027</guid>
+<pubDate>Thu, 31 Dec 2026 18:15:26 +0000</pubDate>
+<category>Newsletter</category>
+<description>I solemnly swear to never promote a product that I think is shitty / ugly / bad quality.</description>
+<media:thumbnail url="https://substack-post-media.s3.amazonaws.com/public/images/0f671b41-dabf-44ea-b8c8-74dee5b23019_2160x2700.png"/>
 </item>
 <item>
 <title>Les Édits Privés (Léonce Chenal): Édit No. 77: If I Had to Rebuild My French Wardrobe From Scratch in 2027, I’d Start With These 9 Pieces</title>
